@@ -173,6 +173,10 @@
     font-size: 0.85rem;
 }
 
+.vehicle-details {
+    max-width: 52rem;
+}
+
 .vehicle-details section + section {
     margin-top: 2.5rem;
     padding-top: 2.5rem;
