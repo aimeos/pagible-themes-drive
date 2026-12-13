@@ -19,7 +19,7 @@ msgstr ""
 #: schema.json
 msgctxt "fn"
 msgid "Photos"
-msgstr ""
+msgstr "รูปภาพ"
 
 #. content.vehicle.files
 #: schema.json
@@ -121,7 +121,7 @@ msgstr ""
 #: schema.json
 msgctxt "fn"
 msgid "Year"
-msgstr ""
+msgstr "ปี"
 
 #. content.vehicle.year
 #: schema.json
@@ -559,13 +559,13 @@ msgstr "ธีม"
 #: schema.json
 msgctxt "fh"
 msgid "Accent color used for links and highlighted text"
-msgstr ""
+msgstr "สีเน้นที่ใช้สำหรับลิงก์และข้อความที่ไฮไลต์"
 
 #. config.theme.--pico-primary-background
 #: schema.json
 msgctxt "fh"
 msgid "Signal color of primary buttons, badges and highlights"
-msgstr ""
+msgstr "สีหลักของปุ่มหลัก ป้าย และส่วนที่ไฮไลต์"
 
 #. config.theme-dark
 #: schema.json
