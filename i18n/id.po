@@ -30,8 +30,8 @@ msgstr "Foto-foto kendaraan tersebut; yang pertama ditampilkan dalam daftar inve
 #. content.vehicle.make
 #: schema.json
 msgctxt "fn"
-msgid "Make"
-msgstr "Buat"
+msgid "Brand"
+msgstr "Merek"
 
 #. content.vehicle.make
 #: schema.json
@@ -66,26 +66,26 @@ msgstr "Tipe bodi, varian mesin, atau varian perlengkapan, misalnya Coupé xDriv
 #. content.vehicle.body
 #: schema.json
 msgctxt "fn"
-msgid "Body type"
-msgstr "Tipe tubuh"
+msgid "Vehicle type"
+msgstr "Jenis kendaraan"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "fh"
-msgid "Body type used for filtering the inventory"
-msgstr "Jenis barang yang digunakan untuk menyaring inventaris"
+msgid "Vehicle type used for filtering the inventory"
+msgstr "Jenis kendaraan yang digunakan untuk menyaring persediaan"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Saloon"
-msgstr "Bar"
+msgid "Saloon car"
+msgstr "Mobil sedan"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Estate"
-msgstr "Kekayaan"
+msgid "Estate car"
+msgstr "Mobil station wagon"
 
 #. content.vehicle.body
 #: schema.json
@@ -396,8 +396,8 @@ msgstr "Terjual"
 #. content.vehicle.reference
 #: schema.json
 msgctxt "fn"
-msgid "Stock number"
-msgstr "Nomor stok"
+msgid "Vehicle number"
+msgstr "Nomor kendaraan"
 
 #. content.vehicle.reference
 #: schema.json
@@ -450,8 +450,8 @@ msgstr "Kisi"
 #. content.vehicles.layout
 #: schema.json
 msgctxt "op"
-msgid "Feature"
-msgstr "Fitur"
+msgid "Featured vehicle"
+msgstr "Kendaraan Unggulan"
 
 #. content.vehicles.filters
 #: schema.json
@@ -462,8 +462,8 @@ msgstr "Tampilkan filter"
 #. content.vehicles.filters
 #: schema.json
 msgctxt "fh"
-msgid "Allow visitors to filter the vehicles by make, body type, fuel and price"
-msgstr "Izinkan pengunjung untuk menyaring kendaraan berdasarkan merek, tipe bodi, jenis bahan bakar, dan harga"
+msgid "Allow visitors to filter the vehicles by brand, vehicle type, fuel and price"
+msgstr "Izinkan pengunjung untuk menyaring kendaraan berdasarkan merek, jenis kendaraan, bahan bakar, dan harga"
 
 #. content.vehicles.parent-page
 #: schema.json

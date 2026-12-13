@@ -30,8 +30,8 @@ msgstr "車両の写真。最初の1枚は在庫一覧に掲載されていま�
 #. content.vehicle.make
 #: schema.json
 msgctxt "fn"
-msgid "Make"
-msgstr "作成"
+msgid "Brand"
+msgstr "ブランド"
 
 #. content.vehicle.make
 #: schema.json
@@ -66,26 +66,26 @@ msgstr "ボディタイプ、エンジン、または装備グレード（例：
 #. content.vehicle.body
 #: schema.json
 msgctxt "fn"
-msgid "Body type"
-msgstr "体型"
+msgid "Vehicle type"
+msgstr "車両の種類"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "fh"
-msgid "Body type used for filtering the inventory"
-msgstr "在庫のフィルタリングに使用される商品タイプ"
+msgid "Vehicle type used for filtering the inventory"
+msgstr "在庫の絞り込みに使用する車両タイプ"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Saloon"
-msgstr "サルーン"
+msgid "Saloon car"
+msgstr "セダン"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Estate"
-msgstr "不動産"
+msgid "Estate car"
+msgstr "ステーションワゴン"
 
 #. content.vehicle.body
 #: schema.json
@@ -396,8 +396,8 @@ msgstr "成約済み（売買）"
 #. content.vehicle.reference
 #: schema.json
 msgctxt "fn"
-msgid "Stock number"
-msgstr "品番"
+msgid "Vehicle number"
+msgstr "車両番号"
 
 #. content.vehicle.reference
 #: schema.json
@@ -450,8 +450,8 @@ msgstr "グリッド"
 #. content.vehicles.layout
 #: schema.json
 msgctxt "op"
-msgid "Feature"
-msgstr "特集"
+msgid "Featured vehicle"
+msgstr "注目の車両"
 
 #. content.vehicles.filters
 #: schema.json
@@ -462,8 +462,8 @@ msgstr "フィルターを表示"
 #. content.vehicles.filters
 #: schema.json
 msgctxt "fh"
-msgid "Allow visitors to filter the vehicles by make, body type, fuel and price"
-msgstr "訪問者が、メーカー、車種、燃料、価格ごとに車両を絞り込めるようにする"
+msgid "Allow visitors to filter the vehicles by brand, vehicle type, fuel and price"
+msgstr "訪問者が、ブランド、車種、燃料、価格ごとに車両を絞り込めるようにする"
 
 #. content.vehicles.parent-page
 #: schema.json

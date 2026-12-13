@@ -30,8 +30,8 @@ msgstr "Снимки на превозното средство; първата 
 #. content.vehicle.make
 #: schema.json
 msgctxt "fn"
-msgid "Make"
-msgstr "Направи"
+msgid "Brand"
+msgstr "Марка"
 
 #. content.vehicle.make
 #: schema.json
@@ -66,26 +66,26 @@ msgstr "Тип каросерия, двигател или ниво на обо�
 #. content.vehicle.body
 #: schema.json
 msgctxt "fn"
-msgid "Body type"
-msgstr "Тип на фигурата"
+msgid "Vehicle type"
+msgstr "Тип превозно средство"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "fh"
-msgid "Body type used for filtering the inventory"
-msgstr "Тип на артикула, използван за филтриране на наличностите"
+msgid "Vehicle type used for filtering the inventory"
+msgstr "Тип превозно средство, използвано за филтриране на наличностите"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Saloon"
-msgstr "Салон"
+msgid "Saloon car"
+msgstr "Седан"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Estate"
-msgstr "Имение"
+msgid "Estate car"
+msgstr "Комби"
 
 #. content.vehicle.body
 #: schema.json
@@ -396,8 +396,8 @@ msgstr "Продаден"
 #. content.vehicle.reference
 #: schema.json
 msgctxt "fn"
-msgid "Stock number"
-msgstr "Артикулен номер"
+msgid "Vehicle number"
+msgstr "Номер на превозното средство"
 
 #. content.vehicle.reference
 #: schema.json
@@ -450,8 +450,8 @@ msgstr "Мрежа"
 #. content.vehicles.layout
 #: schema.json
 msgctxt "op"
-msgid "Feature"
-msgstr "Характеристика"
+msgid "Featured vehicle"
+msgstr "Представено превозно средство"
 
 #. content.vehicles.filters
 #: schema.json
@@ -462,8 +462,8 @@ msgstr "Показване на филтри"
 #. content.vehicles.filters
 #: schema.json
 msgctxt "fh"
-msgid "Allow visitors to filter the vehicles by make, body type, fuel and price"
-msgstr "Дайте възможност на посетителите да филтрират превозните средства по марка, тип каросерия, гориво и цена"
+msgid "Allow visitors to filter the vehicles by brand, vehicle type, fuel and price"
+msgstr "Дайте възможност на посетителите да филтрират превозните средства по марка, тип превозно средство, гориво и цена"
 
 #. content.vehicles.parent-page
 #: schema.json

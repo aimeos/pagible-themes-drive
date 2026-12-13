@@ -30,8 +30,8 @@ msgstr "차량 사진들. 첫 번째 사진은 재고 목록에 나와 있습니
 #. content.vehicle.make
 #: schema.json
 msgctxt "fn"
-msgid "Make"
-msgstr "만들기"
+msgid "Brand"
+msgstr "브랜드"
 
 #. content.vehicle.make
 #: schema.json
@@ -66,26 +66,26 @@ msgstr "차체 스타일, 엔진 또는 트림, 예: 쿠페 xDrive M Sport"
 #. content.vehicle.body
 #: schema.json
 msgctxt "fn"
-msgid "Body type"
-msgstr "체형"
+msgid "Vehicle type"
+msgstr "차량 유형"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "fh"
-msgid "Body type used for filtering the inventory"
-msgstr "재고 필터링에 사용되는 체형"
+msgid "Vehicle type used for filtering the inventory"
+msgstr "재고 필터링에 사용되는 차량 유형"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Saloon"
-msgstr "술집"
+msgid "Saloon car"
+msgstr "세단"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Estate"
-msgstr "부동산"
+msgid "Estate car"
+msgstr "스테이션 왜건"
 
 #. content.vehicle.body
 #: schema.json
@@ -396,8 +396,8 @@ msgstr "매매 완료"
 #. content.vehicle.reference
 #: schema.json
 msgctxt "fn"
-msgid "Stock number"
-msgstr "품목 번호"
+msgid "Vehicle number"
+msgstr "차량 번호"
 
 #. content.vehicle.reference
 #: schema.json
@@ -450,8 +450,8 @@ msgstr "그리드"
 #. content.vehicles.layout
 #: schema.json
 msgctxt "op"
-msgid "Feature"
-msgstr "주요 기능"
+msgid "Featured vehicle"
+msgstr "추천 차량"
 
 #. content.vehicles.filters
 #: schema.json
@@ -462,8 +462,8 @@ msgstr "필터 표시"
 #. content.vehicles.filters
 #: schema.json
 msgctxt "fh"
-msgid "Allow visitors to filter the vehicles by make, body type, fuel and price"
-msgstr "방문자가 제조사, 차체 유형, 연료 종류 및 가격별로 차량을 필터링할 수 있도록 합니다."
+msgid "Allow visitors to filter the vehicles by brand, vehicle type, fuel and price"
+msgstr "방문자가 브랜드, 차종, 연료 종류 및 가격별로 차량을 필터링할 수 있도록 합니다."
 
 #. content.vehicles.parent-page
 #: schema.json

@@ -30,8 +30,8 @@ msgstr "Transportlīdzekļa fotogrāfijas; pirmā no tām ir redzama inventāra 
 #. content.vehicle.make
 #: schema.json
 msgctxt "fn"
-msgid "Make"
-msgstr "Izveidot"
+msgid "Brand"
+msgstr "Zīmols"
 
 #. content.vehicle.make
 #: schema.json
@@ -66,26 +66,26 @@ msgstr "Karosērijas tips, dzinēja vai aprīkojuma versija, piemēram, Coupé x
 #. content.vehicle.body
 #: schema.json
 msgctxt "fn"
-msgid "Body type"
-msgstr "Ķermeņa tips"
+msgid "Vehicle type"
+msgstr "Transportlīdzekļa tips"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "fh"
-msgid "Body type used for filtering the inventory"
-msgstr "Krājumu filtrēšanai izmantotais preču veids"
+msgid "Vehicle type used for filtering the inventory"
+msgstr "Transportlīdzekļa tips, ko izmanto krājumu filtrēšanai"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Saloon"
-msgstr "Salons"
+msgid "Saloon car"
+msgstr "Sedans"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Estate"
-msgstr "Mantojums"
+msgid "Estate car"
+msgstr "Kombi"
 
 #. content.vehicle.body
 #: schema.json
@@ -396,8 +396,8 @@ msgstr "Pārdots"
 #. content.vehicle.reference
 #: schema.json
 msgctxt "fn"
-msgid "Stock number"
-msgstr "Preces numurs"
+msgid "Vehicle number"
+msgstr "Transportlīdzekļa numurs"
 
 #. content.vehicle.reference
 #: schema.json
@@ -450,8 +450,8 @@ msgstr "Tīkls"
 #. content.vehicles.layout
 #: schema.json
 msgctxt "op"
-msgid "Feature"
-msgstr "Funkcija"
+msgid "Featured vehicle"
+msgstr "Ieteicamais transportlīdzeklis"
 
 #. content.vehicles.filters
 #: schema.json
@@ -462,8 +462,8 @@ msgstr "Rādīt filtrus"
 #. content.vehicles.filters
 #: schema.json
 msgctxt "fh"
-msgid "Allow visitors to filter the vehicles by make, body type, fuel and price"
-msgstr "Ļaujiet apmeklētājiem filtrēt transportlīdzekļus pēc markas, virsbūves tipa, degvielas veida un cenas"
+msgid "Allow visitors to filter the vehicles by brand, vehicle type, fuel and price"
+msgstr "Ļaujiet apmeklētājiem filtrēt transportlīdzekļus pēc markas, transportlīdzekļa veida, degvielas veida un cenas"
 
 #. content.vehicles.parent-page
 #: schema.json

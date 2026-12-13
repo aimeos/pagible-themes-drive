@@ -30,8 +30,8 @@ msgstr "Foto's van die voertuig, die eerste een word in die inventaris gewys."
 #. content.vehicle.make
 #: schema.json
 msgctxt "fn"
-msgid "Make"
-msgstr "Maak"
+msgid "Brand"
+msgstr "handelsmerk"
 
 #. content.vehicle.make
 #: schema.json
@@ -66,26 +66,26 @@ msgstr "Karosserievorm, enjin- of toerustinglyn, bv. Coupé xDrive M Sport"
 #. content.vehicle.body
 #: schema.json
 msgctxt "fn"
-msgid "Body type"
-msgstr "Liggaamsvorm"
+msgid "Vehicle type"
+msgstr "Vooertuigtipe"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "fh"
-msgid "Body type used for filtering the inventory"
-msgstr "Liggaamsvorm wat gebruik word om die voorraad te filter"
+msgid "Vehicle type used for filtering the inventory"
+msgstr "Vooertuigtipe wat gebruik word om die voorraad te filter"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Saloon"
-msgstr "Saloon"
+msgid "Saloon car"
+msgstr "Salonmotor"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Estate"
-msgstr "Landgoed"
+msgid "Estate car"
+msgstr "Estate-kar"
 
 #. content.vehicle.body
 #: schema.json
@@ -396,8 +396,8 @@ msgstr "Verkoop"
 #. content.vehicle.reference
 #: schema.json
 msgctxt "fn"
-msgid "Stock number"
-msgstr "Voorraadnommer"
+msgid "Vehicle number"
+msgstr "Voertuignommer"
 
 #. content.vehicle.reference
 #: schema.json
@@ -450,8 +450,8 @@ msgstr "Rooster"
 #. content.vehicles.layout
 #: schema.json
 msgctxt "op"
-msgid "Feature"
-msgstr "Kenmerk"
+msgid "Featured vehicle"
+msgstr "Uitgeligte voertuig"
 
 #. content.vehicles.filters
 #: schema.json
@@ -462,8 +462,8 @@ msgstr "Wys filters"
 #. content.vehicles.filters
 #: schema.json
 msgctxt "fh"
-msgid "Allow visitors to filter the vehicles by make, body type, fuel and price"
-msgstr "Laat besoekers toe om voertuie te filter volgens handelsmerk, karosserie-tipe, brandstof en prys."
+msgid "Allow visitors to filter the vehicles by brand, vehicle type, fuel and price"
+msgstr "Laat besoekers toe om voertuie te filter volgens handelsmerk, voertuigtipe, brandstof en prys."
 
 #. content.vehicles.parent-page
 #: schema.json
@@ -481,7 +481,7 @@ msgstr "Standaard sorteerorde van die voertuie"
 #: schema.json
 msgctxt "op"
 msgid "Newest"
-msgstr ""
+msgstr "Nuutste"
 
 #. content.vehicles.order
 #: schema.json

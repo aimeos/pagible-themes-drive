@@ -30,8 +30,8 @@ msgstr "Billeder af køretøjet; det første er vist i oversigten"
 #. content.vehicle.make
 #: schema.json
 msgctxt "fn"
-msgid "Make"
-msgstr "Lav"
+msgid "Brand"
+msgstr "Mærke"
 
 #. content.vehicle.make
 #: schema.json
@@ -66,26 +66,26 @@ msgstr "Karrosseritype, motor eller udstyrsvariant, f.eks. Coupé xDrive M Sport
 #. content.vehicle.body
 #: schema.json
 msgctxt "fn"
-msgid "Body type"
-msgstr "Kropsbygning"
+msgid "Vehicle type"
+msgstr "Køretøjstype"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "fh"
-msgid "Body type used for filtering the inventory"
-msgstr "Kategoritype, der anvendes til filtrering af lagerbeholdningen"
+msgid "Vehicle type used for filtering the inventory"
+msgstr "Køretøjstype, der anvendes til filtrering af lagerbeholdningen"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Saloon"
-msgstr "Saloon"
+msgid "Saloon car"
+msgstr "Personbil"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Estate"
-msgstr "Ejendom"
+msgid "Estate car"
+msgstr "Stationcar"
 
 #. content.vehicle.body
 #: schema.json
@@ -396,8 +396,8 @@ msgstr "Solgt"
 #. content.vehicle.reference
 #: schema.json
 msgctxt "fn"
-msgid "Stock number"
-msgstr "Varenummer"
+msgid "Vehicle number"
+msgstr "Køretøjsnummer"
 
 #. content.vehicle.reference
 #: schema.json
@@ -450,8 +450,8 @@ msgstr "Gitter"
 #. content.vehicles.layout
 #: schema.json
 msgctxt "op"
-msgid "Feature"
-msgstr "Funktion"
+msgid "Featured vehicle"
+msgstr "Udvalgt køretøj"
 
 #. content.vehicles.filters
 #: schema.json
@@ -462,8 +462,8 @@ msgstr "Vis filtre"
 #. content.vehicles.filters
 #: schema.json
 msgctxt "fh"
-msgid "Allow visitors to filter the vehicles by make, body type, fuel and price"
-msgstr "Giv besøgende mulighed for at filtrere køretøjerne efter mærke, karrosseritype, brændstoftype og pris"
+msgid "Allow visitors to filter the vehicles by brand, vehicle type, fuel and price"
+msgstr "Giv besøgende mulighed for at filtrere køretøjerne efter mærke, køretøjstype, brændstoftype og pris"
 
 #. content.vehicles.parent-page
 #: schema.json

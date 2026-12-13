@@ -30,8 +30,8 @@ msgstr "Zdjęcia pojazdu – pierwsze z nich widnieje w wykazie"
 #. content.vehicle.make
 #: schema.json
 msgctxt "fn"
-msgid "Make"
-msgstr "Stwórz"
+msgid "Brand"
+msgstr "Marka"
 
 #. content.vehicle.make
 #: schema.json
@@ -66,26 +66,26 @@ msgstr "Wersja nadwozia, silnik lub pakiet wyposażenia, np. Coupé xDrive M Spo
 #. content.vehicle.body
 #: schema.json
 msgctxt "fn"
-msgid "Body type"
-msgstr "Budowa ciała"
+msgid "Vehicle type"
+msgstr "Typ pojazdu"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "fh"
-msgid "Body type used for filtering the inventory"
-msgstr "Typ obiektu stosowany do filtrowania zasobów"
+msgid "Vehicle type used for filtering the inventory"
+msgstr "Typ pojazdu wykorzystywany do filtrowania zasobów magazynowych"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Saloon"
-msgstr "Saloon"
+msgid "Saloon car"
+msgstr "Samochód osobowy"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Estate"
-msgstr "Majątek"
+msgid "Estate car"
+msgstr "Kombi"
 
 #. content.vehicle.body
 #: schema.json
@@ -396,8 +396,8 @@ msgstr "Sprzedane"
 #. content.vehicle.reference
 #: schema.json
 msgctxt "fn"
-msgid "Stock number"
-msgstr "Numer katalogowy"
+msgid "Vehicle number"
+msgstr "Numer pojazdu"
 
 #. content.vehicle.reference
 #: schema.json
@@ -450,8 +450,8 @@ msgstr "Siatka"
 #. content.vehicles.layout
 #: schema.json
 msgctxt "op"
-msgid "Feature"
-msgstr "Funkcja"
+msgid "Featured vehicle"
+msgstr "Prezentowany pojazd"
 
 #. content.vehicles.filters
 #: schema.json
@@ -462,8 +462,8 @@ msgstr "Pokaż filtry"
 #. content.vehicles.filters
 #: schema.json
 msgctxt "fh"
-msgid "Allow visitors to filter the vehicles by make, body type, fuel and price"
-msgstr "Umożliw odwiedzającym filtrowanie pojazdów według marki, typu nadwozia, rodzaju paliwa i ceny"
+msgid "Allow visitors to filter the vehicles by brand, vehicle type, fuel and price"
+msgstr "Umożliw odwiedzającym filtrowanie pojazdów według marki, typu pojazdu, rodzaju paliwa i ceny"
 
 #. content.vehicles.parent-page
 #: schema.json

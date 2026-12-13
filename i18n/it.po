@@ -30,8 +30,8 @@ msgstr "Foto del veicolo; la prima è riportata nell'inventario"
 #. content.vehicle.make
 #: schema.json
 msgctxt "fn"
-msgid "Make"
-msgstr "Crea"
+msgid "Brand"
+msgstr "Marchio"
 
 #. content.vehicle.make
 #: schema.json
@@ -66,26 +66,26 @@ msgstr "Tipo di carrozzeria, motore o linea di allestimento, ad esempio Coupé x
 #. content.vehicle.body
 #: schema.json
 msgctxt "fn"
-msgid "Body type"
-msgstr "Fisico"
+msgid "Vehicle type"
+msgstr "Tipo di veicolo"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "fh"
-msgid "Body type used for filtering the inventory"
-msgstr "Tipo di corpo utilizzato per filtrare l'inventario"
+msgid "Vehicle type used for filtering the inventory"
+msgstr "Tipo di veicolo utilizzato per filtrare l'inventario"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Saloon"
-msgstr "Saloon"
+msgid "Saloon car"
+msgstr "Berlina"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Estate"
-msgstr "Patrimonio immobiliare"
+msgid "Estate car"
+msgstr "Station wagon"
 
 #. content.vehicle.body
 #: schema.json
@@ -396,8 +396,8 @@ msgstr "Venduto"
 #. content.vehicle.reference
 #: schema.json
 msgctxt "fn"
-msgid "Stock number"
-msgstr "Codice articolo"
+msgid "Vehicle number"
+msgstr "Numero del veicolo"
 
 #. content.vehicle.reference
 #: schema.json
@@ -450,8 +450,8 @@ msgstr "Griglia"
 #. content.vehicles.layout
 #: schema.json
 msgctxt "op"
-msgid "Feature"
-msgstr "Caratteristica"
+msgid "Featured vehicle"
+msgstr "Veicolo in primo piano"
 
 #. content.vehicles.filters
 #: schema.json
@@ -462,8 +462,8 @@ msgstr "Mostra filtri"
 #. content.vehicles.filters
 #: schema.json
 msgctxt "fh"
-msgid "Allow visitors to filter the vehicles by make, body type, fuel and price"
-msgstr "Consenti ai visitatori di filtrare i veicoli in base alla marca, al tipo di carrozzeria, al tipo di carburante e al prezzo"
+msgid "Allow visitors to filter the vehicles by brand, vehicle type, fuel and price"
+msgstr "Consenti ai visitatori di filtrare i veicoli in base alla marca, alla tipologia, al tipo di carburante e al prezzo"
 
 #. content.vehicles.parent-page
 #: schema.json

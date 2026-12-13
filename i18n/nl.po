@@ -30,8 +30,8 @@ msgstr "Foto’s van het voertuig; de eerste foto is te zien in de inventaris"
 #. content.vehicle.make
 #: schema.json
 msgctxt "fn"
-msgid "Make"
-msgstr "Maak"
+msgid "Brand"
+msgstr "Merk"
 
 #. content.vehicle.make
 #: schema.json
@@ -66,26 +66,26 @@ msgstr "Carrosserievariant, motor of uitrustingsvariant, bijv. Coupé xDrive M S
 #. content.vehicle.body
 #: schema.json
 msgctxt "fn"
-msgid "Body type"
-msgstr "Lichaamsbouw"
+msgid "Vehicle type"
+msgstr "Type voertuig"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "fh"
-msgid "Body type used for filtering the inventory"
-msgstr "Lichaamstype dat wordt gebruikt voor het filteren van de voorraad"
+msgid "Vehicle type used for filtering the inventory"
+msgstr "Voertuigtype dat wordt gebruikt voor het filteren van de voorraad"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Saloon"
-msgstr "Salon"
+msgid "Saloon car"
+msgstr "Sedan"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Estate"
-msgstr "Nalatenschap"
+msgid "Estate car"
+msgstr "Stationwagen"
 
 #. content.vehicle.body
 #: schema.json
@@ -396,8 +396,8 @@ msgstr "Verkocht"
 #. content.vehicle.reference
 #: schema.json
 msgctxt "fn"
-msgid "Stock number"
-msgstr "Artikelnummer"
+msgid "Vehicle number"
+msgstr "Voertuignummer"
 
 #. content.vehicle.reference
 #: schema.json
@@ -450,8 +450,8 @@ msgstr "Raster"
 #. content.vehicles.layout
 #: schema.json
 msgctxt "op"
-msgid "Feature"
-msgstr "Functie"
+msgid "Featured vehicle"
+msgstr "Uitgelicht voertuig"
 
 #. content.vehicles.filters
 #: schema.json
@@ -462,8 +462,8 @@ msgstr "Filters tonen"
 #. content.vehicles.filters
 #: schema.json
 msgctxt "fh"
-msgid "Allow visitors to filter the vehicles by make, body type, fuel and price"
-msgstr "Geef bezoekers de mogelijkheid om de voertuigen te filteren op merk, carrosserietype, brandstof en prijs"
+msgid "Allow visitors to filter the vehicles by brand, vehicle type, fuel and price"
+msgstr "Geef bezoekers de mogelijkheid om de voertuigen te filteren op merk, voertuigtype, brandstof en prijs"
 
 #. content.vehicles.parent-page
 #: schema.json

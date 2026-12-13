@@ -30,8 +30,8 @@ msgstr "Kuvia ajoneuvosta; ensimmäinen niistä näkyy luettelossa"
 #. content.vehicle.make
 #: schema.json
 msgctxt "fn"
-msgid "Make"
-msgstr "Tee"
+msgid "Brand"
+msgstr "Tuotemerkki"
 
 #. content.vehicle.make
 #: schema.json
@@ -66,26 +66,26 @@ msgstr "Korimalli, moottori tai varustetaso, esim. Coupé xDrive M Sport"
 #. content.vehicle.body
 #: schema.json
 msgctxt "fn"
-msgid "Body type"
-msgstr "Kehonrakenne"
+msgid "Vehicle type"
+msgstr "Ajoneuvotyyppi"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "fh"
-msgid "Body type used for filtering the inventory"
-msgstr "Varaston suodattamiseen käytetty tuotetyyppi"
+msgid "Vehicle type used for filtering the inventory"
+msgstr "Varastotietojen suodattamiseen käytetty ajoneuvotyyppi"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Saloon"
-msgstr "Saloon"
+msgid "Saloon car"
+msgstr "Sedan"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Estate"
-msgstr "Kiinteistö"
+msgid "Estate car"
+msgstr "farmari"
 
 #. content.vehicle.body
 #: schema.json
@@ -396,8 +396,8 @@ msgstr "Myyty"
 #. content.vehicle.reference
 #: schema.json
 msgctxt "fn"
-msgid "Stock number"
-msgstr "Tuotenumero"
+msgid "Vehicle number"
+msgstr "Ajoneuvon numero"
 
 #. content.vehicle.reference
 #: schema.json
@@ -450,8 +450,8 @@ msgstr "Ruudukko"
 #. content.vehicles.layout
 #: schema.json
 msgctxt "op"
-msgid "Feature"
-msgstr "Ominaisuus"
+msgid "Featured vehicle"
+msgstr "Esittelyssä oleva ajoneuvo"
 
 #. content.vehicles.filters
 #: schema.json
@@ -462,8 +462,8 @@ msgstr "Näytä suodattimet"
 #. content.vehicles.filters
 #: schema.json
 msgctxt "fh"
-msgid "Allow visitors to filter the vehicles by make, body type, fuel and price"
-msgstr "Anna kävijöiden suodattaa ajoneuvoja merkin, korityypin, polttoaineen ja hinnan mukaan"
+msgid "Allow visitors to filter the vehicles by brand, vehicle type, fuel and price"
+msgstr "Anna kävijöiden suodattaa ajoneuvoja merkin, ajoneuvotyypin, polttoaineen ja hinnan mukaan"
 
 #. content.vehicles.parent-page
 #: schema.json

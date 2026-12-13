@@ -30,8 +30,8 @@ msgstr "Transporto priemonės nuotraukos; pirmoji nuotrauka pateikta inventoriau
 #. content.vehicle.make
 #: schema.json
 msgctxt "fn"
-msgid "Make"
-msgstr "Sukurti"
+msgid "Brand"
+msgstr "Prekės ženklas"
 
 #. content.vehicle.make
 #: schema.json
@@ -66,26 +66,26 @@ msgstr "Kėbulo tipas, variklis arba įrangos komplektacija, pvz., „Coupé xDr
 #. content.vehicle.body
 #: schema.json
 msgctxt "fn"
-msgid "Body type"
-msgstr "Kūno sudėjimas"
+msgid "Vehicle type"
+msgstr "Transporto priemonės tipas"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "fh"
-msgid "Body type used for filtering the inventory"
-msgstr "Prekių sąrašo filtravimui naudojamas prekių tipas"
+msgid "Vehicle type used for filtering the inventory"
+msgstr "Transporto priemonės tipas, naudojamas atsargų filtravimui"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Saloon"
-msgstr "Salūnas"
+msgid "Saloon car"
+msgstr "Sedanas"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Estate"
-msgstr "Turtas"
+msgid "Estate car"
+msgstr "Kombi"
 
 #. content.vehicle.body
 #: schema.json
@@ -396,8 +396,8 @@ msgstr "Parduotas"
 #. content.vehicle.reference
 #: schema.json
 msgctxt "fn"
-msgid "Stock number"
-msgstr "Prekės kodas"
+msgid "Vehicle number"
+msgstr "Transporto priemonės numeris"
 
 #. content.vehicle.reference
 #: schema.json
@@ -450,8 +450,8 @@ msgstr "Tinklelis"
 #. content.vehicles.layout
 #: schema.json
 msgctxt "op"
-msgid "Feature"
-msgstr "Funkcija"
+msgid "Featured vehicle"
+msgstr "Pateikta transporto priemonė"
 
 #. content.vehicles.filters
 #: schema.json
@@ -462,8 +462,8 @@ msgstr "Rodyti filtrus"
 #. content.vehicles.filters
 #: schema.json
 msgctxt "fh"
-msgid "Allow visitors to filter the vehicles by make, body type, fuel and price"
-msgstr "Leiskite lankytojams filtruoti transporto priemones pagal markę, kėbulo tipą, degalų rūšį ir kainą"
+msgid "Allow visitors to filter the vehicles by brand, vehicle type, fuel and price"
+msgstr "Leiskite lankytojams filtruoti transporto priemones pagal markę, tipą, degalų rūšį ir kainą"
 
 #. content.vehicles.parent-page
 #: schema.json

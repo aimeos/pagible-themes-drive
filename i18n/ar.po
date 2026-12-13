@@ -30,8 +30,8 @@ msgstr "صور للسيارة، تظهر الصورة الأولى في قائم
 #. content.vehicle.make
 #: schema.json
 msgctxt "fn"
-msgid "Make"
-msgstr "اصنع"
+msgid "Brand"
+msgstr "العلامة التجارية"
 
 #. content.vehicle.make
 #: schema.json
@@ -66,26 +66,26 @@ msgstr "نوع الهيكل أو المحرك أو فئة التجهيزات، �
 #. content.vehicle.body
 #: schema.json
 msgctxt "fn"
-msgid "Body type"
-msgstr "نوع الجسم"
+msgid "Vehicle type"
+msgstr "نوع المركبة"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "fh"
-msgid "Body type used for filtering the inventory"
-msgstr "نوع المنتج المستخدم لتصفية المخزون"
+msgid "Vehicle type used for filtering the inventory"
+msgstr "نوع المركبة المستخدم في تصفية المخزون"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Saloon"
-msgstr "صالون"
+msgid "Saloon car"
+msgstr "سيارة سيدان"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Estate"
-msgstr "العقارات"
+msgid "Estate car"
+msgstr "سيارة ستيشن واغن"
 
 #. content.vehicle.body
 #: schema.json
@@ -396,8 +396,8 @@ msgstr "مباع"
 #. content.vehicle.reference
 #: schema.json
 msgctxt "fn"
-msgid "Stock number"
-msgstr "رقم المخزون"
+msgid "Vehicle number"
+msgstr "رقم المركبة"
 
 #. content.vehicle.reference
 #: schema.json
@@ -450,8 +450,8 @@ msgstr "الشبكة"
 #. content.vehicles.layout
 #: schema.json
 msgctxt "op"
-msgid "Feature"
-msgstr "ميزة"
+msgid "Featured vehicle"
+msgstr "السيارة المميزة"
 
 #. content.vehicles.filters
 #: schema.json
@@ -462,8 +462,8 @@ msgstr "عرض المرشحات"
 #. content.vehicles.filters
 #: schema.json
 msgctxt "fh"
-msgid "Allow visitors to filter the vehicles by make, body type, fuel and price"
-msgstr "السماح للزوار بتصفية المركبات حسب العلامة التجارية ونوع الهيكل ونوع الوقود والسعر"
+msgid "Allow visitors to filter the vehicles by brand, vehicle type, fuel and price"
+msgstr "السماح للزوار بتصفية المركبات حسب العلامة التجارية ونوع المركبة ونوع الوقود والسعر"
 
 #. content.vehicles.parent-page
 #: schema.json

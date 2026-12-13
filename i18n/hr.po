@@ -30,8 +30,8 @@ msgstr "Fotografije vozila, prva je prikazana u inventaru."
 #. content.vehicle.make
 #: schema.json
 msgctxt "fn"
-msgid "Make"
-msgstr "Proizvođač"
+msgid "Brand"
+msgstr "Marka"
 
 #. content.vehicle.make
 #: schema.json
@@ -66,26 +66,26 @@ msgstr "Izvedba karoserije, linija motora ili opreme, npr. Coupé xDrive M Sport
 #. content.vehicle.body
 #: schema.json
 msgctxt "fn"
-msgid "Body type"
-msgstr "Tip tijela"
+msgid "Vehicle type"
+msgstr "Vrsta vozila"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "fh"
-msgid "Body type used for filtering the inventory"
-msgstr "Tip tijela koji se koristi za filtriranje inventara"
+msgid "Vehicle type used for filtering the inventory"
+msgstr "Vrsta vozila koja se koristi za filtriranje zaliha"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Saloon"
-msgstr "Salon"
+msgid "Saloon car"
+msgstr "Limuzina"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Estate"
-msgstr "Posjed"
+msgid "Estate car"
+msgstr "Karavan"
 
 #. content.vehicle.body
 #: schema.json
@@ -396,8 +396,8 @@ msgstr "Prodano"
 #. content.vehicle.reference
 #: schema.json
 msgctxt "fn"
-msgid "Stock number"
-msgstr "Šifra artikla"
+msgid "Vehicle number"
+msgstr "Broj vozila"
 
 #. content.vehicle.reference
 #: schema.json
@@ -450,8 +450,8 @@ msgstr "Mreža"
 #. content.vehicles.layout
 #: schema.json
 msgctxt "op"
-msgid "Feature"
-msgstr "Značajka"
+msgid "Featured vehicle"
+msgstr "Istaknuto vozilo"
 
 #. content.vehicles.filters
 #: schema.json
@@ -462,8 +462,8 @@ msgstr "Prikaži filtre"
 #. content.vehicles.filters
 #: schema.json
 msgctxt "fh"
-msgid "Allow visitors to filter the vehicles by make, body type, fuel and price"
-msgstr "Omogućite posjetiteljima da filtriraju vozila po marki, vrsti karoserije, gorivu i cijeni."
+msgid "Allow visitors to filter the vehicles by brand, vehicle type, fuel and price"
+msgstr "Omogućite posjetiteljima da filtriraju vozila po marki, vrsti vozila, gorivu i cijeni."
 
 #. content.vehicles.parent-page
 #: schema.json

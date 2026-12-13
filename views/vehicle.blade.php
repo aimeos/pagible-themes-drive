@@ -67,7 +67,7 @@
 		@endif
 
 		<div class="actions">
-			<a class="btn" href="#vehicle-contact-{{ cmsattr($id ?? '') }}">{{ $status === 'sold' ? __('Ask about similar vehicles') : __('Ask about this vehicle') }}</a>
+			<a class="btn" href="#vehicle-contact-{{ cmsattr($id ?? '') }}">{{ __('Enquire') }}</a>
 			@if($phone = preg_replace( '/[^+0-9]/', '', (string) cmsconfig($page, 'drive::dealer.data.telephone', '') ))
 				<a class="btn outline" href="tel:{{ $phone }}">{{ __('Call us') }}</a>
 			@endif

@@ -17,8 +17,6 @@
     }
 
     .vehicle-summary {
-        position: sticky;
-        top: 6rem;
         grid-row: span 2;
     }
 

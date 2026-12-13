@@ -30,8 +30,8 @@ msgstr "عکس‌های خودرو، اولین عکس در موجودی نما�
 #. content.vehicle.make
 #: schema.json
 msgctxt "fn"
-msgid "Make"
-msgstr "ساختن"
+msgid "Brand"
+msgstr "برند"
 
 #. content.vehicle.make
 #: schema.json
@@ -66,26 +66,26 @@ msgstr "نوع بدنه، خط موتور یا تجهیزات، مثلاً کو�
 #. content.vehicle.body
 #: schema.json
 msgctxt "fn"
-msgid "Body type"
-msgstr "نوع بدن"
+msgid "Vehicle type"
+msgstr "نوع وسیله نقلیه"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "fh"
-msgid "Body type used for filtering the inventory"
-msgstr "نوع کالای مورد استفاده برای فیلتر کردن موجودی"
+msgid "Vehicle type used for filtering the inventory"
+msgstr "نوع وسیله نقلیه مورد استفاده برای فیلتر کردن موجودی"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Saloon"
-msgstr "سالون"
+msgid "Saloon car"
+msgstr "اتومبیل سدان"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Estate"
-msgstr "املاک"
+msgid "Estate car"
+msgstr "استیت"
 
 #. content.vehicle.body
 #: schema.json
@@ -396,8 +396,8 @@ msgstr "فروخته‌شده"
 #. content.vehicle.reference
 #: schema.json
 msgctxt "fn"
-msgid "Stock number"
-msgstr "شمارهٔ قطعه"
+msgid "Vehicle number"
+msgstr "شمارهٔ وسیلهٔ نقلیه"
 
 #. content.vehicle.reference
 #: schema.json
@@ -450,8 +450,8 @@ msgstr "شبکه"
 #. content.vehicles.layout
 #: schema.json
 msgctxt "op"
-msgid "Feature"
-msgstr "ویژگی"
+msgid "Featured vehicle"
+msgstr "خودروی ویژه"
 
 #. content.vehicles.filters
 #: schema.json
@@ -462,8 +462,8 @@ msgstr "نمایش فیلترها"
 #. content.vehicles.filters
 #: schema.json
 msgctxt "fh"
-msgid "Allow visitors to filter the vehicles by make, body type, fuel and price"
-msgstr "به بازدیدکنندگان اجازه دهید خودروها را بر اساس برند، نوع بدنه، سوخت و قیمت فیلتر کنند."
+msgid "Allow visitors to filter the vehicles by brand, vehicle type, fuel and price"
+msgstr "به بازدیدکنندگان اجازه دهید خودروها را بر اساس برند، نوع خودرو، سوخت و قیمت فیلتر کنند."
 
 #. content.vehicles.parent-page
 #: schema.json

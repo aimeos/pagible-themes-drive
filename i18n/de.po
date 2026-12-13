@@ -30,8 +30,8 @@ msgstr "Fotos des Fahrzeugs; das erste davon ist im Bestand abgebildet"
 #. content.vehicle.make
 #: schema.json
 msgctxt "fn"
-msgid "Make"
-msgstr "Erstellen"
+msgid "Brand"
+msgstr "Marke"
 
 #. content.vehicle.make
 #: schema.json
@@ -66,26 +66,26 @@ msgstr "Karosserievarianten, Motorisierungen oder Ausstattungslinien, z. B. Coup
 #. content.vehicle.body
 #: schema.json
 msgctxt "fn"
-msgid "Body type"
-msgstr "Körperbau"
+msgid "Vehicle type"
+msgstr "Fahrzeugtyp"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "fh"
-msgid "Body type used for filtering the inventory"
-msgstr "Für die Filterung des Bestands verwendeter Körpertyp"
+msgid "Vehicle type used for filtering the inventory"
+msgstr "Fahrzeugtyp, der zur Filterung des Bestands verwendet wird"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Saloon"
-msgstr "Saloon"
+msgid "Saloon car"
+msgstr "Limousine"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Estate"
-msgstr "Nachlass"
+msgid "Estate car"
+msgstr "Kombi"
 
 #. content.vehicle.body
 #: schema.json
@@ -396,8 +396,8 @@ msgstr "Verkauft"
 #. content.vehicle.reference
 #: schema.json
 msgctxt "fn"
-msgid "Stock number"
-msgstr "Artikelnummer"
+msgid "Vehicle number"
+msgstr "Fahrzeugnummer"
 
 #. content.vehicle.reference
 #: schema.json
@@ -450,8 +450,8 @@ msgstr "Raster"
 #. content.vehicles.layout
 #: schema.json
 msgctxt "op"
-msgid "Feature"
-msgstr "Funktion"
+msgid "Featured vehicle"
+msgstr "Vorgestelltes Fahrzeug"
 
 #. content.vehicles.filters
 #: schema.json
@@ -462,8 +462,8 @@ msgstr "Filter anzeigen"
 #. content.vehicles.filters
 #: schema.json
 msgctxt "fh"
-msgid "Allow visitors to filter the vehicles by make, body type, fuel and price"
-msgstr "Besuchern die Möglichkeit geben, die Fahrzeuge nach Marke, Karosserietyp, Kraftstoffart und Preis zu filtern"
+msgid "Allow visitors to filter the vehicles by brand, vehicle type, fuel and price"
+msgstr "Besuchern die Möglichkeit geben, die Fahrzeuge nach Marke, Fahrzeugtyp, Kraftstoffart und Preis zu filtern"
 
 #. content.vehicles.parent-page
 #: schema.json

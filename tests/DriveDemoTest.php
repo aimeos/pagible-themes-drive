@@ -71,6 +71,7 @@ class DriveDemoTest extends ThemeTestAbstract
         $response->assertSeeInOrder( ['Technical data', '4.4 V8 biturbo', 'Consumption', '10.8 l/100 km'] );
         $response->assertSee( 'href="tel:+49895557240"', false );
         $response->assertSee( 'Ask about this vehicle' );
+        $response->assertSee( '>Enquire<', false );
         $response->assertSee( '"@type":"Car"', false );
         $response->assertSee( '"brand":{"@type":"Brand","name":"BMW"}', false );
         $response->assertSee( '"mileageFromOdometer":{"@type":"QuantitativeValue","value":36400,"unitCode":"KMT"}', false );

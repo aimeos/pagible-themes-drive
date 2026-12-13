@@ -30,8 +30,8 @@ msgstr "Nəqliyyat vasitəsinin şəkilləri, ilk şəkli inventarda göstərili
 #. content.vehicle.make
 #: schema.json
 msgctxt "fn"
-msgid "Make"
-msgstr "Et"
+msgid "Brand"
+msgstr "Marka"
 
 #. content.vehicle.make
 #: schema.json
@@ -66,26 +66,26 @@ msgstr "Bədən tərzi, mühərrik və ya avadanlıq xətti, məsələn, Coupé 
 #. content.vehicle.body
 #: schema.json
 msgctxt "fn"
-msgid "Body type"
-msgstr "Bədən tipi"
+msgid "Vehicle type"
+msgstr "Nəqliyyat növü"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "fh"
-msgid "Body type used for filtering the inventory"
-msgstr "İnventarı süzmək üçün istifadə olunan bədən tipi"
+msgid "Vehicle type used for filtering the inventory"
+msgstr "Anbarda filtrləmə üçün istifadə olunan nəqliyyat növü"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Saloon"
-msgstr "Saloon"
+msgid "Saloon car"
+msgstr "Salon avtomobili"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Estate"
-msgstr "Mülk"
+msgid "Estate car"
+msgstr "Universal avtomobil"
 
 #. content.vehicle.body
 #: schema.json
@@ -193,7 +193,7 @@ msgstr "Transmissiya"
 #: schema.json
 msgctxt "fh"
 msgid "Gearbox of the vehicle"
-msgstr ""
+msgstr "Nəqliyyat vasitəsinin transmissiyası"
 
 #. content.vehicle.transmission
 #: schema.json
@@ -396,8 +396,8 @@ msgstr "Satıldı"
 #. content.vehicle.reference
 #: schema.json
 msgctxt "fn"
-msgid "Stock number"
-msgstr "Anbar nömrəsi"
+msgid "Vehicle number"
+msgstr "Nəqliyyat vasitəsinin nömrəsi"
 
 #. content.vehicle.reference
 #: schema.json
@@ -450,8 +450,8 @@ msgstr "Şəbəkə"
 #. content.vehicles.layout
 #: schema.json
 msgctxt "op"
-msgid "Feature"
-msgstr "Xüsusiyyət"
+msgid "Featured vehicle"
+msgstr "Özəlləşdirilmiş nəqliyyat vasitəsi"
 
 #. content.vehicles.filters
 #: schema.json
@@ -462,8 +462,8 @@ msgstr "Filtrləri göstər"
 #. content.vehicles.filters
 #: schema.json
 msgctxt "fh"
-msgid "Allow visitors to filter the vehicles by make, body type, fuel and price"
-msgstr "Ziyarətçilərə avtomobilləri markasına, karoseriya tipinə, yanacağa və qiymətə görə süzgəcləməyə imkan verin"
+msgid "Allow visitors to filter the vehicles by brand, vehicle type, fuel and price"
+msgstr "Ziyarətçilərə markaya, nəqliyyat növünə, yanacağa və qiymətə görə filtrləməyə imkan verin"
 
 #. content.vehicles.parent-page
 #: schema.json

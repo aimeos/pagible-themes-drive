@@ -30,8 +30,8 @@ msgstr "Fotografii ale vehiculului; prima dintre ele este prezentată în invent
 #. content.vehicle.make
 #: schema.json
 msgctxt "fn"
-msgid "Make"
-msgstr "Creați"
+msgid "Brand"
+msgstr "Marcă"
 
 #. content.vehicle.make
 #: schema.json
@@ -66,26 +66,26 @@ msgstr "Tipul de caroserie, motorul sau gama de echipamente, de exemplu: Coupé 
 #. content.vehicle.body
 #: schema.json
 msgctxt "fn"
-msgid "Body type"
-msgstr "Tipul de siluetă"
+msgid "Vehicle type"
+msgstr "Tipul vehiculului"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "fh"
-msgid "Body type used for filtering the inventory"
-msgstr "Tipul de corp utilizat pentru filtrarea stocului"
+msgid "Vehicle type used for filtering the inventory"
+msgstr "Tipul de vehicul utilizat pentru filtrarea stocului"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Saloon"
-msgstr "Saloon"
+msgid "Saloon car"
+msgstr "Autoturism de tip sedan"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Estate"
-msgstr "Proprietate"
+msgid "Estate car"
+msgstr "Break"
 
 #. content.vehicle.body
 #: schema.json
@@ -396,8 +396,8 @@ msgstr "Vândut"
 #. content.vehicle.reference
 #: schema.json
 msgctxt "fn"
-msgid "Stock number"
-msgstr "Număr de stoc"
+msgid "Vehicle number"
+msgstr "Numărul vehiculului"
 
 #. content.vehicle.reference
 #: schema.json
@@ -450,8 +450,8 @@ msgstr "Tabel"
 #. content.vehicles.layout
 #: schema.json
 msgctxt "op"
-msgid "Feature"
-msgstr "Caracteristică"
+msgid "Featured vehicle"
+msgstr "Vehiculul prezentat"
 
 #. content.vehicles.filters
 #: schema.json
@@ -462,8 +462,8 @@ msgstr "Afișează filtrele"
 #. content.vehicles.filters
 #: schema.json
 msgctxt "fh"
-msgid "Allow visitors to filter the vehicles by make, body type, fuel and price"
-msgstr "Permiteți vizitatorilor să filtreze vehiculele după marcă, tipul caroseriei, tipul de combustibil și preț"
+msgid "Allow visitors to filter the vehicles by brand, vehicle type, fuel and price"
+msgstr "Permiteți vizitatorilor să filtreze vehiculele după marcă, tipul vehiculului, tipul de combustibil și preț"
 
 #. content.vehicles.parent-page
 #: schema.json

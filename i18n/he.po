@@ -30,8 +30,8 @@ msgstr "תמונות של הרכב; התמונה הראשונה מופיעה ב�
 #. content.vehicle.make
 #: schema.json
 msgctxt "fn"
-msgid "Make"
-msgstr "ליצור"
+msgid "Brand"
+msgstr "מותג"
 
 #. content.vehicle.make
 #: schema.json
@@ -66,26 +66,26 @@ msgstr "סוג מרכב, מנוע או רמת אבזור, לדוגמה: קופה
 #. content.vehicle.body
 #: schema.json
 msgctxt "fn"
-msgid "Body type"
-msgstr "מבנה גוף"
+msgid "Vehicle type"
+msgstr "סוג הרכב"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "fh"
-msgid "Body type used for filtering the inventory"
-msgstr "סוג המוצר המשמש לסינון המלאי"
+msgid "Vehicle type used for filtering the inventory"
+msgstr "סוג הרכב המשמש לסינון המלאי"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Saloon"
-msgstr "סלון"
+msgid "Saloon car"
+msgstr "מכונית סדאן"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Estate"
-msgstr "עיזבון"
+msgid "Estate car"
+msgstr "מכונית סטיישן"
 
 #. content.vehicle.body
 #: schema.json
@@ -396,8 +396,8 @@ msgstr "נמכר"
 #. content.vehicle.reference
 #: schema.json
 msgctxt "fn"
-msgid "Stock number"
-msgstr "מספר קטלוגי"
+msgid "Vehicle number"
+msgstr "מספר הרכב"
 
 #. content.vehicle.reference
 #: schema.json
@@ -450,8 +450,8 @@ msgstr "רשת"
 #. content.vehicles.layout
 #: schema.json
 msgctxt "op"
-msgid "Feature"
-msgstr "מאפיין"
+msgid "Featured vehicle"
+msgstr "רכב מומלץ"
 
 #. content.vehicles.filters
 #: schema.json
@@ -462,8 +462,8 @@ msgstr "הצגת מסננים"
 #. content.vehicles.filters
 #: schema.json
 msgctxt "fh"
-msgid "Allow visitors to filter the vehicles by make, body type, fuel and price"
-msgstr "אפשר למבקרים לסנן את הרכבים לפי יצרן, סוג מרכב, סוג דלק ומחיר"
+msgid "Allow visitors to filter the vehicles by brand, vehicle type, fuel and price"
+msgstr "אפשר למבקרים לסנן את הרכבים לפי מותג, סוג רכב, דלק ומחיר"
 
 #. content.vehicles.parent-page
 #: schema.json

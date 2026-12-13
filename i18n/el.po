@@ -30,8 +30,8 @@ msgstr "Φωτογραφίες του οχήματος· η πρώτη εμφα�
 #. content.vehicle.make
 #: schema.json
 msgctxt "fn"
-msgid "Make"
-msgstr "Δημιουργία"
+msgid "Brand"
+msgstr "Μάρκα"
 
 #. content.vehicle.make
 #: schema.json
@@ -66,26 +66,26 @@ msgstr "Τύπος αμαξώματος, κινητήρας ή σειρά εξο
 #. content.vehicle.body
 #: schema.json
 msgctxt "fn"
-msgid "Body type"
-msgstr "Σωματότυπος"
+msgid "Vehicle type"
+msgstr "Τύπος οχήματος"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "fh"
-msgid "Body type used for filtering the inventory"
-msgstr "Τύπος προϊόντος που χρησιμοποιείται για το φιλτράρισμα του αποθέματος"
+msgid "Vehicle type used for filtering the inventory"
+msgstr "Τύπος οχήματος που χρησιμοποιείται για το φιλτράρισμα του αποθέματος"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Saloon"
-msgstr "Σαλόνι"
+msgid "Saloon car"
+msgstr "Σεντάν"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Estate"
-msgstr "Κτήμα"
+msgid "Estate car"
+msgstr "Στέισον βάγκον"
 
 #. content.vehicle.body
 #: schema.json
@@ -396,8 +396,8 @@ msgstr "Πωλήθηκε"
 #. content.vehicle.reference
 #: schema.json
 msgctxt "fn"
-msgid "Stock number"
-msgstr "Αριθμός αποθέματος"
+msgid "Vehicle number"
+msgstr "Αριθμός οχήματος"
 
 #. content.vehicle.reference
 #: schema.json
@@ -450,8 +450,8 @@ msgstr "Πλέγμα"
 #. content.vehicles.layout
 #: schema.json
 msgctxt "op"
-msgid "Feature"
-msgstr "Χαρακτηριστικό"
+msgid "Featured vehicle"
+msgstr "Προτεινόμενο όχημα"
 
 #. content.vehicles.filters
 #: schema.json
@@ -462,8 +462,8 @@ msgstr "Εμφάνιση φίλτρων"
 #. content.vehicles.filters
 #: schema.json
 msgctxt "fh"
-msgid "Allow visitors to filter the vehicles by make, body type, fuel and price"
-msgstr "Δώστε τη δυνατότητα στους επισκέπτες να φιλτράρουν τα οχήματα ανά μάρκα, τύπο αμαξώματος, καύσιμο και τιμή"
+msgid "Allow visitors to filter the vehicles by brand, vehicle type, fuel and price"
+msgstr "Δώστε τη δυνατότητα στους επισκέπτες να φιλτράρουν τα οχήματα ανά μάρκα, τύπο οχήματος, καύσιμο και τιμή"
 
 #. content.vehicles.parent-page
 #: schema.json

@@ -30,8 +30,8 @@ msgstr "Fotók a járműről; az első a leltárban szerepel"
 #. content.vehicle.make
 #: schema.json
 msgctxt "fn"
-msgid "Make"
-msgstr "Készítsd el"
+msgid "Brand"
+msgstr "Márka"
 
 #. content.vehicle.make
 #: schema.json
@@ -66,26 +66,26 @@ msgstr "Karosszériaváltozat, motor vagy felszereltségi szint, pl. Coupé xDri
 #. content.vehicle.body
 #: schema.json
 msgctxt "fn"
-msgid "Body type"
-msgstr "Testalkat"
+msgid "Vehicle type"
+msgstr "Járműtípus"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "fh"
-msgid "Body type used for filtering the inventory"
-msgstr "A készlet szűréséhez használt testtípus"
+msgid "Vehicle type used for filtering the inventory"
+msgstr "A készlet szűréséhez használt járműtípus"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Saloon"
-msgstr "Szalon"
+msgid "Saloon car"
+msgstr "Szedán"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Estate"
-msgstr "Birtok"
+msgid "Estate car"
+msgstr "Kombi"
 
 #. content.vehicle.body
 #: schema.json
@@ -396,8 +396,8 @@ msgstr "Eladva"
 #. content.vehicle.reference
 #: schema.json
 msgctxt "fn"
-msgid "Stock number"
-msgstr "Cikkszám"
+msgid "Vehicle number"
+msgstr "Járműszám"
 
 #. content.vehicle.reference
 #: schema.json
@@ -450,8 +450,8 @@ msgstr "Rács"
 #. content.vehicles.layout
 #: schema.json
 msgctxt "op"
-msgid "Feature"
-msgstr "Funkció"
+msgid "Featured vehicle"
+msgstr "Kiemelt jármű"
 
 #. content.vehicles.filters
 #: schema.json
@@ -462,8 +462,8 @@ msgstr "Szűrők megjelenítése"
 #. content.vehicles.filters
 #: schema.json
 msgctxt "fh"
-msgid "Allow visitors to filter the vehicles by make, body type, fuel and price"
-msgstr "Lehetővé teszi a látogatók számára, hogy a járműveket márka, karosszériatípus, üzemanyag-típus és ár szerint szűrjék"
+msgid "Allow visitors to filter the vehicles by brand, vehicle type, fuel and price"
+msgstr "Lehetővé teszi a látogatók számára, hogy a járműveket márka, járműtípus, üzemanyag és ár szerint szűrjék"
 
 #. content.vehicles.parent-page
 #: schema.json

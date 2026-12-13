@@ -30,8 +30,8 @@ msgstr "Fotografie vozidla; první z nich je zobrazena v seznamu"
 #. content.vehicle.make
 #: schema.json
 msgctxt "fn"
-msgid "Make"
-msgstr "Vytvořit"
+msgid "Brand"
+msgstr "Značka"
 
 #. content.vehicle.make
 #: schema.json
@@ -66,26 +66,26 @@ msgstr "Varianta karoserie, motorizace nebo výbavová řada, např. Coupé xDri
 #. content.vehicle.body
 #: schema.json
 msgctxt "fn"
-msgid "Body type"
-msgstr "Postava"
+msgid "Vehicle type"
+msgstr "Typ vozidla"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "fh"
-msgid "Body type used for filtering the inventory"
-msgstr "Typ položky použitý pro filtrování skladových zásob"
+msgid "Vehicle type used for filtering the inventory"
+msgstr "Typ vozidla použitý pro filtrování skladových zásob"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Saloon"
-msgstr "Salón"
+msgid "Saloon car"
+msgstr "Sedan"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Estate"
-msgstr "Pozemek"
+msgid "Estate car"
+msgstr "Kombi"
 
 #. content.vehicle.body
 #: schema.json
@@ -396,8 +396,8 @@ msgstr "Prodáno"
 #. content.vehicle.reference
 #: schema.json
 msgctxt "fn"
-msgid "Stock number"
-msgstr "Skladové číslo"
+msgid "Vehicle number"
+msgstr "Číslo vozidla"
 
 #. content.vehicle.reference
 #: schema.json
@@ -450,8 +450,8 @@ msgstr "Mřížka"
 #. content.vehicles.layout
 #: schema.json
 msgctxt "op"
-msgid "Feature"
-msgstr "Funkce"
+msgid "Featured vehicle"
+msgstr "Vybrané vozidlo"
 
 #. content.vehicles.filters
 #: schema.json
@@ -462,8 +462,8 @@ msgstr "Zobrazit filtry"
 #. content.vehicles.filters
 #: schema.json
 msgctxt "fh"
-msgid "Allow visitors to filter the vehicles by make, body type, fuel and price"
-msgstr "Umožněte návštěvníkům filtrovat vozidla podle značky, typu karoserie, druhu paliva a ceny"
+msgid "Allow visitors to filter the vehicles by brand, vehicle type, fuel and price"
+msgstr "Umožněte návštěvníkům filtrovat vozidla podle značky, typu vozidla, druhu paliva a ceny"
 
 #. content.vehicles.parent-page
 #: schema.json

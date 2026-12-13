@@ -30,8 +30,8 @@ msgstr "Bilder av kjøretøyet; det første vises i varelisten"
 #. content.vehicle.make
 #: schema.json
 msgctxt "fn"
-msgid "Make"
-msgstr "Lag"
+msgid "Brand"
+msgstr "Merke"
 
 #. content.vehicle.make
 #: schema.json
@@ -66,26 +66,26 @@ msgstr "Karosseritype, motor eller utstyrsvariant, f.eks. Coupé xDrive M Sport"
 #. content.vehicle.body
 #: schema.json
 msgctxt "fn"
-msgid "Body type"
-msgstr "Kroppstype"
+msgid "Vehicle type"
+msgstr "Kjøretøytype"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "fh"
-msgid "Body type used for filtering the inventory"
-msgstr "Varegruppe som brukes til å filtrere varelageret"
+msgid "Vehicle type used for filtering the inventory"
+msgstr "Kjøretøytype som brukes til å filtrere varelageret"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Saloon"
-msgstr "Saloon"
+msgid "Saloon car"
+msgstr "Personbil"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Estate"
-msgstr "Eiendom"
+msgid "Estate car"
+msgstr "Stasjonsvogn"
 
 #. content.vehicle.body
 #: schema.json
@@ -396,8 +396,8 @@ msgstr "Solgt"
 #. content.vehicle.reference
 #: schema.json
 msgctxt "fn"
-msgid "Stock number"
-msgstr "Varenummer"
+msgid "Vehicle number"
+msgstr "Kjøretøynummer"
 
 #. content.vehicle.reference
 #: schema.json
@@ -450,8 +450,8 @@ msgstr "Rutenett"
 #. content.vehicles.layout
 #: schema.json
 msgctxt "op"
-msgid "Feature"
-msgstr "Funksjon"
+msgid "Featured vehicle"
+msgstr "Utvalt kjøretøy"
 
 #. content.vehicles.filters
 #: schema.json
@@ -462,8 +462,8 @@ msgstr "Vis filtre"
 #. content.vehicles.filters
 #: schema.json
 msgctxt "fh"
-msgid "Allow visitors to filter the vehicles by make, body type, fuel and price"
-msgstr "Gi besøkende muligheten til å filtrere kjøretøyene etter merke, karosseritype, drivstoff og pris"
+msgid "Allow visitors to filter the vehicles by brand, vehicle type, fuel and price"
+msgstr "Gi besøkende muligheten til å filtrere kjøretøyene etter merke, kjøretøytype, drivstoff og pris"
 
 #. content.vehicles.parent-page
 #: schema.json

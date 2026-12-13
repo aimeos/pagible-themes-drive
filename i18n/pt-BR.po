@@ -30,8 +30,8 @@ msgstr "Fotos do veículo; a primeira delas aparece no inventário"
 #. content.vehicle.make
 #: schema.json
 msgctxt "fn"
-msgid "Make"
-msgstr "Fazer"
+msgid "Brand"
+msgstr "Marca"
 
 #. content.vehicle.make
 #: schema.json
@@ -66,26 +66,26 @@ msgstr "Tipo de carroceria, motor ou linha de equipamentos, por exemplo: Coupé 
 #. content.vehicle.body
 #: schema.json
 msgctxt "fn"
-msgid "Body type"
-msgstr "Tipo físico"
+msgid "Vehicle type"
+msgstr "Tipo de veículo"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "fh"
-msgid "Body type used for filtering the inventory"
-msgstr "Tipo de produto utilizado para filtrar o estoque"
+msgid "Vehicle type used for filtering the inventory"
+msgstr "Tipo de veículo utilizado para filtrar o estoque"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Saloon"
-msgstr "Salão"
+msgid "Saloon car"
+msgstr "Sedã"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Estate"
-msgstr "Patrimônio"
+msgid "Estate car"
+msgstr "Perua"
 
 #. content.vehicle.body
 #: schema.json
@@ -396,8 +396,8 @@ msgstr "Vendido"
 #. content.vehicle.reference
 #: schema.json
 msgctxt "fn"
-msgid "Stock number"
-msgstr "Número de estoque"
+msgid "Vehicle number"
+msgstr "Número do veículo"
 
 #. content.vehicle.reference
 #: schema.json
@@ -450,8 +450,8 @@ msgstr "Grade"
 #. content.vehicles.layout
 #: schema.json
 msgctxt "op"
-msgid "Feature"
-msgstr "Destaque"
+msgid "Featured vehicle"
+msgstr "Veículo em destaque"
 
 #. content.vehicles.filters
 #: schema.json
@@ -462,8 +462,8 @@ msgstr "Mostrar filtros"
 #. content.vehicles.filters
 #: schema.json
 msgctxt "fh"
-msgid "Allow visitors to filter the vehicles by make, body type, fuel and price"
-msgstr "Permita que os visitantes filtrem os veículos por marca, tipo de carroceria, combustível e preço"
+msgid "Allow visitors to filter the vehicles by brand, vehicle type, fuel and price"
+msgstr "Permita que os visitantes filtrem os veículos por marca, tipo de veículo, combustível e preço"
 
 #. content.vehicles.parent-page
 #: schema.json

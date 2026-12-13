@@ -29,7 +29,7 @@ msgstr ""
 #. content.vehicle.make
 #: schema.json
 msgctxt "fn"
-msgid "Make"
+msgid "Brand"
 msgstr ""
 
 #. content.vehicle.make
@@ -65,25 +65,25 @@ msgstr ""
 #. content.vehicle.body
 #: schema.json
 msgctxt "fn"
-msgid "Body type"
+msgid "Vehicle type"
 msgstr ""
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "fh"
-msgid "Body type used for filtering the inventory"
+msgid "Vehicle type used for filtering the inventory"
 msgstr ""
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Saloon"
+msgid "Saloon car"
 msgstr ""
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Estate"
+msgid "Estate car"
 msgstr ""
 
 #. content.vehicle.body
@@ -395,7 +395,7 @@ msgstr ""
 #. content.vehicle.reference
 #: schema.json
 msgctxt "fn"
-msgid "Stock number"
+msgid "Vehicle number"
 msgstr ""
 
 #. content.vehicle.reference
@@ -449,7 +449,7 @@ msgstr ""
 #. content.vehicles.layout
 #: schema.json
 msgctxt "op"
-msgid "Feature"
+msgid "Featured vehicle"
 msgstr ""
 
 #. content.vehicles.filters
@@ -461,7 +461,7 @@ msgstr ""
 #. content.vehicles.filters
 #: schema.json
 msgctxt "fh"
-msgid "Allow visitors to filter the vehicles by make, body type, fuel and price"
+msgid "Allow visitors to filter the vehicles by brand, vehicle type, fuel and price"
 msgstr ""
 
 #. content.vehicles.parent-page

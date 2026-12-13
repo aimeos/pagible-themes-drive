@@ -30,8 +30,8 @@ msgstr "Sõiduki fotod, millest esimene on esitatud inventarinimekirjas"
 #. content.vehicle.make
 #: schema.json
 msgctxt "fn"
-msgid "Make"
-msgstr "Tee"
+msgid "Brand"
+msgstr "Kaubamärk"
 
 #. content.vehicle.make
 #: schema.json
@@ -66,26 +66,26 @@ msgstr "Kerevariant, mootor või varustustase, nt Coupé xDrive M Sport"
 #. content.vehicle.body
 #: schema.json
 msgctxt "fn"
-msgid "Body type"
-msgstr "Kehatüüp"
+msgid "Vehicle type"
+msgstr "Sõiduki tüüp"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "fh"
-msgid "Body type used for filtering the inventory"
-msgstr "Varude filtreerimiseks kasutatav kehatüüp"
+msgid "Vehicle type used for filtering the inventory"
+msgstr "Varude filtreerimiseks kasutatav sõidukitüüp"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Saloon"
-msgstr "Saloon"
+msgid "Saloon car"
+msgstr "Sedaan"
 
 #. content.vehicle.body
 #: schema.json
 msgctxt "op"
-msgid "Estate"
-msgstr "Kinnisvara"
+msgid "Estate car"
+msgstr "Kombi"
 
 #. content.vehicle.body
 #: schema.json
@@ -396,8 +396,8 @@ msgstr "Müüdud"
 #. content.vehicle.reference
 #: schema.json
 msgctxt "fn"
-msgid "Stock number"
-msgstr "Kaubakood"
+msgid "Vehicle number"
+msgstr "Sõiduki number"
 
 #. content.vehicle.reference
 #: schema.json
@@ -450,8 +450,8 @@ msgstr "Võrk"
 #. content.vehicles.layout
 #: schema.json
 msgctxt "op"
-msgid "Feature"
-msgstr "Funktsioon"
+msgid "Featured vehicle"
+msgstr "Esile tõstetud sõiduk"
 
 #. content.vehicles.filters
 #: schema.json
@@ -462,8 +462,8 @@ msgstr "Näita filtreid"
 #. content.vehicles.filters
 #: schema.json
 msgctxt "fh"
-msgid "Allow visitors to filter the vehicles by make, body type, fuel and price"
-msgstr "Võimaldage külastajatel sõidukeid filtreerida marki, keretüübi, kütuse ja hinna järgi"
+msgid "Allow visitors to filter the vehicles by brand, vehicle type, fuel and price"
+msgstr "Võimaldage külastajatel sõidukeid filtreerida marki, sõidukitüübi, kütuse ja hinna järgi"
 
 #. content.vehicles.parent-page
 #: schema.json
