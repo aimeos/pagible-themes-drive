@@ -20,7 +20,7 @@ class DriveDemo extends AbstractDemo
 {
     /** @var array<string, string> Meta descriptions keyed by page path */
     protected const DESCRIPTIONS = [
-        'inventory' => 'Browse the inspected used and nearly new cars at Halden Automobile in Munich: sports cars, SUVs, estates and electric cars with warranty and transparent prices.',
+        'cars' => 'Browse the inspected used and nearly new cars at Halden Automobile in Munich: sports cars, SUVs, estates and electric cars with warranty and transparent prices.',
         'financing' => 'Car leasing, financing and trade-in at Halden Automobile in Munich: compare plans, example rates and get a fair offer for your current car.',
         'service' => 'Inspection, tyres, bodywork and EV service at the Halden Automobile workshop in Munich, with a free courtesy car and online booking.',
         'visit' => 'Visit the Halden Automobile showroom in Munich-Freimann: opening hours, directions and test drive booking.',
@@ -252,20 +252,20 @@ class DriveDemo extends AbstractDemo
 
 
     /**
-     * Creates the inventory page with the vehicle detail pages below the home page.
+     * Creates the cars page with the vehicle detail pages below the home page.
      *
      * @param PageView $home Home page
-     * @param string $inventoryId Pre-assigned ID of the inventory page
+     * @param string $carsId Pre-assigned ID of the cars page
      * @return static Same object for fluent calls
      */
-    protected function addInventory( PageView $home, string $inventoryId ) : static
+    protected function addCars( PageView $home, string $carsId ) : static
     {
-        $inventory = $this->page( [
-            'id' => $inventoryId,
+        $cars = $this->page( [
+            'id' => $carsId,
             'lang' => 'en',
-            'name' => 'Inventory',
+            'name' => 'Cars',
             'title' => 'Used Cars & Nearly New Cars in Munich | Halden Automobile',
-            'path' => 'inventory',
+            'path' => 'cars',
             'type' => 'page',
             'status' => 1,
         ], [
@@ -284,7 +284,7 @@ class DriveDemo extends AbstractDemo
                 'title' => 'Find your *next car*',
                 'layout' => 'grid',
                 'filters' => true,
-                'parent-page' => ['value' => $inventoryId, 'label' => 'Inventory'],
+                'parent-page' => ['value' => $carsId, 'label' => 'Cars'],
                 'order' => '_lft',
                 'limit' => 12,
             ]],
@@ -299,7 +299,7 @@ class DriveDemo extends AbstractDemo
         ], $home );
 
         foreach( $this->vehicles() as $slug => $vehicle ) {
-            $this->vehicle( $slug, $vehicle, $inventory );
+            $this->vehicle( $slug, $vehicle, $cars );
         }
 
         return $this;
@@ -460,7 +460,7 @@ class DriveDemo extends AbstractDemo
     {
         return $this->element ??= $this->saveElement( 'cards', 'Halden Automobile footer', ['title' => 'Drive with us', 'cards' => [
             ['title' => 'Halden Automobile', 'text' => 'Inspected used cars, leasing and an all-makes workshop from our family business in Munich since 1962.'],
-            ['title' => 'Cars', 'text' => "- [Sports cars](/inventory?body=coupe#stock)\n- [SUVs](/inventory?body=suv#stock)\n- [Electric cars](/inventory?fuel=electric#stock)"],
+            ['title' => 'Cars', 'text' => "- [Sports cars](/cars?body=coupe#stock)\n- [SUVs](/cars?body=suv#stock)\n- [Electric cars](/cars?fuel=electric#stock)"],
             ['title' => 'Services', 'text' => "- [Leasing & financing](/financing)\n- [Trade-in](/financing#trade-in)\n- [Workshop](/service)"],
             ['title' => 'Showroom', 'text' => "Ingolstädter Straße 88\n80939 München\n\nhello@halden-automobile.example"],
         ]] );
@@ -481,10 +481,10 @@ class DriveDemo extends AbstractDemo
     /**
      * Creates the Halden Automobile home page and returns it.
      *
-     * @param string $inventoryId Pre-assigned ID of the inventory page
+     * @param string $carsId Pre-assigned ID of the cars page
      * @return PageView Home page
      */
-    protected function home( string $inventoryId ) : PageView
+    protected function home( string $carsId ) : PageView
     {
         $elementId = $this->element();
         $fileId = $this->file();
@@ -528,7 +528,7 @@ class DriveDemo extends AbstractDemo
                 'subtitle' => 'Car dealer in Munich since 1962',
                 'text' => '64 inspected sports cars, SUVs and electric cars with warranty, fair trade-in prices and financing in one afternoon.',
                 'buttons' => [
-                    ['label' => 'Browse inventory', 'url' => '/inventory'],
+                    ['label' => 'Browse cars', 'url' => '/cars'],
                     ['label' => 'Book a test drive', 'url' => '/visit#test-drive'],
                 ],
                 'background' => ['id' => $this->img( 'panamera' ), 'type' => 'file'],
@@ -539,14 +539,14 @@ class DriveDemo extends AbstractDemo
                 'title' => 'Fresh in the *showroom*',
                 'text' => 'Inspected, detailed and ready for a test drive this week.',
                 'layout' => 'feature',
-                'parent-page' => ['value' => $inventoryId, 'label' => 'Inventory'],
+                'parent-page' => ['value' => $carsId, 'label' => 'Cars'],
                 'order' => '_lft',
                 'limit' => 6,
             ]],
             ['id' => Utils::uid(), 'type' => 'cards', 'group' => 'main', 'data' => [
                 'title' => 'Everything for your car',
                 'cards' => [
-                    ['title' => 'Buy', 'text' => '64 inspected cars with warranty and full service history.', 'url' => '/inventory', 'file' => ['id' => $this->img( 'amgcity' ), 'type' => 'file']],
+                    ['title' => 'Buy', 'text' => '64 inspected cars with warranty and full service history.', 'url' => '/cars', 'file' => ['id' => $this->img( 'amgcity' ), 'type' => 'file']],
                     ['title' => 'Finance & lease', 'text' => 'Offers from six banks compared for you, decision within an hour.', 'url' => '/financing', 'file' => ['id' => $this->img( 'dashboard' ), 'type' => 'file']],
                     ['title' => 'Service', 'text' => 'All-makes workshop with fixed prices and a free courtesy car.', 'url' => '/service', 'file' => ['id' => $this->img( 'mechanic' ), 'type' => 'file']],
                     ['title' => 'Trade-in', 'text' => 'A binding offer for your current car within one working day.', 'url' => '/financing#trade-in', 'file' => ['id' => $this->img( 'handshake' ), 'type' => 'file']],
@@ -703,10 +703,10 @@ SVG;
      */
     protected function pages() : void
     {
-        $inventoryId = ( new PageView() )->newUniqueId();
-        $home = $this->home( $inventoryId );
+        $carsId = ( new PageView() )->newUniqueId();
+        $home = $this->home( $carsId );
 
-        $this->addInventory( $home, $inventoryId )
+        $this->addCars( $home, $carsId )
             ->addFinancing( $home )
             ->addService( $home )
             ->addVisit( $home );
@@ -714,14 +714,14 @@ SVG;
 
 
     /**
-     * Creates a hidden vehicle detail page below the inventory page.
+     * Creates a hidden vehicle detail page below the cars page.
      *
-     * @param string $slug URL segment of the vehicle below the inventory path
+     * @param string $slug URL segment of the vehicle below the cars path
      * @param array<string, mixed> $vehicle Vehicle data incl. the photo keys in "photos"
-     * @param PageView $inventory Inventory page
+     * @param PageView $cars Cars page
      * @return PageView Created vehicle page
      */
-    protected function vehicle( string $slug, array $vehicle, PageView $inventory ) : PageView
+    protected function vehicle( string $slug, array $vehicle, PageView $cars ) : PageView
     {
         $name = $vehicle['make'] . ' ' . $vehicle['model'];
         $fileIds = array_map( fn( $key ) => $this->img( $key ), $vehicle['photos'] );
@@ -739,7 +739,7 @@ SVG;
             'lang' => 'en',
             'name' => $name,
             'title' => $title,
-            'path' => 'inventory/' . $slug,
+            'path' => 'cars/' . $slug,
             'type' => 'vehicle',
             'status' => 2,
             'meta' => [
@@ -755,7 +755,7 @@ SVG;
             ],
         ], [
             ['id' => Utils::uid(), 'type' => 'drive::vehicle', 'group' => 'main', 'data' => $data],
-        ], $inventory );
+        ], $cars );
     }
 
 

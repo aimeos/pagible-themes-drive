@@ -58,7 +58,7 @@ class DriveDemoTest extends ThemeTestAbstract
 
     public function testVehicle() : void
     {
-        $response = $this->get( '/inventory/bmw-m5-competition' );
+        $response = $this->get( '/cars/bmw-m5-competition' );
 
         $response->assertOk();
         $response->assertSee( 'type-vehicle', false );
@@ -77,7 +77,7 @@ class DriveDemoTest extends ThemeTestAbstract
         $response->assertSee( '"mileageFromOdometer":{"@type":"QuantitativeValue","value":36400,"unitCode":"KMT"}', false );
         $response->assertSee( '"availability":"https://schema.org/InStock"', false );
 
-        $this->get( '/inventory/ford-mustang-gt' )
+        $this->get( '/cars/ford-mustang-gt' )
             ->assertSee( 'Ask about similar vehicles' )
             ->assertSee( '"availability":"https://schema.org/SoldOut"', false );
     }
@@ -85,7 +85,7 @@ class DriveDemoTest extends ThemeTestAbstract
 
     public function testVehicles() : void
     {
-        $response = $this->get( '/inventory' );
+        $response = $this->get( '/cars' );
 
         $response->assertOk();
         $response->assertSee( 'class="vehicle-filters"', false );
@@ -93,7 +93,7 @@ class DriveDemoTest extends ThemeTestAbstract
         $response->assertSee( '<option value="suv" >SUV</option>', false );
         $response->assertSee( 'Vehicles found: <strong>18</strong>', false );
         $response->assertSee( 'class="vehicle-list layout-grid"', false );
-        $response->assertSee( 'href="http://localhost/inventory/porsche-911-gt3"', false );
+        $response->assertSee( 'href="http://localhost/cars/porsche-911-gt3"', false );
         $response->assertSee( '"@type":"ItemList"', false );
         $response->assertSee( '<span class="status">Sold</span>', false );
         $response->assertSee( '<span class="status">Reserved</span>', false );
@@ -103,13 +103,13 @@ class DriveDemoTest extends ThemeTestAbstract
         $response->assertSee( 'p=2', false );
         $response->assertDontSee( 'Tesla Model 3' );
 
-        $this->get( '/inventory?p=2' )->assertSee( 'Tesla Model 3' )->assertDontSee( 'Porsche 911 GT3' );
+        $this->get( '/cars?p=2' )->assertSee( 'Tesla Model 3' )->assertDontSee( 'Porsche 911 GT3' );
     }
 
 
     public function testVehiclesFilter() : void
     {
-        $response = $this->get( '/inventory?fuel=electric&sort=price' );
+        $response = $this->get( '/cars?fuel=electric&sort=price' );
 
         $response->assertOk();
         $response->assertSee( 'Vehicles found: <strong>3</strong>', false );
@@ -117,18 +117,18 @@ class DriveDemoTest extends ThemeTestAbstract
         $response->assertSeeInOrder( ['Tesla Model 3', 'Tesla Model Y', 'Tesla Model S'] );
         $response->assertDontSee( 'Porsche 911 GT3' );
 
-        $response = $this->get( '/inventory?body=suv&price=40000' );
+        $response = $this->get( '/cars?body=suv&price=40000' );
 
         $response->assertSee( 'Vehicles found: <strong>2</strong>', false );
         $response->assertSee( 'Audi Q5' );
         $response->assertSee( 'Tesla Model Y' );
 
-        $this->get( '/inventory?make=Unknown&sort=bogus' )
+        $this->get( '/cars?make=Unknown&sort=bogus' )
             ->assertOk()
             ->assertSee( 'Vehicles found: <strong>18</strong>', false )
             ->assertDontSee( 'Clear filters' );
 
-        $this->get( '/inventory?make=Ford&fuel=diesel' )->assertSee( 'No vehicles match your search' );
+        $this->get( '/cars?make=Ford&fuel=diesel' )->assertSee( 'No vehicles match your search' );
     }
 
 
@@ -136,7 +136,7 @@ class DriveDemoTest extends ThemeTestAbstract
     {
         foreach( ['porsche-911-gt3' => ['price', 'none'], 'mercedes-amg-gt-r' => ['make', ' '], 'bmw-m5-competition' => ['status', 'unknown']] as $path => [$key, $value] )
         {
-            $page = PageView::where( 'path', 'inventory/' . $path )->firstOrFail();
+            $page = PageView::where( 'path', 'cars/' . $path )->firstOrFail();
             $content = $page->content;
             $content[0]->data->{$key} = $value;
             $content[0]->data->regular = 10;
@@ -144,7 +144,7 @@ class DriveDemoTest extends ThemeTestAbstract
             $page->variant->update( ['content' => $content] );
         }
 
-        $response = $this->get( '/inventory' );
+        $response = $this->get( '/cars' );
 
         $response->assertOk();
         $response->assertSee( 'Vehicles found: <strong>16</strong>', false );
@@ -155,13 +155,13 @@ class DriveDemoTest extends ThemeTestAbstract
         $response->assertDontSee( '€10<', false );
         $response->assertSee( '36,400 mi' );
 
-        $this->get( '/inventory/porsche-911-gt3' )->assertOk()->assertDontSee( '"offers"', false );
+        $this->get( '/cars/porsche-911-gt3' )->assertOk()->assertDontSee( '"offers"', false );
     }
 
 
     public function testPages() : void
     {
-        foreach( ['/inventory', '/financing', '/service', '/visit'] as $path ) {
+        foreach( ['/cars', '/financing', '/service', '/visit'] as $path ) {
             $this->get( $path )->assertOk();
         }
 
