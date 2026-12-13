@@ -9,6 +9,14 @@
     gap: 2.5rem;
 }
 
+.vehicle-gallery,
+.vehicle-summary,
+.vehicle-details {
+    width: 100%;
+    max-width: 52rem;
+    margin-inline: auto;
+}
+
 @media (min-width: 1024px) {
     .vehicle {
         grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
@@ -171,10 +179,6 @@
     margin: 1.25rem 0 0;
     color: var(--pico-muted-color);
     font-size: 0.85rem;
-}
-
-.vehicle-details {
-    max-width: 52rem;
 }
 
 .vehicle-details section + section {
