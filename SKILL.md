@@ -14,9 +14,9 @@ Drive looks like a well lit, modern showroom: the cars are the hero, shown large
 
 ## Sources of truth
 
-- Use `schema.json` for theme tokens, page types, the `drive::dealer` config and the `drive::vehicles` element.
+- Use `schema.json` for theme tokens, page types, the `drive::dealer` config and the `drive::vehicle` and `drive::vehicles` elements.
 - Use `public/cms.css` for tokens, topbar, header, typography, orange headline lines, buttons, footer and the mobile action bar.
-- Use `views/vehicles.blade.php` with `public/vehicles.css` for the inventory and `views/hero.blade.php` with `public/hero.css` for the background and split hero.
+- Use `src/Actions/Vehicles.php`, `views/vehicles.blade.php` and `views/vehicle-item.blade.php` with `public/vehicles.css` for the inventory, `views/vehicle.blade.php` with `public/vehicle.css` for the vehicle detail pages and `views/hero.blade.php` with `public/hero.css` for the background and split hero.
 - Reuse the generic Pagible content views and only restyle them with the per-element CSS files.
 
 ## Visual language
@@ -34,7 +34,8 @@ Drive looks like a well lit, modern showroom: the cars are the hero, shown large
 
 - Header: announcement bar, logo, phone link, uppercase menu with an orange underline for the active page and an orange "Book a test drive" button from the `booking` config.
 - Hero: a `background` image fills the hero edge to edge with a dark gradient and the text at the bottom start; without background, a split hero with the photo bleeding to the screen edge.
-- Vehicles: `drive::vehicles` cards with 16:10 photos, badge or status pill, name, trim, spec chips (year, mileage, fuel, transmission, power), price with struck previous price and monthly rate; sold cars are greyed out. `feature` makes the first car a 2×2 tile, `list` puts the photo next to the details.
+- Vehicle pages: hidden pages of type `vehicle` below the inventory page, each with one `drive::vehicle` element: photo slideshow next to a sticky summary (status, make, model, price, key facts, enquiry and call buttons), then description, equipment, technical data and an enquiry form.
+- Vehicles: `drive::vehicles` lists the vehicle pages below its parent page with optional brand, vehicle type, fuel, maximum price and sort filters and pagination; cards with 16:10 photos, badge or status pill, name, trim, spec chips (year, mileage, fuel, transmission, power), price with struck previous price and monthly rate; sold cars are greyed out. `feature` makes the first car a 2×2 tile, `list` puts the photo next to the details.
 - Cards: dark photo tiles or numbered text cards. Figures: large tabular numbers with a top rule. Image-text: photo with an orange corner. Pricing: bordered cards, highlight in ink with an orange top edge and badge. Testimonials: bordered cards with an orange quote mark. Timeline: numbered square markers.
 - Footer: address, brands, opening hours and notice from the dealer config; on phones a sticky call and test drive bar.
 
@@ -42,7 +43,8 @@ Drive looks like a well lit, modern showroom: the cars are the hero, shown large
 
 - Keep all drive-specific PHP, Blade, CSS, translations, tests and schema entries in `themes/drive`.
 - Use the `--pico-*` variables for colors; literal colors only for the always-ink header, footer, hero, call to action, table header, timeline markers and highlighted pricing item.
-- Vehicles without name or numeric price must not render, also not in the structured data.
+- Vehicles without brand or numeric price must not be listed, also not in the structured data.
+- Filter and sort values are only accepted if they are offered in the form; options only list values used by the vehicles.
 - Translate all frontend and admin strings.
 - Do not use `@php` or `@endphp` in Blade templates.
 - Keep hover motion behind `prefers-reduced-motion: no-preference`.

@@ -252,14 +252,16 @@ class DriveDemo extends AbstractDemo
 
 
     /**
-     * Creates the inventory page below the home page.
+     * Creates the inventory page with the vehicle detail pages below the home page.
      *
      * @param PageView $home Home page
+     * @param string $inventoryId Pre-assigned ID of the inventory page
      * @return static Same object for fluent calls
      */
-    protected function addInventory( PageView $home ) : static
+    protected function addInventory( PageView $home, string $inventoryId ) : static
     {
-        $this->page( [
+        $inventory = $this->page( [
+            'id' => $inventoryId,
             'lang' => 'en',
             'name' => 'Inventory',
             'title' => 'Used Cars & Nearly New Cars in Munich | Halden Automobile',
@@ -277,41 +279,14 @@ class DriveDemo extends AbstractDemo
                 ],
                 'files' => [['id' => $this->img( 'studio' ), 'type' => 'file']],
             ]],
-            ['id' => 'sports', 'type' => 'drive::vehicles', 'group' => 'main', 'data' => [
-                'subtitle' => 'Sports cars & coupés',
-                'title' => 'Made for the *open road*',
+            ['id' => 'stock', 'type' => 'drive::vehicles', 'group' => 'main', 'data' => [
+                'subtitle' => 'In stock',
+                'title' => 'Find your *next car*',
                 'layout' => 'grid',
-                'currency' => 'EUR',
-                'distance' => 'km',
-                'items' => $this->sports(),
-            ]],
-            ['id' => 'suv', 'type' => 'drive::vehicles', 'group' => 'main', 'data' => [
-                'subtitle' => 'SUVs & estates',
-                'title' => 'Room for *everything*',
-                'layout' => 'grid',
-                'currency' => 'EUR',
-                'distance' => 'km',
-                'items' => [
-                    ['file' => ['id' => $this->img( 'rangerover' ), 'type' => 'file'], 'name' => 'Range Rover Sport', 'trim' => 'P440e Dynamic SE', 'year' => 2023, 'mileage' => 21500, 'fuel' => 'plugin', 'transmission' => 'automatic', 'power' => '324 kW (440 hp)', 'price' => 92900, 'rate' => 1090, 'url' => 'mailto:sales@halden-automobile.example?subject=Range%20Rover%20Sport'],
-                    ['file' => ['id' => $this->img( 'xc60' ), 'type' => 'file'], 'name' => 'Volvo XC60', 'trim' => 'B5 AWD Plus Dark', 'year' => 2022, 'mileage' => 38900, 'fuel' => 'hybrid', 'transmission' => 'automatic', 'power' => '184 kW (250 hp)', 'price' => 46900, 'rate' => 519, 'url' => 'mailto:sales@halden-automobile.example?subject=Volvo%20XC60'],
-                    ['file' => ['id' => $this->img( 'gle' ), 'type' => 'file'], 'name' => 'Mercedes-Benz GLE 450', 'trim' => '4MATIC AMG Line', 'year' => 2021, 'mileage' => 54200, 'fuel' => 'hybrid', 'transmission' => 'automatic', 'power' => '270 kW (367 hp)', 'price' => 61900, 'status' => 'reserved', 'url' => 'mailto:sales@halden-automobile.example?subject=Mercedes-Benz%20GLE'],
-                    ['file' => ['id' => $this->img( 'q5' ), 'type' => 'file'], 'name' => 'Audi Q5', 'trim' => '40 TDI quattro S line', 'year' => 2021, 'mileage' => 61300, 'fuel' => 'diesel', 'transmission' => 'automatic', 'power' => '150 kW (204 hp)', 'price' => 38900, 'regular' => 41500, 'badge' => 'Price drop', 'rate' => 429, 'url' => 'mailto:sales@halden-automobile.example?subject=Audi%20Q5'],
-                    ['file' => ['id' => $this->img( 'rs6' ), 'type' => 'file'], 'name' => 'Audi RS 6 Avant', 'trim' => 'performance, ceramic brakes', 'year' => 2023, 'mileage' => 12400, 'fuel' => 'petrol', 'transmission' => 'automatic', 'power' => '463 kW (630 hp)', 'price' => 139900, 'url' => 'mailto:sales@halden-automobile.example?subject=Audi%20RS%206'],
-                    ['file' => ['id' => $this->img( 'polo' ), 'type' => 'file'], 'name' => 'Volkswagen Polo', 'trim' => '1.0 TSI Life', 'year' => 2022, 'mileage' => 24800, 'fuel' => 'petrol', 'transmission' => 'manual', 'power' => '70 kW (95 hp)', 'price' => 17490, 'rate' => 189, 'badge' => 'First car', 'url' => 'mailto:sales@halden-automobile.example?subject=Volkswagen%20Polo'],
-                ],
-            ]],
-            ['id' => 'electric', 'type' => 'drive::vehicles', 'group' => 'main', 'data' => [
-                'subtitle' => 'Electric',
-                'title' => 'Silent and *quick*',
-                'text' => 'Every electric car comes with a battery health certificate and a free home charger consultation.',
-                'layout' => 'list',
-                'currency' => 'EUR',
-                'distance' => 'km',
-                'items' => [
-                    ['file' => ['id' => $this->img( 'models' ), 'type' => 'file'], 'name' => 'Tesla Model S', 'trim' => 'Plaid, 96% battery health', 'year' => 2022, 'mileage' => 33600, 'fuel' => 'electric', 'transmission' => 'automatic', 'power' => '750 kW (1,020 hp)', 'price' => 79900, 'rate' => 899, 'url' => 'mailto:sales@halden-automobile.example?subject=Tesla%20Model%20S'],
-                    ['file' => ['id' => $this->img( 'modely' ), 'type' => 'file'], 'name' => 'Tesla Model Y', 'trim' => 'Long Range AWD, tow bar', 'year' => 2023, 'mileage' => 18200, 'fuel' => 'electric', 'transmission' => 'automatic', 'power' => '378 kW (514 hp)', 'price' => 39900, 'regular' => 42900, 'rate' => 459, 'badge' => 'Price drop', 'url' => 'mailto:sales@halden-automobile.example?subject=Tesla%20Model%20Y'],
-                    ['file' => ['id' => $this->img( 'model3' ), 'type' => 'file'], 'name' => 'Tesla Model 3', 'trim' => 'Performance, red multi-coat', 'year' => 2021, 'mileage' => 47100, 'fuel' => 'electric', 'transmission' => 'automatic', 'power' => '377 kW (513 hp)', 'price' => 31900, 'status' => 'sold'],
-                ],
+                'filters' => true,
+                'parent-page' => ['value' => $inventoryId, 'label' => 'Inventory'],
+                'order' => '_lft',
+                'limit' => 12,
             ]],
             ['id' => Utils::uid(), 'type' => 'cta', 'group' => 'main', 'data' => [
                 'title' => 'Your car isn\'t *listed*?',
@@ -322,6 +297,10 @@ class DriveDemo extends AbstractDemo
                 ],
             ]],
         ], $home );
+
+        foreach( $this->vehicles() as $slug => $vehicle ) {
+            $this->vehicle( $slug, $vehicle, $inventory );
+        }
 
         return $this;
     }
@@ -481,7 +460,7 @@ class DriveDemo extends AbstractDemo
     {
         return $this->element ??= $this->saveElement( 'cards', 'Halden Automobile footer', ['title' => 'Drive with us', 'cards' => [
             ['title' => 'Halden Automobile', 'text' => 'Inspected used cars, leasing and an all-makes workshop from our family business in Munich since 1962.'],
-            ['title' => 'Cars', 'text' => "- [Sports cars](/inventory#sports)\n- [SUVs & estates](/inventory#suv)\n- [Electric](/inventory#electric)"],
+            ['title' => 'Cars', 'text' => "- [Sports cars](/inventory?body=coupe#stock)\n- [SUVs](/inventory?body=suv#stock)\n- [Electric cars](/inventory?fuel=electric#stock)"],
             ['title' => 'Services', 'text' => "- [Leasing & financing](/financing)\n- [Trade-in](/financing#trade-in)\n- [Workshop](/service)"],
             ['title' => 'Showroom', 'text' => "Ingolstädter Straße 88\n80939 München\n\nhello@halden-automobile.example"],
         ]] );
@@ -502,9 +481,10 @@ class DriveDemo extends AbstractDemo
     /**
      * Creates the Halden Automobile home page and returns it.
      *
+     * @param string $inventoryId Pre-assigned ID of the inventory page
      * @return PageView Home page
      */
-    protected function home() : PageView
+    protected function home( string $inventoryId ) : PageView
     {
         $elementId = $this->element();
         $fileId = $this->file();
@@ -559,9 +539,9 @@ class DriveDemo extends AbstractDemo
                 'title' => 'Fresh in the *showroom*',
                 'text' => 'Inspected, detailed and ready for a test drive this week.',
                 'layout' => 'feature',
-                'currency' => 'EUR',
-                'distance' => 'km',
-                'items' => array_slice( $this->sports(), 0, 6 ),
+                'parent-page' => ['value' => $inventoryId, 'label' => 'Inventory'],
+                'order' => '_lft',
+                'limit' => 6,
             ]],
             ['id' => Utils::uid(), 'type' => 'cards', 'group' => 'main', 'data' => [
                 'title' => 'Everything for your car',
@@ -723,9 +703,10 @@ SVG;
      */
     protected function pages() : void
     {
-        $home = $this->home();
+        $inventoryId = ( new PageView() )->newUniqueId();
+        $home = $this->home( $inventoryId );
 
-        $this->addInventory( $home )
+        $this->addInventory( $home, $inventoryId )
             ->addFinancing( $home )
             ->addService( $home )
             ->addVisit( $home );
@@ -733,22 +714,221 @@ SVG;
 
 
     /**
-     * Returns the sports cars and coupés in stock.
+     * Creates a hidden vehicle detail page below the inventory page.
      *
-     * @return array<int, array<string, mixed>> Vehicle items
+     * @param string $slug URL segment of the vehicle below the inventory path
+     * @param array<string, mixed> $vehicle Vehicle data incl. the photo keys in "photos"
+     * @param PageView $inventory Inventory page
+     * @return PageView Created vehicle page
      */
-    protected function sports() : array
+    protected function vehicle( string $slug, array $vehicle, PageView $inventory ) : PageView
+    {
+        $name = $vehicle['make'] . ' ' . $vehicle['model'];
+        $fileIds = array_map( fn( $key ) => $this->img( $key ), $vehicle['photos'] );
+        $title = $name . ' ' . $vehicle['year'] . ' for sale in Munich | Halden Automobile';
+        $description = $name . ' ' . $vehicle['trim'] . ', ' . $vehicle['year'] . ', '
+            . number_format( $vehicle['mileage'] ) . ' km, ' . $vehicle['power'] . '. ' . $vehicle['text'];
+
+        $data = array_diff_key( $vehicle, ['photos' => 1] ) + [
+            'files' => array_map( fn( $id ) => ['id' => $id, 'type' => 'file'], $fileIds ),
+            'currency' => 'EUR',
+            'distance' => 'km',
+        ];
+
+        return $this->page( [
+            'lang' => 'en',
+            'name' => $name,
+            'title' => $title,
+            'path' => 'inventory/' . $slug,
+            'type' => 'vehicle',
+            'status' => 2,
+            'meta' => [
+                'meta-tags' => Validation::entry( 'meta-tags', [
+                    'description' => mb_strimwidth( $description, 0, 160, '…' ),
+                    'keywords' => $name . ', used ' . $vehicle['make'] . ', car dealer Munich',
+                ], 'meta' ),
+                'social-media' => Validation::entry( 'social-media', [
+                    'title' => $title,
+                    'description' => mb_strimwidth( $description, 0, 160, '…' ),
+                    'file' => ['id' => $fileIds[0], 'type' => 'file'],
+                ], 'meta' ),
+            ],
+        ], [
+            ['id' => Utils::uid(), 'type' => 'drive::vehicle', 'group' => 'main', 'data' => $data],
+        ], $inventory );
+    }
+
+
+    /**
+     * Returns the vehicles in stock keyed by their URL segment.
+     *
+     * @return array<string, array<string, mixed>> Vehicle data incl. the photo keys in "photos"
+     */
+    protected function vehicles() : array
     {
         return [
-            ['file' => ['id' => $this->img( 'amg' ), 'type' => 'file'], 'name' => 'Mercedes-AMG GT R', 'trim' => 'Green Hell Magno, carbon package', 'year' => 2020, 'mileage' => 18900, 'fuel' => 'petrol', 'transmission' => 'automatic', 'power' => '430 kW (585 hp)', 'price' => 149900, 'rate' => 1690, 'badge' => 'Just arrived', 'url' => 'mailto:sales@halden-automobile.example?subject=Mercedes-AMG%20GT%20R'],
-            ['file' => ['id' => $this->img( 'gt3' ), 'type' => 'file'], 'name' => 'Porsche 911 GT3', 'trim' => 'Clubsport package, lift system', 'year' => 2022, 'mileage' => 9800, 'fuel' => 'petrol', 'transmission' => 'automatic', 'power' => '375 kW (510 hp)', 'price' => 219900, 'url' => 'mailto:sales@halden-automobile.example?subject=Porsche%20911%20GT3'],
-            ['file' => ['id' => $this->img( 'm5' ), 'type' => 'file'], 'name' => 'BMW M5 Competition', 'trim' => 'M Driver\'s Package, Bowers & Wilkins', 'year' => 2021, 'mileage' => 36400, 'fuel' => 'petrol', 'transmission' => 'automatic', 'power' => '460 kW (625 hp)', 'price' => 89900, 'regular' => 94500, 'rate' => 990, 'url' => 'mailto:sales@halden-automobile.example?subject=BMW%20M5'],
-            ['file' => ['id' => $this->img( 'bmw4' ), 'type' => 'file'], 'name' => 'BMW 430i Coupé', 'trim' => 'M Sport, Portimao Blue', 'year' => 2023, 'mileage' => 11200, 'fuel' => 'petrol', 'transmission' => 'automatic', 'power' => '180 kW (245 hp)', 'price' => 48900, 'rate' => 549, 'url' => 'mailto:sales@halden-automobile.example?subject=BMW%20430i'],
-            ['file' => ['id' => $this->img( 'spyder' ), 'type' => 'file'], 'name' => 'Porsche 718 Spyder', 'trim' => '4.0 six-cylinder, manual', 'year' => 2021, 'mileage' => 14700, 'fuel' => 'petrol', 'transmission' => 'manual', 'power' => '309 kW (420 hp)', 'price' => 109900, 'status' => 'reserved', 'url' => 'mailto:sales@halden-automobile.example?subject=Porsche%20718%20Spyder'],
-            ['file' => ['id' => $this->img( 'm4' ), 'type' => 'file'], 'name' => 'BMW M4 Competition', 'trim' => 'xDrive, carbon bucket seats', 'year' => 2022, 'mileage' => 22300, 'fuel' => 'petrol', 'transmission' => 'automatic', 'power' => '375 kW (510 hp)', 'price' => 84900, 'rate' => 949, 'url' => 'mailto:sales@halden-automobile.example?subject=BMW%20M4'],
-            ['file' => ['id' => $this->img( 'ftype' ), 'type' => 'file'], 'name' => 'Jaguar F-Type R', 'trim' => 'AWD Coupé, panoramic roof', 'year' => 2020, 'mileage' => 41800, 'fuel' => 'petrol', 'transmission' => 'automatic', 'power' => '423 kW (575 hp)', 'price' => 69900, 'regular' => 74900, 'badge' => 'Price drop', 'url' => 'mailto:sales@halden-automobile.example?subject=Jaguar%20F-Type'],
-            ['file' => ['id' => $this->img( 'mustang' ), 'type' => 'file'], 'name' => 'Ford Mustang GT', 'trim' => '5.0 V8 Fastback', 'year' => 2019, 'mileage' => 52600, 'fuel' => 'petrol', 'transmission' => 'manual', 'power' => '331 kW (450 hp)', 'price' => 42900, 'status' => 'sold'],
-            ['file' => ['id' => $this->img( 'bmw7' ), 'type' => 'file'], 'name' => 'BMW 740d xDrive', 'trim' => 'Executive Lounge, rear entertainment', 'year' => 2021, 'mileage' => 58900, 'fuel' => 'diesel', 'transmission' => 'automatic', 'power' => '250 kW (340 hp)', 'price' => 64900, 'rate' => 729, 'url' => 'mailto:sales@halden-automobile.example?subject=BMW%20740d'],
+            'mercedes-amg-gt-r' => [
+                'photos' => ['amg', 'amgcity'], 'make' => 'Mercedes-AMG', 'model' => 'GT R', 'trim' => 'Green Hell Magno, carbon package', 'body' => 'coupe',
+                'year' => 2020, 'mileage' => 18900, 'fuel' => 'petrol', 'transmission' => 'automatic', 'power' => '430 kW (585 hp)', 'color' => 'Green Hell Magno', 'owners' => 1,
+                'price' => 149900, 'rate' => 1690, 'badge' => 'Just arrived', 'reference' => 'HA-24017',
+                'text' => 'One owner, garaged in Munich and serviced at Mercedes-AMG only. The car has never seen a race track and comes with new Michelin Pilot Sport Cup 2 tyres.',
+                'features' => "- AMG Track Pace and AMG Performance seats\n- Carbon-fibre exterior package\n- Burmester surround sound system\n- Rear-axle steering\n- Reversing camera and parking sensors",
+                'values' => [['Engine', '4.0 V8 biturbo'], ['Drive', 'Rear-wheel drive'], ['0–100 km/h', '3.6 s'], ['Top speed', '318 km/h']],
+                'consumption' => '12.4 l/100 km', 'emissions' => '284 g/km',
+            ],
+            'porsche-911-gt3' => [
+                'photos' => ['gt3'], 'make' => 'Porsche', 'model' => '911 GT3', 'trim' => 'Clubsport package, lift system', 'body' => 'coupe',
+                'year' => 2022, 'mileage' => 9800, 'fuel' => 'petrol', 'transmission' => 'automatic', 'power' => '375 kW (510 hp)', 'color' => 'Shark Blue', 'owners' => 1,
+                'price' => 219900, 'reference' => 'HA-24021',
+                'text' => 'A 992 GT3 with the Clubsport package and front axle lift. Porsche Approved warranty until 2026 and full Porsche Centre service history.',
+                'features' => "- Clubsport package with roll cage\n- Front axle lift system\n- Full bucket seats in carbon\n- LED matrix headlights\n- Chrono package",
+                'values' => [['Engine', '4.0 flat six'], ['Drive', 'Rear-wheel drive'], ['0–100 km/h', '3.4 s'], ['Top speed', '318 km/h']],
+                'consumption' => '13.0 l/100 km', 'emissions' => '294 g/km',
+            ],
+            'bmw-m5-competition' => [
+                'photos' => ['m5'], 'make' => 'BMW', 'model' => 'M5 Competition', 'trim' => 'M Driver\'s Package, Bowers & Wilkins', 'body' => 'saloon',
+                'year' => 2021, 'mileage' => 36400, 'fuel' => 'petrol', 'transmission' => 'automatic', 'power' => '460 kW (625 hp)', 'color' => 'Marina Bay Blue', 'owners' => 2,
+                'price' => 89900, 'regular' => 94500, 'rate' => 990, 'reference' => 'HA-23988',
+                'text' => 'Four doors, five seats and 625 hp. This M5 Competition has the M Driver\'s Package and the Bowers & Wilkins diamond sound system.',
+                'features' => "- M Driver's Package, 305 km/h\n- Bowers & Wilkins Diamond surround sound\n- Soft-close doors\n- Heated and ventilated seats\n- Driving Assistant Professional",
+                'values' => [['Engine', '4.4 V8 biturbo'], ['Drive', 'All-wheel drive'], ['0–100 km/h', '3.3 s'], ['Top speed', '305 km/h']],
+                'consumption' => '10.8 l/100 km', 'emissions' => '246 g/km',
+            ],
+            'bmw-430i-coupe' => [
+                'photos' => ['bmw4'], 'make' => 'BMW', 'model' => '430i Coupé', 'trim' => 'M Sport, Portimao Blue', 'body' => 'coupe',
+                'year' => 2023, 'mileage' => 11200, 'fuel' => 'petrol', 'transmission' => 'automatic', 'power' => '180 kW (245 hp)', 'color' => 'Portimao Blue metallic', 'owners' => 1,
+                'price' => 48900, 'rate' => 549, 'reference' => 'HA-24009',
+                'text' => 'Nearly new 4 Series Coupé in M Sport trim with the remaining BMW manufacturer warranty.',
+                'features' => "- M Sport package\n- Live Cockpit Professional\n- Harman Kardon sound system\n- Comfort access\n- Parking Assistant",
+                'values' => [['Engine', '2.0 four-cylinder turbo'], ['Drive', 'Rear-wheel drive'], ['0–100 km/h', '5.8 s']],
+                'consumption' => '6.9 l/100 km', 'emissions' => '157 g/km',
+            ],
+            'porsche-718-spyder' => [
+                'photos' => ['spyder'], 'make' => 'Porsche', 'model' => '718 Spyder', 'trim' => '4.0 six-cylinder, manual', 'body' => 'convertible',
+                'year' => 2021, 'mileage' => 14700, 'fuel' => 'petrol', 'transmission' => 'manual', 'power' => '309 kW (420 hp)', 'color' => 'Racing Yellow', 'owners' => 1,
+                'price' => 109900, 'status' => 'reserved', 'reference' => 'HA-24002',
+                'text' => 'The naturally aspirated flat six with a six-speed manual gearbox. Reserved at the moment, ask us for similar cars.',
+                'features' => "- Six-speed manual gearbox\n- Sports exhaust system\n- Sport Chrono package\n- Bose surround sound",
+                'values' => [['Engine', '4.0 flat six'], ['Drive', 'Rear-wheel drive'], ['0–100 km/h', '4.4 s']],
+                'consumption' => '11.1 l/100 km', 'emissions' => '252 g/km',
+            ],
+            'bmw-m4-competition' => [
+                'photos' => ['m4'], 'make' => 'BMW', 'model' => 'M4 Competition', 'trim' => 'xDrive, carbon bucket seats', 'body' => 'coupe',
+                'year' => 2022, 'mileage' => 22300, 'fuel' => 'petrol', 'transmission' => 'automatic', 'power' => '375 kW (510 hp)', 'color' => 'Isle of Man Green', 'owners' => 1,
+                'price' => 84900, 'rate' => 949, 'reference' => 'HA-24013',
+                'text' => 'M4 Competition with xDrive and M carbon bucket seats, serviced at BMW and with BMW Premium Selection warranty.',
+                'features' => "- M carbon bucket seats\n- M xDrive all-wheel drive\n- Laser lights\n- Head-up display\n- Harman Kardon sound system",
+                'values' => [['Engine', '3.0 six-cylinder biturbo'], ['Drive', 'All-wheel drive'], ['0–100 km/h', '3.5 s']],
+                'consumption' => '10.0 l/100 km', 'emissions' => '227 g/km',
+            ],
+            'jaguar-f-type-r' => [
+                'photos' => ['ftype'], 'make' => 'Jaguar', 'model' => 'F-Type R', 'trim' => 'AWD Coupé, panoramic roof', 'body' => 'coupe',
+                'year' => 2020, 'mileage' => 41800, 'fuel' => 'petrol', 'transmission' => 'automatic', 'power' => '423 kW (575 hp)', 'color' => 'Firenze Red', 'owners' => 2,
+                'price' => 69900, 'regular' => 74900, 'badge' => 'Price drop', 'reference' => 'HA-23941',
+                'text' => 'The supercharged V8 with all-wheel drive and the switchable active exhaust. New brakes and tyres at the last service.',
+                'features' => "- Panoramic glass roof\n- Active sports exhaust\n- Meridian sound system\n- Performance seats with memory",
+                'values' => [['Engine', '5.0 V8 supercharged'], ['Drive', 'All-wheel drive'], ['0–100 km/h', '3.7 s']],
+                'consumption' => '11.1 l/100 km', 'emissions' => '254 g/km',
+            ],
+            'ford-mustang-gt' => [
+                'photos' => ['mustang'], 'make' => 'Ford', 'model' => 'Mustang GT', 'trim' => '5.0 V8 Fastback', 'body' => 'coupe',
+                'year' => 2019, 'mileage' => 52600, 'fuel' => 'petrol', 'transmission' => 'manual', 'power' => '331 kW (450 hp)', 'color' => 'Kona Blue', 'owners' => 2,
+                'price' => 42900, 'status' => 'sold', 'reference' => 'HA-23877',
+                'text' => 'The Mustang GT with the V8 and the six-speed manual gearbox has found a new owner. Ask us and we search a similar car for you.',
+                'features' => "- Six-speed manual gearbox\n- Active valve exhaust\n- Recaro seats\n- SYNC 3 navigation",
+                'values' => [['Engine', '5.0 V8'], ['Drive', 'Rear-wheel drive']],
+                'consumption' => '12.4 l/100 km', 'emissions' => '281 g/km',
+            ],
+            'bmw-740d-xdrive' => [
+                'photos' => ['bmw7'], 'make' => 'BMW', 'model' => '740d xDrive', 'trim' => 'Executive Lounge, rear entertainment', 'body' => 'saloon',
+                'year' => 2021, 'mileage' => 58900, 'fuel' => 'diesel', 'transmission' => 'automatic', 'power' => '250 kW (340 hp)', 'color' => 'Carbon Black metallic', 'owners' => 1,
+                'price' => 64900, 'rate' => 729, 'reference' => 'HA-23965',
+                'text' => 'Former company car with full BMW service history. The Executive Lounge rear seats turn every motorway trip into business class.',
+                'features' => "- Executive Lounge rear seating\n- Rear-seat entertainment\n- Massage seats front and rear\n- Sky Lounge panoramic roof\n- Night Vision",
+                'values' => [['Engine', '3.0 six-cylinder diesel'], ['Drive', 'All-wheel drive'], ['Seats', '4']],
+                'consumption' => '6.4 l/100 km', 'emissions' => '168 g/km',
+            ],
+            'range-rover-sport' => [
+                'photos' => ['rangerover'], 'make' => 'Land Rover', 'model' => 'Range Rover Sport', 'trim' => 'P440e Dynamic SE', 'body' => 'suv',
+                'year' => 2023, 'mileage' => 21500, 'fuel' => 'plugin', 'transmission' => 'automatic', 'power' => '324 kW (440 hp)', 'color' => 'Santorini Black', 'owners' => 1,
+                'price' => 92900, 'rate' => 1090, 'reference' => 'HA-24005',
+                'text' => 'Plug-in hybrid with up to 113 km electric range, so you drive to the office without fuel and to the mountains without compromise.',
+                'features' => "- Air suspension with terrain response\n- Meridian 3D surround sound\n- Pixel LED headlights\n- Towing hitch, electrically deployable\n- Heated steering wheel",
+                'values' => [['Electric range', '113 km'], ['Drive', 'All-wheel drive'], ['Towing capacity', '2,500 kg']],
+                'consumption' => '0.8 l/100 km + 23.2 kWh/100 km', 'emissions' => '18 g/km',
+            ],
+            'volvo-xc60' => [
+                'photos' => ['xc60'], 'make' => 'Volvo', 'model' => 'XC60', 'trim' => 'B5 AWD Plus Dark', 'body' => 'suv',
+                'year' => 2022, 'mileage' => 38900, 'fuel' => 'hybrid', 'transmission' => 'automatic', 'power' => '184 kW (250 hp)', 'color' => 'Denim Blue', 'owners' => 1,
+                'price' => 46900, 'rate' => 519, 'reference' => 'HA-23990',
+                'text' => 'Mild hybrid family SUV with all-wheel drive, Google built-in and the full Volvo safety package.',
+                'features' => "- Pilot Assist\n- Google built-in with navigation\n- Harman Kardon sound system\n- 360° camera\n- Towing hitch",
+                'values' => [['Drive', 'All-wheel drive'], ['Seats', '5'], ['Boot capacity', '483 l']],
+                'consumption' => '7.8 l/100 km', 'emissions' => '178 g/km',
+            ],
+            'mercedes-benz-gle-450' => [
+                'photos' => ['gle'], 'make' => 'Mercedes-Benz', 'model' => 'GLE 450', 'trim' => '4MATIC AMG Line', 'body' => 'suv',
+                'year' => 2021, 'mileage' => 54200, 'fuel' => 'hybrid', 'transmission' => 'automatic', 'power' => '270 kW (367 hp)', 'color' => 'Obsidian Black', 'owners' => 1,
+                'price' => 61900, 'status' => 'reserved', 'reference' => 'HA-23959',
+                'text' => 'Six-cylinder GLE with EQ Boost and AMG Line, reserved for a customer at the moment.',
+                'features' => "- AIRMATIC air suspension\n- MBUX with augmented reality navigation\n- Burmester surround sound\n- Panoramic sunroof",
+                'values' => [['Drive', 'All-wheel drive'], ['Seats', '5'], ['Towing capacity', '3,500 kg']],
+                'consumption' => '9.4 l/100 km', 'emissions' => '214 g/km',
+            ],
+            'audi-q5' => [
+                'photos' => ['q5'], 'make' => 'Audi', 'model' => 'Q5', 'trim' => '40 TDI quattro S line', 'body' => 'suv',
+                'year' => 2021, 'mileage' => 61300, 'fuel' => 'diesel', 'transmission' => 'automatic', 'power' => '150 kW (204 hp)', 'color' => 'Navarra Blue', 'owners' => 1,
+                'price' => 38900, 'regular' => 41500, 'rate' => 429, 'badge' => 'Price drop', 'reference' => 'HA-23921',
+                'text' => 'Economical quattro diesel with S line package, ideal for long distances and winter trips to the Alps.',
+                'features' => "- S line exterior and interior\n- Virtual cockpit plus\n- Matrix LED headlights\n- Towing hitch\n- Heated seats front",
+                'values' => [['Drive', 'All-wheel drive'], ['Seats', '5'], ['Towing capacity', '2,400 kg']],
+                'consumption' => '6.1 l/100 km', 'emissions' => '160 g/km',
+            ],
+            'audi-rs-6-avant' => [
+                'photos' => ['rs6'], 'make' => 'Audi', 'model' => 'RS 6 Avant', 'trim' => 'performance, ceramic brakes', 'body' => 'estate',
+                'year' => 2023, 'mileage' => 12400, 'fuel' => 'petrol', 'transmission' => 'automatic', 'power' => '463 kW (630 hp)', 'color' => 'Nardo Grey', 'owners' => 1,
+                'price' => 139900, 'reference' => 'HA-24019',
+                'text' => 'The fastest way to take the family and the dog on holiday. RS 6 performance with ceramic brakes and the 305 km/h top speed.',
+                'features' => "- RS ceramic brakes\n- Dynamic package plus\n- Bang & Olufsen 3D sound\n- RS sport seats with massage\n- Panoramic glass roof",
+                'values' => [['Engine', '4.0 V8 biturbo'], ['Drive', 'All-wheel drive'], ['0–100 km/h', '3.4 s'], ['Boot capacity', '565 l']],
+                'consumption' => '12.2 l/100 km', 'emissions' => '277 g/km',
+            ],
+            'volkswagen-polo' => [
+                'photos' => ['polo'], 'make' => 'Volkswagen', 'model' => 'Polo', 'trim' => '1.0 TSI Life', 'body' => 'hatchback',
+                'year' => 2022, 'mileage' => 24800, 'fuel' => 'petrol', 'transmission' => 'manual', 'power' => '70 kW (95 hp)', 'color' => 'Reflex Silver', 'owners' => 1,
+                'price' => 17490, 'rate' => 189, 'badge' => 'First car', 'reference' => 'HA-23997',
+                'text' => 'Reliable first car with low running costs, App-Connect and assistance systems that make the driving test feel easy.',
+                'features' => "- App-Connect for Apple CarPlay and Android Auto\n- Front Assist with emergency braking\n- Lane Assist\n- Air conditioning",
+                'values' => [['Engine', '1.0 three-cylinder turbo'], ['Drive', 'Front-wheel drive'], ['Seats', '5']],
+                'consumption' => '5.4 l/100 km', 'emissions' => '123 g/km',
+            ],
+            'tesla-model-s' => [
+                'photos' => ['models', 'charging'], 'make' => 'Tesla', 'model' => 'Model S', 'trim' => 'Plaid, 96% battery health', 'body' => 'saloon',
+                'year' => 2022, 'mileage' => 33600, 'fuel' => 'electric', 'transmission' => 'automatic', 'power' => '750 kW (1,020 hp)', 'color' => 'Pearl White', 'owners' => 1,
+                'price' => 79900, 'rate' => 899, 'reference' => 'HA-23982',
+                'text' => 'Tri-motor Model S Plaid with a certified battery health of 96%. Free Supercharging was transferred with the car.',
+                'features' => "- Yoke and round steering wheel\n- Full self-driving capability\n- 22-speaker premium audio\n- Rear-seat display",
+                'values' => [['Range (WLTP)', '600 km'], ['Battery health', '96%'], ['Drive', 'All-wheel drive'], ['0–100 km/h', '2.1 s']],
+                'consumption' => '18.7 kWh/100 km', 'emissions' => '0 g/km',
+            ],
+            'tesla-model-y' => [
+                'photos' => ['modely'], 'make' => 'Tesla', 'model' => 'Model Y', 'trim' => 'Long Range AWD, tow bar', 'body' => 'suv',
+                'year' => 2023, 'mileage' => 18200, 'fuel' => 'electric', 'transmission' => 'automatic', 'power' => '378 kW (514 hp)', 'color' => 'Midnight Silver', 'owners' => 1,
+                'price' => 39900, 'regular' => 42900, 'rate' => 459, 'badge' => 'Price drop', 'reference' => 'HA-24011',
+                'text' => 'Long Range Model Y with tow bar and a battery health certificate. The remaining battery warranty runs until 2031.',
+                'features' => "- Tow bar, 1,600 kg\n- Enhanced Autopilot\n- Heated seats front and rear\n- Glass roof",
+                'values' => [['Range (WLTP)', '533 km'], ['Battery health', '98%'], ['Drive', 'All-wheel drive'], ['Boot capacity', '854 l']],
+                'consumption' => '16.9 kWh/100 km', 'emissions' => '0 g/km',
+            ],
+            'tesla-model-3' => [
+                'photos' => ['model3'], 'make' => 'Tesla', 'model' => 'Model 3', 'trim' => 'Performance, red multi-coat', 'body' => 'saloon',
+                'year' => 2021, 'mileage' => 47100, 'fuel' => 'electric', 'transmission' => 'automatic', 'power' => '377 kW (513 hp)', 'color' => 'Red Multi-Coat', 'owners' => 1,
+                'price' => 31900, 'status' => 'sold', 'reference' => 'HA-23902',
+                'text' => 'This Model 3 Performance has been sold. We regularly get electric cars from leasing returns, ask us for the next one.',
+                'features' => "- Performance brakes and 20-inch wheels\n- Autopilot\n- Premium audio\n- Heated seats",
+                'values' => [['Range (WLTP)', '547 km'], ['Drive', 'All-wheel drive'], ['0–100 km/h', '3.3 s']],
+                'consumption' => '16.1 kWh/100 km', 'emissions' => '0 g/km',
+            ],
         ];
     }
 }

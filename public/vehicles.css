@@ -357,3 +357,122 @@
         padding: 1.75rem 2rem;
     }
 }
+
+/* Filters, result count and pagination */
+
+.vehicle-filters {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 10.5rem), 1fr));
+    align-items: end;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+    padding: 1.25rem;
+    border: 1px solid var(--pico-muted-border-color);
+    border-radius: var(--pico-border-radius);
+    background: var(--pico-card-background-color);
+}
+
+.vehicle-filters label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    margin: 0;
+    color: var(--pico-muted-color);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.vehicle-filters select {
+    margin: 0;
+    padding-block: 0.6rem;
+    color: var(--pico-contrast);
+    font-size: 0.95rem;
+    letter-spacing: normal;
+    text-transform: none;
+}
+
+.vehicle-filters button {
+    margin: 0;
+    min-height: 2.9rem;
+    border-color: var(--pico-primary-background);
+    color: var(--pico-primary-inverse);
+    background: var(--pico-primary-background);
+}
+
+.vehicle-count {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.5rem 1rem;
+    margin-bottom: 1.5rem;
+    color: var(--pico-muted-color);
+    font-size: 0.95rem;
+}
+
+.vehicle-count strong {
+    color: var(--pico-contrast);
+}
+
+.vehicle-count a {
+    color: var(--pico-primary);
+    font-weight: 600;
+}
+
+.vehicle-empty {
+    padding: 3rem 1.5rem;
+    border: 1px dashed var(--pico-muted-border-color);
+    border-radius: var(--pico-border-radius);
+    color: var(--pico-muted-color);
+    text-align: center;
+}
+
+.vehicle-list + nav {
+    margin-top: 2.5rem;
+}
+
+.vehicle-list + nav .pagination {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.4rem;
+    margin: 0;
+    padding: 0;
+}
+
+.vehicle-list + nav .pagination li {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.vehicle-list + nav .pagination :is(a, span) {
+    display: grid;
+    place-items: center;
+    min-width: 2.6rem;
+    height: 2.6rem;
+    padding: 0 0.6rem;
+    border: 1px solid var(--pico-muted-border-color);
+    border-radius: var(--pico-border-radius);
+    color: var(--pico-contrast);
+    font-variant-numeric: tabular-nums;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.vehicle-list + nav .pagination a:hover,
+.vehicle-list + nav .pagination a:focus-visible {
+    border-color: var(--pico-contrast);
+}
+
+.vehicle-list + nav .pagination .active span {
+    border-color: var(--pico-primary-background);
+    color: var(--pico-primary-inverse);
+    background: var(--pico-primary-background);
+}
+
+.vehicle-list + nav .pagination .disabled span {
+    opacity: 0.4;
+}

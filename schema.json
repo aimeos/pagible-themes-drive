@@ -22,47 +22,215 @@
                 "main",
                 "footer"
             ]
+        },
+        "vehicle": {
+            "sections": [
+                "main",
+                "footer"
+            ]
         }
     },
     "content": {
-        "vehicles": {
-            "label": "Vehicles",
+        "vehicle": {
+            "label": "Vehicle",
             "group": "content",
-            "description": "Vehicle inventory with large photos, year, mileage, fuel, transmission, power, prices, monthly rates and sold or reserved labels",
+            "description": "Vehicle details with photo gallery, price, key facts, equipment, technical data and enquiry form for vehicle detail pages",
             "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M5,11L6.5,6.5H17.5L19,11M17.5,16A1.5,1.5 0 0,1 16,14.5A1.5,1.5 0 0,1 17.5,13A1.5,1.5 0 0,1 19,14.5A1.5,1.5 0 0,1 17.5,16M6.5,16A1.5,1.5 0 0,1 5,14.5A1.5,1.5 0 0,1 6.5,13A1.5,1.5 0 0,1 8,14.5A1.5,1.5 0 0,1 6.5,16M18.92,6C18.72,5.42 18.16,5 17.5,5H6.5C5.84,5 5.28,5.42 5.08,6L3,12V20A1,1 0 0,0 4,21H5A1,1 0 0,0 6,20V19H18V20A1,1 0 0,0 19,21H20A1,1 0 0,0 21,20V12L18.92,6Z\"/></svg>",
             "fields": {
-                "subtitle": {
-                    "type": "string",
-                    "hint": "Short line above the headline, e.g. Just arrived",
-                    "max": 80
+                "files": {
+                    "type": "images",
+                    "label": "Photos",
+                    "hint": "Photos of the vehicle, the first one is shown in the inventory",
+                    "required": true
                 },
-                "title": {
+                "make": {
                     "type": "string",
-                    "hint": "Optional headline shown above the vehicles",
+                    "label": "Brand",
+                    "hint": "Manufacturer of the vehicle, e.g. Porsche",
+                    "required": true,
+                    "max": 40,
+                    "translate": false
+                },
+                "model": {
+                    "type": "string",
+                    "label": "Model",
+                    "hint": "Model of the vehicle, e.g. 911 GT3",
+                    "required": true,
+                    "max": 60,
+                    "translate": false
+                },
+                "trim": {
+                    "type": "string",
+                    "label": "Version",
+                    "hint": "Body style, engine or equipment line, e.g. Coupé xDrive M Sport",
                     "max": 100
+                },
+                "body": {
+                    "type": "select",
+                    "label": "Vehicle type",
+                    "hint": "Vehicle type used for filtering the inventory",
+                    "options": [
+                        {
+                            "value": "saloon",
+                            "label": "Saloon car"
+                        },
+                        {
+                            "value": "estate",
+                            "label": "Estate car"
+                        },
+                        {
+                            "value": "suv",
+                            "label": "SUV"
+                        },
+                        {
+                            "value": "coupe",
+                            "label": "Coupé"
+                        },
+                        {
+                            "value": "convertible",
+                            "label": "Convertible"
+                        },
+                        {
+                            "value": "hatchback",
+                            "label": "Hatchback"
+                        },
+                        {
+                            "value": "van",
+                            "label": "Van"
+                        }
+                    ]
+                },
+                "year": {
+                    "type": "number",
+                    "label": "Year",
+                    "hint": "Year of first registration or model year, e.g. 2023",
+                    "min": 1900,
+                    "max": 2100,
+                    "translate": false
+                },
+                "mileage": {
+                    "type": "number",
+                    "label": "Mileage",
+                    "hint": "Current mileage, use 0 or leave empty for new vehicles",
+                    "min": 0,
+                    "translate": false
+                },
+                "fuel": {
+                    "type": "select",
+                    "label": "Fuel",
+                    "hint": "Fuel type or drive of the vehicle",
+                    "options": [
+                        {
+                            "value": "petrol",
+                            "label": "Petrol"
+                        },
+                        {
+                            "value": "diesel",
+                            "label": "Diesel"
+                        },
+                        {
+                            "value": "hybrid",
+                            "label": "Hybrid"
+                        },
+                        {
+                            "value": "plugin",
+                            "label": "Plug-in hybrid"
+                        },
+                        {
+                            "value": "electric",
+                            "label": "Electric"
+                        }
+                    ]
+                },
+                "transmission": {
+                    "type": "select",
+                    "label": "Transmission",
+                    "hint": "Gearbox of the vehicle",
+                    "options": [
+                        {
+                            "value": "automatic",
+                            "label": "Automatic"
+                        },
+                        {
+                            "value": "manual",
+                            "label": "Manual"
+                        }
+                    ]
+                },
+                "power": {
+                    "type": "string",
+                    "label": "Power",
+                    "hint": "Engine power, e.g. 375 kW (510 hp)",
+                    "max": 30
+                },
+                "color": {
+                    "type": "string",
+                    "label": "Color",
+                    "hint": "Exterior color, e.g. Portimao Blue metallic",
+                    "max": 60
+                },
+                "owners": {
+                    "type": "number",
+                    "label": "Previous owners",
+                    "hint": "Number of previous owners",
+                    "min": 0,
+                    "max": 20,
+                    "translate": false
                 },
                 "text": {
                     "type": "markdown",
-                    "hint": "Optional introduction shown below the headline"
+                    "label": "Description",
+                    "hint": "Description of the vehicle and its condition"
                 },
-                "layout": {
-                    "type": "select",
-                    "hint": "Show the vehicles in a grid, the first vehicle as a large feature or as a list with photos on the side",
-                    "default": "grid",
-                    "options": [
-                        {
-                            "value": "grid",
-                            "label": "Grid"
-                        },
-                        {
-                            "value": "feature",
-                            "label": "Feature"
-                        },
-                        {
-                            "value": "list",
-                            "label": "List"
-                        }
+                "features": {
+                    "type": "markdown",
+                    "label": "Equipment",
+                    "hint": "List of the equipment, one item per line"
+                },
+                "values": {
+                    "type": "table",
+                    "label": "Technical data",
+                    "hint": "Further details as name and value pairs, e.g. Drive and All-wheel drive",
+                    "default": [
+                        [
+                            "",
+                            ""
+                        ]
                     ]
+                },
+                "consumption": {
+                    "type": "string",
+                    "label": "Consumption",
+                    "hint": "Combined consumption, e.g. 12.4 l/100 km or 18.2 kWh/100 km",
+                    "max": 60
+                },
+                "emissions": {
+                    "type": "string",
+                    "label": "CO₂ emissions",
+                    "hint": "Combined CO₂ emissions, e.g. 282 g/km",
+                    "max": 30
+                },
+                "price": {
+                    "type": "number",
+                    "label": "Price",
+                    "hint": "Current selling price of the vehicle",
+                    "min": 0,
+                    "required": true,
+                    "translate": false
+                },
+                "regular": {
+                    "type": "number",
+                    "label": "Previous price",
+                    "hint": "Former price shown crossed out, leave empty if not reduced",
+                    "min": 0,
+                    "translate": false
+                },
+                "rate": {
+                    "type": "number",
+                    "label": "Monthly rate",
+                    "hint": "Financing or leasing rate per month, leave empty to hide it",
+                    "min": 0,
+                    "translate": false
                 },
                 "currency": {
                     "type": "string",
@@ -93,155 +261,132 @@
                         }
                     ]
                 },
-                "items": {
-                    "type": "items",
-                    "label": "Vehicles",
-                    "hint": "Vehicles in stock, vehicles without name or price are hidden",
-                    "required": true,
-                    "max": 48,
-                    "item": {
-                        "file": {
-                            "type": "image",
-                            "label": "image",
-                            "hint": "Large photo of the vehicle, landscape format works best",
-                            "required": true
+                "badge": {
+                    "type": "string",
+                    "label": "Badge",
+                    "hint": "Short label on the photo, e.g. New arrival or Price drop",
+                    "max": 24
+                },
+                "status": {
+                    "type": "select",
+                    "label": "Status",
+                    "hint": "Sold and reserved vehicles stay visible with a label",
+                    "default": "available",
+                    "options": [
+                        {
+                            "value": "available",
+                            "label": "Available"
                         },
-                        "name": {
-                            "type": "string",
-                            "label": "Vehicle",
-                            "hint": "Make and model, e.g. BMW M4 Competition",
-                            "required": true,
-                            "max": 80
+                        {
+                            "value": "reserved",
+                            "label": "Reserved"
                         },
-                        "trim": {
-                            "type": "string",
-                            "label": "Version",
-                            "hint": "Body style, engine or equipment line, e.g. Coupé xDrive M Sport",
-                            "max": 100
-                        },
-                        "year": {
-                            "type": "number",
-                            "label": "Year",
-                            "hint": "Year of first registration or model year, e.g. 2023",
-                            "min": 1900,
-                            "max": 2100,
-                            "translate": false
-                        },
-                        "mileage": {
-                            "type": "number",
-                            "label": "Mileage",
-                            "hint": "Current mileage, use 0 or leave empty for new vehicles",
-                            "min": 0,
-                            "translate": false
-                        },
-                        "fuel": {
-                            "type": "select",
-                            "label": "Fuel",
-                            "hint": "Fuel type or drive of the vehicle",
-                            "options": [
-                                {
-                                    "value": "petrol",
-                                    "label": "Petrol"
-                                },
-                                {
-                                    "value": "diesel",
-                                    "label": "Diesel"
-                                },
-                                {
-                                    "value": "hybrid",
-                                    "label": "Hybrid"
-                                },
-                                {
-                                    "value": "plugin",
-                                    "label": "Plug-in hybrid"
-                                },
-                                {
-                                    "value": "electric",
-                                    "label": "Electric"
-                                }
-                            ]
-                        },
-                        "transmission": {
-                            "type": "select",
-                            "label": "Transmission",
-                            "hint": "Gearbox of the vehicle",
-                            "options": [
-                                {
-                                    "value": "automatic",
-                                    "label": "Automatic"
-                                },
-                                {
-                                    "value": "manual",
-                                    "label": "Manual"
-                                }
-                            ]
-                        },
-                        "power": {
-                            "type": "string",
-                            "label": "Power",
-                            "hint": "Engine power, e.g. 375 kW (510 hp)",
-                            "max": 30
-                        },
-                        "price": {
-                            "type": "number",
-                            "label": "Price",
-                            "hint": "Current selling price of the vehicle",
-                            "min": 0,
-                            "required": true,
-                            "translate": false
-                        },
-                        "regular": {
-                            "type": "number",
-                            "label": "Previous price",
-                            "hint": "Former price shown crossed out, leave empty if not reduced",
-                            "min": 0,
-                            "translate": false
-                        },
-                        "rate": {
-                            "type": "number",
-                            "label": "Monthly rate",
-                            "hint": "Financing or leasing rate per month, leave empty to hide it",
-                            "min": 0,
-                            "translate": false
-                        },
-                        "badge": {
-                            "type": "string",
-                            "label": "Badge",
-                            "hint": "Short label on the photo, e.g. New arrival or Price drop",
-                            "max": 24
-                        },
-                        "status": {
-                            "type": "select",
-                            "label": "Status",
-                            "hint": "Sold and reserved vehicles stay visible with a label",
-                            "default": "available",
-                            "options": [
-                                {
-                                    "value": "available",
-                                    "label": "Available"
-                                },
-                                {
-                                    "value": "reserved",
-                                    "label": "Reserved"
-                                },
-                                {
-                                    "value": "sold",
-                                    "label": "Sold"
-                                }
-                            ]
-                        },
-                        "url": {
-                            "type": "url",
-                            "hint": "Page or link with details about the vehicle",
-                            "rel": true
-                        },
-                        "button": {
-                            "type": "string",
-                            "label": "Button text",
-                            "hint": "Text of the details button, e.g. View vehicle",
-                            "max": 40
+                        {
+                            "value": "sold",
+                            "label": "Sold"
                         }
-                    }
+                    ]
+                },
+                "reference": {
+                    "type": "string",
+                    "label": "Vehicle number",
+                    "hint": "Internal number of the vehicle shown in enquiries",
+                    "max": 30,
+                    "translate": false
+                }
+            }
+        },
+        "vehicles": {
+            "label": "Vehicles",
+            "group": "content",
+            "description": "Vehicle inventory listing the vehicle detail pages with large photos, specs, prices, monthly rates, status labels and optional filters",
+            "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M7,5H21V7H7V5M7,13V11H21V13H7M4,4.5A1.5,1.5 0 0,1 5.5,6A1.5,1.5 0 0,1 4,7.5A1.5,1.5 0 0,1 2.5,6A1.5,1.5 0 0,1 4,4.5M4,10.5A1.5,1.5 0 0,1 5.5,12A1.5,1.5 0 0,1 4,13.5A1.5,1.5 0 0,1 2.5,12A1.5,1.5 0 0,1 4,10.5M7,19V17H21V19H7M4,16.5A1.5,1.5 0 0,1 5.5,18A1.5,1.5 0 0,1 4,19.5A1.5,1.5 0 0,1 2.5,18A1.5,1.5 0 0,1 4,16.5Z\"/></svg>",
+            "fields": {
+                "subtitle": {
+                    "type": "string",
+                    "hint": "Short line above the headline, e.g. Just arrived",
+                    "max": 80
+                },
+                "title": {
+                    "type": "string",
+                    "hint": "Optional headline shown above the vehicles",
+                    "max": 100
+                },
+                "text": {
+                    "type": "markdown",
+                    "hint": "Optional introduction shown below the headline"
+                },
+                "layout": {
+                    "type": "select",
+                    "hint": "Show the vehicles in a grid, the first vehicle as a large feature or as a list with photos on the side",
+                    "default": "grid",
+                    "options": [
+                        {
+                            "value": "grid",
+                            "label": "Grid"
+                        },
+                        {
+                            "value": "feature",
+                            "label": "Featured vehicle"
+                        },
+                        {
+                            "value": "list",
+                            "label": "List"
+                        }
+                    ]
+                },
+                "filters": {
+                    "type": "switch",
+                    "label": "Show filters",
+                    "hint": "Allow visitors to filter the vehicles by brand, vehicle type, fuel and price",
+                    "default": false
+                },
+                "parent-page": {
+                    "type": "autocomplete",
+                    "hint": "Page whose vehicle subpages are listed",
+                    "api-type": "GQL",
+                    "query": "query{pages(filter:{title: _term_}){\n  data {\n    id\n    title\n    latest {\n      data\n    }\n  }\n}}",
+                    "list-key": "pages/data",
+                    "item-title": "title",
+                    "item-value": "id"
+                },
+                "order": {
+                    "type": "select",
+                    "hint": "Default sort order of the vehicles",
+                    "default": "_lft",
+                    "options": [
+                        {
+                            "value": "_lft",
+                            "label": "Position"
+                        },
+                        {
+                            "value": "-created_at",
+                            "label": "Newest"
+                        },
+                        {
+                            "value": "price",
+                            "label": "Lowest price"
+                        },
+                        {
+                            "value": "-price",
+                            "label": "Highest price"
+                        },
+                        {
+                            "value": "mileage",
+                            "label": "Lowest mileage"
+                        }
+                    ]
+                },
+                "limit": {
+                    "type": "number",
+                    "hint": "Maximum number of vehicles shown on one page",
+                    "min": 1,
+                    "max": 100,
+                    "default": 12
+                },
+                "action": {
+                    "type": "hidden",
+                    "value": "\\Aimeos\\Cms\\Actions\\Vehicles"
                 }
             }
         }

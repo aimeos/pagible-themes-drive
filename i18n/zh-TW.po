@@ -3,6 +3,408 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: zh-TW\n"
 
+#. content.vehicle
+#: schema.json
+msgctxt "st"
+msgid "Vehicle"
+msgstr ""
+
+#. content.vehicle
+#: schema.json
+msgctxt "sd"
+msgid "Vehicle details with photo gallery, price, key facts, equipment, technical data and enquiry form for vehicle detail pages"
+msgstr ""
+
+#. content.vehicle.files
+#: schema.json
+msgctxt "fn"
+msgid "Photos"
+msgstr ""
+
+#. content.vehicle.files
+#: schema.json
+msgctxt "fh"
+msgid "Photos of the vehicle, the first one is shown in the inventory"
+msgstr ""
+
+#. content.vehicle.make
+#: schema.json
+msgctxt "fn"
+msgid "Make"
+msgstr ""
+
+#. content.vehicle.make
+#: schema.json
+msgctxt "fh"
+msgid "Manufacturer of the vehicle, e.g. Porsche"
+msgstr ""
+
+#. content.vehicle.model
+#: schema.json
+msgctxt "fn"
+msgid "Model"
+msgstr ""
+
+#. content.vehicle.model
+#: schema.json
+msgctxt "fh"
+msgid "Model of the vehicle, e.g. 911 GT3"
+msgstr ""
+
+#. content.vehicle.trim
+#: schema.json
+msgctxt "fn"
+msgid "Version"
+msgstr "版本"
+
+#. content.vehicle.trim
+#: schema.json
+msgctxt "fh"
+msgid "Body style, engine or equipment line, e.g. Coupé xDrive M Sport"
+msgstr ""
+
+#. content.vehicle.body
+#: schema.json
+msgctxt "fn"
+msgid "Body type"
+msgstr ""
+
+#. content.vehicle.body
+#: schema.json
+msgctxt "fh"
+msgid "Body type used for filtering the inventory"
+msgstr ""
+
+#. content.vehicle.body
+#: schema.json
+msgctxt "op"
+msgid "Saloon"
+msgstr ""
+
+#. content.vehicle.body
+#: schema.json
+msgctxt "op"
+msgid "Estate"
+msgstr ""
+
+#. content.vehicle.body
+#: schema.json
+msgctxt "op"
+msgid "SUV"
+msgstr ""
+
+#. content.vehicle.body
+#: schema.json
+msgctxt "op"
+msgid "Coupé"
+msgstr ""
+
+#. content.vehicle.body
+#: schema.json
+msgctxt "op"
+msgid "Convertible"
+msgstr ""
+
+#. content.vehicle.body
+#: schema.json
+msgctxt "op"
+msgid "Hatchback"
+msgstr ""
+
+#. content.vehicle.body
+#: schema.json
+msgctxt "op"
+msgid "Van"
+msgstr ""
+
+#. content.vehicle.year
+#: schema.json
+msgctxt "fn"
+msgid "Year"
+msgstr ""
+
+#. content.vehicle.year
+#: schema.json
+msgctxt "fh"
+msgid "Year of first registration or model year, e.g. 2023"
+msgstr ""
+
+#. content.vehicle.mileage
+#: schema.json
+msgctxt "fn"
+msgid "Mileage"
+msgstr ""
+
+#. content.vehicle.mileage
+#: schema.json
+msgctxt "fh"
+msgid "Current mileage, use 0 or leave empty for new vehicles"
+msgstr ""
+
+#. content.vehicle.fuel
+#: schema.json
+msgctxt "fn"
+msgid "Fuel"
+msgstr ""
+
+#. content.vehicle.fuel
+#: schema.json
+msgctxt "fh"
+msgid "Fuel type or drive of the vehicle"
+msgstr ""
+
+#. content.vehicle.fuel
+#: schema.json
+msgctxt "op"
+msgid "Petrol"
+msgstr ""
+
+#. content.vehicle.fuel
+#: schema.json
+msgctxt "op"
+msgid "Diesel"
+msgstr ""
+
+#. content.vehicle.fuel
+#: schema.json
+msgctxt "op"
+msgid "Hybrid"
+msgstr ""
+
+#. content.vehicle.fuel
+#: schema.json
+msgctxt "op"
+msgid "Plug-in hybrid"
+msgstr ""
+
+#. content.vehicle.fuel
+#: schema.json
+msgctxt "op"
+msgid "Electric"
+msgstr ""
+
+#. content.vehicle.transmission
+#: schema.json
+msgctxt "fn"
+msgid "Transmission"
+msgstr ""
+
+#. content.vehicle.transmission
+#: schema.json
+msgctxt "fh"
+msgid "Gearbox of the vehicle"
+msgstr ""
+
+#. content.vehicle.transmission
+#: schema.json
+msgctxt "op"
+msgid "Automatic"
+msgstr ""
+
+#. content.vehicle.transmission
+#: schema.json
+msgctxt "op"
+msgid "Manual"
+msgstr ""
+
+#. content.vehicle.power
+#: schema.json
+msgctxt "fn"
+msgid "Power"
+msgstr ""
+
+#. content.vehicle.power
+#: schema.json
+msgctxt "fh"
+msgid "Engine power, e.g. 375 kW (510 hp)"
+msgstr ""
+
+#. content.vehicle.color
+#: schema.json
+msgctxt "fn"
+msgid "Color"
+msgstr ""
+
+#. content.vehicle.color
+#: schema.json
+msgctxt "fh"
+msgid "Exterior color, e.g. Portimao Blue metallic"
+msgstr ""
+
+#. content.vehicle.owners
+#: schema.json
+msgctxt "fn"
+msgid "Previous owners"
+msgstr ""
+
+#. content.vehicle.owners
+#: schema.json
+msgctxt "fh"
+msgid "Number of previous owners"
+msgstr ""
+
+#. content.vehicle.text
+#: schema.json
+msgctxt "fh"
+msgid "Description of the vehicle and its condition"
+msgstr ""
+
+#. content.vehicle.features
+#: schema.json
+msgctxt "fn"
+msgid "Equipment"
+msgstr ""
+
+#. content.vehicle.features
+#: schema.json
+msgctxt "fh"
+msgid "List of the equipment, one item per line"
+msgstr ""
+
+#. content.vehicle.values
+#: schema.json
+msgctxt "fn"
+msgid "Technical data"
+msgstr ""
+
+#. content.vehicle.values
+#: schema.json
+msgctxt "fh"
+msgid "Further details as name and value pairs, e.g. Drive and All-wheel drive"
+msgstr ""
+
+#. content.vehicle.consumption
+#: schema.json
+msgctxt "fn"
+msgid "Consumption"
+msgstr ""
+
+#. content.vehicle.consumption
+#: schema.json
+msgctxt "fh"
+msgid "Combined consumption, e.g. 12.4 l/100 km or 18.2 kWh/100 km"
+msgstr ""
+
+#. content.vehicle.emissions
+#: schema.json
+msgctxt "fn"
+msgid "CO₂ emissions"
+msgstr ""
+
+#. content.vehicle.emissions
+#: schema.json
+msgctxt "fh"
+msgid "Combined CO₂ emissions, e.g. 282 g/km"
+msgstr ""
+
+#. content.vehicle.price
+#: schema.json
+msgctxt "fh"
+msgid "Current selling price of the vehicle"
+msgstr ""
+
+#. content.vehicle.regular
+#: schema.json
+msgctxt "fn"
+msgid "Previous price"
+msgstr ""
+
+#. content.vehicle.regular
+#: schema.json
+msgctxt "fh"
+msgid "Former price shown crossed out, leave empty if not reduced"
+msgstr ""
+
+#. content.vehicle.rate
+#: schema.json
+msgctxt "fn"
+msgid "Monthly rate"
+msgstr ""
+
+#. content.vehicle.rate
+#: schema.json
+msgctxt "fh"
+msgid "Financing or leasing rate per month, leave empty to hide it"
+msgstr ""
+
+#. content.vehicle.distance
+#: schema.json
+msgctxt "fn"
+msgid "Distance unit"
+msgstr ""
+
+#. content.vehicle.distance
+#: schema.json
+msgctxt "fh"
+msgid "Unit of the mileage"
+msgstr ""
+
+#. content.vehicle.distance
+#: schema.json
+msgctxt "op"
+msgid "Kilometers"
+msgstr ""
+
+#. content.vehicle.distance
+#: schema.json
+msgctxt "op"
+msgid "Miles"
+msgstr ""
+
+#. content.vehicle.badge
+#: schema.json
+msgctxt "fn"
+msgid "Badge"
+msgstr ""
+
+#. content.vehicle.badge
+#: schema.json
+msgctxt "fh"
+msgid "Short label on the photo, e.g. New arrival or Price drop"
+msgstr ""
+
+#. content.vehicle.status
+#: schema.json
+msgctxt "fn"
+msgid "Status"
+msgstr "狀態"
+
+#. content.vehicle.status
+#: schema.json
+msgctxt "fh"
+msgid "Sold and reserved vehicles stay visible with a label"
+msgstr ""
+
+#. content.vehicle.status
+#: schema.json
+msgctxt "op"
+msgid "Available"
+msgstr "可租售"
+
+#. content.vehicle.status
+#: schema.json
+msgctxt "op"
+msgid "Reserved"
+msgstr ""
+
+#. content.vehicle.status
+#: schema.json
+msgctxt "op"
+msgid "Sold"
+msgstr "已售出"
+
+#. content.vehicle.reference
+#: schema.json
+msgctxt "fn"
+msgid "Stock number"
+msgstr ""
+
+#. content.vehicle.reference
+#: schema.json
+msgctxt "fh"
+msgid "Internal number of the vehicle shown in enquiries"
+msgstr ""
+
 #. content.vehicles
 #: schema.json
 msgctxt "st"
@@ -12,7 +414,7 @@ msgstr ""
 #. content.vehicles
 #: schema.json
 msgctxt "sd"
-msgid "Vehicle inventory with large photos, year, mileage, fuel, transmission, power, prices, monthly rates and sold or reserved labels"
+msgid "Vehicle inventory listing the vehicle detail pages with large photos, specs, prices, monthly rates, status labels and optional filters"
 msgstr ""
 
 #. content.vehicles.subtitle
@@ -51,262 +453,58 @@ msgctxt "op"
 msgid "Feature"
 msgstr ""
 
-#. content.vehicles.distance
+#. content.vehicles.filters
 #: schema.json
 msgctxt "fn"
-msgid "Distance unit"
-msgstr ""
+msgid "Show filters"
+msgstr "顯示篩選條件"
 
-#. content.vehicles.distance
+#. content.vehicles.filters
 #: schema.json
 msgctxt "fh"
-msgid "Unit of the mileage"
+msgid "Allow visitors to filter the vehicles by make, body type, fuel and price"
 msgstr ""
 
-#. content.vehicles.distance
+#. content.vehicles.parent-page
+#: schema.json
+msgctxt "fh"
+msgid "Page whose vehicle subpages are listed"
+msgstr ""
+
+#. content.vehicles.order
+#: schema.json
+msgctxt "fh"
+msgid "Default sort order of the vehicles"
+msgstr ""
+
+#. content.vehicles.order
 #: schema.json
 msgctxt "op"
-msgid "Kilometers"
+msgid "Newest"
 msgstr ""
 
-#. content.vehicles.distance
+#. content.vehicles.order
 #: schema.json
 msgctxt "op"
-msgid "Miles"
+msgid "Lowest price"
 msgstr ""
 
-#. content.vehicles.items
-#: schema.json
-msgctxt "fn"
-msgid "Vehicles"
-msgstr ""
-
-#. content.vehicles.items
-#: schema.json
-msgctxt "fh"
-msgid "Vehicles in stock, vehicles without name or price are hidden"
-msgstr ""
-
-#. content.vehicles.items.file
-#: schema.json
-msgctxt "fh"
-msgid "Large photo of the vehicle, landscape format works best"
-msgstr ""
-
-#. content.vehicles.items.name
-#: schema.json
-msgctxt "fn"
-msgid "Vehicle"
-msgstr ""
-
-#. content.vehicles.items.name
-#: schema.json
-msgctxt "fh"
-msgid "Make and model, e.g. BMW M4 Competition"
-msgstr ""
-
-#. content.vehicles.items.trim
-#: schema.json
-msgctxt "fn"
-msgid "Version"
-msgstr "版本"
-
-#. content.vehicles.items.trim
-#: schema.json
-msgctxt "fh"
-msgid "Body style, engine or equipment line, e.g. Coupé xDrive M Sport"
-msgstr ""
-
-#. content.vehicles.items.year
-#: schema.json
-msgctxt "fn"
-msgid "Year"
-msgstr ""
-
-#. content.vehicles.items.year
-#: schema.json
-msgctxt "fh"
-msgid "Year of first registration or model year, e.g. 2023"
-msgstr ""
-
-#. content.vehicles.items.mileage
-#: schema.json
-msgctxt "fn"
-msgid "Mileage"
-msgstr ""
-
-#. content.vehicles.items.mileage
-#: schema.json
-msgctxt "fh"
-msgid "Current mileage, use 0 or leave empty for new vehicles"
-msgstr ""
-
-#. content.vehicles.items.fuel
-#: schema.json
-msgctxt "fn"
-msgid "Fuel"
-msgstr ""
-
-#. content.vehicles.items.fuel
-#: schema.json
-msgctxt "fh"
-msgid "Fuel type or drive of the vehicle"
-msgstr ""
-
-#. content.vehicles.items.fuel
+#. content.vehicles.order
 #: schema.json
 msgctxt "op"
-msgid "Petrol"
+msgid "Highest price"
 msgstr ""
 
-#. content.vehicles.items.fuel
+#. content.vehicles.order
 #: schema.json
 msgctxt "op"
-msgid "Diesel"
+msgid "Lowest mileage"
 msgstr ""
 
-#. content.vehicles.items.fuel
-#: schema.json
-msgctxt "op"
-msgid "Hybrid"
-msgstr ""
-
-#. content.vehicles.items.fuel
-#: schema.json
-msgctxt "op"
-msgid "Plug-in hybrid"
-msgstr ""
-
-#. content.vehicles.items.fuel
-#: schema.json
-msgctxt "op"
-msgid "Electric"
-msgstr ""
-
-#. content.vehicles.items.transmission
-#: schema.json
-msgctxt "fn"
-msgid "Transmission"
-msgstr ""
-
-#. content.vehicles.items.transmission
+#. content.vehicles.limit
 #: schema.json
 msgctxt "fh"
-msgid "Gearbox of the vehicle"
-msgstr ""
-
-#. content.vehicles.items.transmission
-#: schema.json
-msgctxt "op"
-msgid "Automatic"
-msgstr ""
-
-#. content.vehicles.items.transmission
-#: schema.json
-msgctxt "op"
-msgid "Manual"
-msgstr ""
-
-#. content.vehicles.items.power
-#: schema.json
-msgctxt "fn"
-msgid "Power"
-msgstr ""
-
-#. content.vehicles.items.power
-#: schema.json
-msgctxt "fh"
-msgid "Engine power, e.g. 375 kW (510 hp)"
-msgstr ""
-
-#. content.vehicles.items.price
-#: schema.json
-msgctxt "fh"
-msgid "Current selling price of the vehicle"
-msgstr ""
-
-#. content.vehicles.items.regular
-#: schema.json
-msgctxt "fn"
-msgid "Previous price"
-msgstr ""
-
-#. content.vehicles.items.regular
-#: schema.json
-msgctxt "fh"
-msgid "Former price shown crossed out, leave empty if not reduced"
-msgstr ""
-
-#. content.vehicles.items.rate
-#: schema.json
-msgctxt "fn"
-msgid "Monthly rate"
-msgstr ""
-
-#. content.vehicles.items.rate
-#: schema.json
-msgctxt "fh"
-msgid "Financing or leasing rate per month, leave empty to hide it"
-msgstr ""
-
-#. content.vehicles.items.badge
-#: schema.json
-msgctxt "fn"
-msgid "Badge"
-msgstr ""
-
-#. content.vehicles.items.badge
-#: schema.json
-msgctxt "fh"
-msgid "Short label on the photo, e.g. New arrival or Price drop"
-msgstr ""
-
-#. content.vehicles.items.status
-#: schema.json
-msgctxt "fn"
-msgid "Status"
-msgstr "狀態"
-
-#. content.vehicles.items.status
-#: schema.json
-msgctxt "fh"
-msgid "Sold and reserved vehicles stay visible with a label"
-msgstr ""
-
-#. content.vehicles.items.status
-#: schema.json
-msgctxt "op"
-msgid "Available"
-msgstr "可租售"
-
-#. content.vehicles.items.status
-#: schema.json
-msgctxt "op"
-msgid "Reserved"
-msgstr ""
-
-#. content.vehicles.items.status
-#: schema.json
-msgctxt "op"
-msgid "Sold"
-msgstr "已售出"
-
-#. content.vehicles.items.url
-#: schema.json
-msgctxt "fh"
-msgid "Page or link with details about the vehicle"
-msgstr ""
-
-#. content.vehicles.items.button
-#: schema.json
-msgctxt "fn"
-msgid "Button text"
-msgstr ""
-
-#. content.vehicles.items.button
-#: schema.json
-msgctxt "fh"
-msgid "Text of the details button, e.g. View vehicle"
+msgid "Maximum number of vehicles shown on one page"
 msgstr ""
 
 #. config.dealer

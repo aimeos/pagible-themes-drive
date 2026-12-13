@@ -3,377 +3,575 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: he\n"
 
-#. content.vehicles
+#. content.vehicle
 #: schema.json
 msgctxt "st"
-msgid "Vehicles"
-msgstr ""
+msgid "Vehicle"
+msgstr "רכב"
 
-#. content.vehicles
+#. content.vehicle
 #: schema.json
 msgctxt "sd"
-msgid "Vehicle inventory with large photos, year, mileage, fuel, transmission, power, prices, monthly rates and sold or reserved labels"
-msgstr ""
+msgid "Vehicle details with photo gallery, price, key facts, equipment, technical data and enquiry form for vehicle detail pages"
+msgstr "פרטי הרכב, כולל גלריית תמונות, מחיר, נתונים עיקריים, אבזור, נתונים טכניים וטופס פנייה בדפי פרטי הרכב"
 
-#. content.vehicles.subtitle
-#: schema.json
-msgctxt "fh"
-msgid "Short line above the headline, e.g. Just arrived"
-msgstr ""
-
-#. content.vehicles.title
-#: schema.json
-msgctxt "fh"
-msgid "Optional headline shown above the vehicles"
-msgstr ""
-
-#. content.vehicles.text
-#: schema.json
-msgctxt "fh"
-msgid "Optional introduction shown below the headline"
-msgstr ""
-
-#. content.vehicles.layout
-#: schema.json
-msgctxt "fh"
-msgid "Show the vehicles in a grid, the first vehicle as a large feature or as a list with photos on the side"
-msgstr ""
-
-#. content.vehicles.layout
-#: schema.json
-msgctxt "op"
-msgid "Grid"
-msgstr ""
-
-#. content.vehicles.layout
-#: schema.json
-msgctxt "op"
-msgid "Feature"
-msgstr ""
-
-#. content.vehicles.distance
+#. content.vehicle.files
 #: schema.json
 msgctxt "fn"
-msgid "Distance unit"
-msgstr ""
+msgid "Photos"
+msgstr "תמונות"
 
-#. content.vehicles.distance
+#. content.vehicle.files
 #: schema.json
 msgctxt "fh"
-msgid "Unit of the mileage"
-msgstr ""
+msgid "Photos of the vehicle, the first one is shown in the inventory"
+msgstr "תמונות של הרכב; התמונה הראשונה מופיעה ברשימת המלאי"
 
-#. content.vehicles.distance
-#: schema.json
-msgctxt "op"
-msgid "Kilometers"
-msgstr ""
-
-#. content.vehicles.distance
-#: schema.json
-msgctxt "op"
-msgid "Miles"
-msgstr ""
-
-#. content.vehicles.items
+#. content.vehicle.make
 #: schema.json
 msgctxt "fn"
-msgid "Vehicles"
-msgstr ""
+msgid "Make"
+msgstr "ליצור"
 
-#. content.vehicles.items
+#. content.vehicle.make
 #: schema.json
 msgctxt "fh"
-msgid "Vehicles in stock, vehicles without name or price are hidden"
-msgstr ""
+msgid "Manufacturer of the vehicle, e.g. Porsche"
+msgstr "יצרן הרכב, למשל: פורשה"
 
-#. content.vehicles.items.file
-#: schema.json
-msgctxt "fh"
-msgid "Large photo of the vehicle, landscape format works best"
-msgstr ""
-
-#. content.vehicles.items.name
+#. content.vehicle.model
 #: schema.json
 msgctxt "fn"
-msgid "Vehicle"
-msgstr ""
+msgid "Model"
+msgstr "דגם"
 
-#. content.vehicles.items.name
+#. content.vehicle.model
 #: schema.json
 msgctxt "fh"
-msgid "Make and model, e.g. BMW M4 Competition"
-msgstr ""
+msgid "Model of the vehicle, e.g. 911 GT3"
+msgstr "דגם הרכב, למשל 911 GT3"
 
-#. content.vehicles.items.trim
+#. content.vehicle.trim
 #: schema.json
 msgctxt "fn"
 msgid "Version"
 msgstr "גרסה"
 
-#. content.vehicles.items.trim
+#. content.vehicle.trim
 #: schema.json
 msgctxt "fh"
 msgid "Body style, engine or equipment line, e.g. Coupé xDrive M Sport"
-msgstr ""
+msgstr "סוג מרכב, מנוע או רמת אבזור, לדוגמה: קופה xDrive M Sport"
 
-#. content.vehicles.items.year
+#. content.vehicle.body
+#: schema.json
+msgctxt "fn"
+msgid "Body type"
+msgstr "מבנה גוף"
+
+#. content.vehicle.body
+#: schema.json
+msgctxt "fh"
+msgid "Body type used for filtering the inventory"
+msgstr "סוג המוצר המשמש לסינון המלאי"
+
+#. content.vehicle.body
+#: schema.json
+msgctxt "op"
+msgid "Saloon"
+msgstr "סלון"
+
+#. content.vehicle.body
+#: schema.json
+msgctxt "op"
+msgid "Estate"
+msgstr "עיזבון"
+
+#. content.vehicle.body
+#: schema.json
+msgctxt "op"
+msgid "SUV"
+msgstr "רכב שטח"
+
+#. content.vehicle.body
+#: schema.json
+msgctxt "op"
+msgid "Coupé"
+msgstr "קופה"
+
+#. content.vehicle.body
+#: schema.json
+msgctxt "op"
+msgid "Convertible"
+msgstr "קבריולט"
+
+#. content.vehicle.body
+#: schema.json
+msgctxt "op"
+msgid "Hatchback"
+msgstr "האצ'בק"
+
+#. content.vehicle.body
+#: schema.json
+msgctxt "op"
+msgid "Van"
+msgstr "ואן"
+
+#. content.vehicle.year
 #: schema.json
 msgctxt "fn"
 msgid "Year"
-msgstr ""
+msgstr "שנה"
 
-#. content.vehicles.items.year
+#. content.vehicle.year
 #: schema.json
 msgctxt "fh"
 msgid "Year of first registration or model year, e.g. 2023"
-msgstr ""
+msgstr "שנת הרישום הראשונה או שנת הדגם, לדוגמה: 2023"
 
-#. content.vehicles.items.mileage
+#. content.vehicle.mileage
 #: schema.json
 msgctxt "fn"
 msgid "Mileage"
-msgstr ""
+msgstr "קילומטראז'"
 
-#. content.vehicles.items.mileage
+#. content.vehicle.mileage
 #: schema.json
 msgctxt "fh"
 msgid "Current mileage, use 0 or leave empty for new vehicles"
-msgstr ""
+msgstr "קילומטראז' נוכחי – יש להזין 0 או להשאיר ריק עבור כלי רכב חדשים"
 
-#. content.vehicles.items.fuel
+#. content.vehicle.fuel
 #: schema.json
 msgctxt "fn"
 msgid "Fuel"
-msgstr ""
+msgstr "דלק"
 
-#. content.vehicles.items.fuel
+#. content.vehicle.fuel
 #: schema.json
 msgctxt "fh"
 msgid "Fuel type or drive of the vehicle"
-msgstr ""
+msgstr "סוג הדלק או אופן ההנעה של הרכב"
 
-#. content.vehicles.items.fuel
+#. content.vehicle.fuel
 #: schema.json
 msgctxt "op"
 msgid "Petrol"
-msgstr ""
+msgstr "בנזין"
 
-#. content.vehicles.items.fuel
+#. content.vehicle.fuel
 #: schema.json
 msgctxt "op"
 msgid "Diesel"
-msgstr ""
+msgstr "דיזל"
 
-#. content.vehicles.items.fuel
+#. content.vehicle.fuel
 #: schema.json
 msgctxt "op"
 msgid "Hybrid"
-msgstr ""
+msgstr "היברידי"
 
-#. content.vehicles.items.fuel
+#. content.vehicle.fuel
 #: schema.json
 msgctxt "op"
 msgid "Plug-in hybrid"
-msgstr ""
+msgstr "היברידית נטענת"
 
-#. content.vehicles.items.fuel
+#. content.vehicle.fuel
 #: schema.json
 msgctxt "op"
 msgid "Electric"
-msgstr ""
+msgstr "חשמלי"
 
-#. content.vehicles.items.transmission
+#. content.vehicle.transmission
 #: schema.json
 msgctxt "fn"
 msgid "Transmission"
-msgstr ""
+msgstr "העברה"
 
-#. content.vehicles.items.transmission
+#. content.vehicle.transmission
 #: schema.json
 msgctxt "fh"
 msgid "Gearbox of the vehicle"
-msgstr ""
+msgstr "תיבת ההילוכים של הרכב"
 
-#. content.vehicles.items.transmission
+#. content.vehicle.transmission
 #: schema.json
 msgctxt "op"
 msgid "Automatic"
-msgstr ""
+msgstr "אוטומטי"
 
-#. content.vehicles.items.transmission
+#. content.vehicle.transmission
 #: schema.json
 msgctxt "op"
 msgid "Manual"
-msgstr ""
+msgstr "מדריך"
 
-#. content.vehicles.items.power
+#. content.vehicle.power
 #: schema.json
 msgctxt "fn"
 msgid "Power"
-msgstr ""
+msgstr "כוח"
 
-#. content.vehicles.items.power
+#. content.vehicle.power
 #: schema.json
 msgctxt "fh"
 msgid "Engine power, e.g. 375 kW (510 hp)"
-msgstr ""
+msgstr "הספק המנוע, למשל 375 קילוואט (510 כ\"ס)"
 
-#. content.vehicles.items.price
+#. content.vehicle.color
+#: schema.json
+msgctxt "fn"
+msgid "Color"
+msgstr "צבע"
+
+#. content.vehicle.color
+#: schema.json
+msgctxt "fh"
+msgid "Exterior color, e.g. Portimao Blue metallic"
+msgstr "צבע חיצוני, למשל: כחול פורטימאו מטאלי"
+
+#. content.vehicle.owners
+#: schema.json
+msgctxt "fn"
+msgid "Previous owners"
+msgstr "בעלים קודמים"
+
+#. content.vehicle.owners
+#: schema.json
+msgctxt "fh"
+msgid "Number of previous owners"
+msgstr "מספר הבעלים הקודמים"
+
+#. content.vehicle.text
+#: schema.json
+msgctxt "fh"
+msgid "Description of the vehicle and its condition"
+msgstr "תיאור הרכב ומצבו"
+
+#. content.vehicle.features
+#: schema.json
+msgctxt "fn"
+msgid "Equipment"
+msgstr "ציוד"
+
+#. content.vehicle.features
+#: schema.json
+msgctxt "fh"
+msgid "List of the equipment, one item per line"
+msgstr "רשימת הציוד, פריט אחד בכל שורה"
+
+#. content.vehicle.values
+#: schema.json
+msgctxt "fn"
+msgid "Technical data"
+msgstr "נתונים טכניים"
+
+#. content.vehicle.values
+#: schema.json
+msgctxt "fh"
+msgid "Further details as name and value pairs, e.g. Drive and All-wheel drive"
+msgstr "פרטים נוספים בצורת זוגות שם-ערך, למשל: הנעה והנעה לכל הגלגלים"
+
+#. content.vehicle.consumption
+#: schema.json
+msgctxt "fn"
+msgid "Consumption"
+msgstr "צריכה"
+
+#. content.vehicle.consumption
+#: schema.json
+msgctxt "fh"
+msgid "Combined consumption, e.g. 12.4 l/100 km or 18.2 kWh/100 km"
+msgstr "צריכת דלק משולבת, לדוגמה: 12.4 ליטר ל-100 ק\"מ או 18.2 קוט\"ש ל-100 ק\"מ"
+
+#. content.vehicle.emissions
+#: schema.json
+msgctxt "fn"
+msgid "CO₂ emissions"
+msgstr "פליטות CO₂"
+
+#. content.vehicle.emissions
+#: schema.json
+msgctxt "fh"
+msgid "Combined CO₂ emissions, e.g. 282 g/km"
+msgstr "פליטת CO₂ מצטברת, לדוגמה: 282 גרם לק\"מ"
+
+#. content.vehicle.price
 #: schema.json
 msgctxt "fh"
 msgid "Current selling price of the vehicle"
-msgstr ""
+msgstr "מחיר המכירה הנוכחי של הרכב"
 
-#. content.vehicles.items.regular
+#. content.vehicle.regular
 #: schema.json
 msgctxt "fn"
 msgid "Previous price"
-msgstr ""
+msgstr "המחיר הקודם"
 
-#. content.vehicles.items.regular
+#. content.vehicle.regular
 #: schema.json
 msgctxt "fh"
 msgid "Former price shown crossed out, leave empty if not reduced"
-msgstr ""
+msgstr "המחיר הקודם מוצג עם קו חוצה; יש להשאיר ריק אם לא הוזל"
 
-#. content.vehicles.items.rate
+#. content.vehicle.rate
 #: schema.json
 msgctxt "fn"
 msgid "Monthly rate"
-msgstr ""
+msgstr "תעריף חודשי"
 
-#. content.vehicles.items.rate
+#. content.vehicle.rate
 #: schema.json
 msgctxt "fh"
 msgid "Financing or leasing rate per month, leave empty to hide it"
-msgstr ""
+msgstr "תשלום חודשי במסגרת מימון או ליסינג; השאר שדה זה ריק כדי להסתיר אותו"
 
-#. content.vehicles.items.badge
+#. content.vehicle.distance
+#: schema.json
+msgctxt "fn"
+msgid "Distance unit"
+msgstr "יחידת מרחק"
+
+#. content.vehicle.distance
+#: schema.json
+msgctxt "fh"
+msgid "Unit of the mileage"
+msgstr "יחידת המדידה של הקילומטראז'"
+
+#. content.vehicle.distance
+#: schema.json
+msgctxt "op"
+msgid "Kilometers"
+msgstr "קילומטרים"
+
+#. content.vehicle.distance
+#: schema.json
+msgctxt "op"
+msgid "Miles"
+msgstr "מיילים"
+
+#. content.vehicle.badge
 #: schema.json
 msgctxt "fn"
 msgid "Badge"
-msgstr ""
+msgstr "תג"
 
-#. content.vehicles.items.badge
+#. content.vehicle.badge
 #: schema.json
 msgctxt "fh"
 msgid "Short label on the photo, e.g. New arrival or Price drop"
-msgstr ""
+msgstr "כיתוב קצר על התמונה, למשל: \"הגיע זה עתה\" או \"הורדת מחיר\""
 
-#. content.vehicles.items.status
+#. content.vehicle.status
 #: schema.json
 msgctxt "fn"
 msgid "Status"
 msgstr "סטטוס"
 
-#. content.vehicles.items.status
+#. content.vehicle.status
 #: schema.json
 msgctxt "fh"
 msgid "Sold and reserved vehicles stay visible with a label"
-msgstr ""
+msgstr "רכבים שנמכרו ורכבים שהוזמנו נשארים גלויים באמצעות תווית"
 
-#. content.vehicles.items.status
+#. content.vehicle.status
 #: schema.json
 msgctxt "op"
 msgid "Available"
 msgstr "פנוי"
 
-#. content.vehicles.items.status
+#. content.vehicle.status
 #: schema.json
 msgctxt "op"
 msgid "Reserved"
-msgstr ""
+msgstr "שמור"
 
-#. content.vehicles.items.status
+#. content.vehicle.status
 #: schema.json
 msgctxt "op"
 msgid "Sold"
 msgstr "נמכר"
 
-#. content.vehicles.items.url
-#: schema.json
-msgctxt "fh"
-msgid "Page or link with details about the vehicle"
-msgstr ""
-
-#. content.vehicles.items.button
+#. content.vehicle.reference
 #: schema.json
 msgctxt "fn"
-msgid "Button text"
-msgstr ""
+msgid "Stock number"
+msgstr "מספר קטלוגי"
 
-#. content.vehicles.items.button
+#. content.vehicle.reference
 #: schema.json
 msgctxt "fh"
-msgid "Text of the details button, e.g. View vehicle"
-msgstr ""
+msgid "Internal number of the vehicle shown in enquiries"
+msgstr "המספר הפנימי של הרכב המופיע בבקשות"
+
+#. content.vehicles
+#: schema.json
+msgctxt "st"
+msgid "Vehicles"
+msgstr "כלי רכב"
+
+#. content.vehicles
+#: schema.json
+msgctxt "sd"
+msgid "Vehicle inventory listing the vehicle detail pages with large photos, specs, prices, monthly rates, status labels and optional filters"
+msgstr "רשימת מלאי כלי רכב הכוללת דפי פרטים על כלי הרכב עם תמונות גדולות, מפרטים טכניים, מחירים, תעריפים חודשיים, תוויות סטטוס ומסננים אופציונליים"
+
+#. content.vehicles.subtitle
+#: schema.json
+msgctxt "fh"
+msgid "Short line above the headline, e.g. Just arrived"
+msgstr "שורה קצרה מעל הכותרת, למשל: \"הגיע זה עתה\""
+
+#. content.vehicles.title
+#: schema.json
+msgctxt "fh"
+msgid "Optional headline shown above the vehicles"
+msgstr "כותרת אופציונלית המוצגת מעל כלי הרכב"
+
+#. content.vehicles.text
+#: schema.json
+msgctxt "fh"
+msgid "Optional introduction shown below the headline"
+msgstr "הקדמה אופציונלית המוצגת מתחת לכותרת"
+
+#. content.vehicles.layout
+#: schema.json
+msgctxt "fh"
+msgid "Show the vehicles in a grid, the first vehicle as a large feature or as a list with photos on the side"
+msgstr "הצג את הרכבים בתצוגה רשתית, כשהרכב הראשון מוצג כאלמנט בולט או כרשימה עם תמונות בצד"
+
+#. content.vehicles.layout
+#: schema.json
+msgctxt "op"
+msgid "Grid"
+msgstr "רשת"
+
+#. content.vehicles.layout
+#: schema.json
+msgctxt "op"
+msgid "Feature"
+msgstr "מאפיין"
+
+#. content.vehicles.filters
+#: schema.json
+msgctxt "fn"
+msgid "Show filters"
+msgstr "הצגת מסננים"
+
+#. content.vehicles.filters
+#: schema.json
+msgctxt "fh"
+msgid "Allow visitors to filter the vehicles by make, body type, fuel and price"
+msgstr "אפשר למבקרים לסנן את הרכבים לפי יצרן, סוג מרכב, סוג דלק ומחיר"
+
+#. content.vehicles.parent-page
+#: schema.json
+msgctxt "fh"
+msgid "Page whose vehicle subpages are listed"
+msgstr "דף שבו מפורטות תתי-הדפים של כלי הרכב"
+
+#. content.vehicles.order
+#: schema.json
+msgctxt "fh"
+msgid "Default sort order of the vehicles"
+msgstr "סדר המיון המוגדר כברירת מחדל של כלי הרכב"
+
+#. content.vehicles.order
+#: schema.json
+msgctxt "op"
+msgid "Newest"
+msgstr "החדש ביותר"
+
+#. content.vehicles.order
+#: schema.json
+msgctxt "op"
+msgid "Lowest price"
+msgstr "המחיר הנמוך ביותר"
+
+#. content.vehicles.order
+#: schema.json
+msgctxt "op"
+msgid "Highest price"
+msgstr "המחיר הגבוה ביותר"
+
+#. content.vehicles.order
+#: schema.json
+msgctxt "op"
+msgid "Lowest mileage"
+msgstr "הקילומטראז' הנמוך ביותר"
+
+#. content.vehicles.limit
+#: schema.json
+msgctxt "fh"
+msgid "Maximum number of vehicles shown on one page"
+msgstr "המספר המרבי של כלי רכב המוצגים בעמוד אחד"
 
 #. config.dealer
 #: schema.json
 msgctxt "st"
 msgid "drive::dealer"
-msgstr ""
+msgstr "סוחר"
 
 #. config.dealer.name
 #: schema.json
 msgctxt "fh"
 msgid "Name of the car dealership"
-msgstr ""
+msgstr "שם סוכנות הרכב"
 
 #. config.dealer.email
 #: schema.json
 msgctxt "fh"
 msgid "Email address for sales and service inquiries"
-msgstr ""
+msgstr "כתובת דוא\"ל לפניות בנושאי מכירות ושירות"
 
 #. config.dealer.announcement
 #: schema.json
 msgctxt "fh"
 msgid "Short note shown at the top of every page, e.g. 0.99% financing on all used cars until the end of the month"
-msgstr ""
+msgstr "הערה קצרה המופיעה בראש כל עמוד, לדוגמה: מימון בשיעור של 0.99% על כל המכוניות המשומשות עד סוף החודש"
 
 #. config.dealer.booking
 #: schema.json
 msgctxt "fn"
 msgid "Test drive link"
-msgstr ""
+msgstr "קישור לנסיעת מבחן"
 
 #. config.dealer.booking
 #: schema.json
 msgctxt "fh"
 msgid "Link to the test drive booking page or form, shown as a button in the header"
-msgstr ""
+msgstr "קישור לדף או לטופס הזמנת נסיעת מבחן, המופיע ככפתור בכותרת העליונה"
 
 #. config.dealer.brands
 #: schema.json
 msgctxt "fn"
 msgid "Brands"
-msgstr ""
+msgstr "מותגים"
 
 #. config.dealer.brands
 #: schema.json
 msgctxt "fh"
 msgid "Comma separated list of the brands you sell or service, e.g. BMW, Audi, Porsche"
-msgstr ""
+msgstr "רשימה של המותגים שאתם מוכרים או מספקים להם שירות, מופרדת בפסיקים, לדוגמה: BMW, Audi, Porsche"
 
 #. config.dealer.notice
 #: schema.json
 msgctxt "fh"
 msgid "Short note shown in the footer, e.g. All prices include VAT. Errors and prior sale excepted."
-msgstr ""
+msgstr "הערה קצרה המופיעה בתחתית העמוד, לדוגמה: כל המחירים כוללים מע\"מ. בכפוף לטעויות ולמכירה מוקדמת."
 
 #. config.dealer.action-bar
 #: schema.json
 msgctxt "fh"
 msgid "Show call and test drive buttons at the bottom of the screen on phones"
-msgstr ""
+msgstr "הצגת כפתורי \"התקשר\" ו\"נסיעת מבחן\" בתחתית המסך בטלפונים"
 
 #. config.dealer.hours
 #: schema.json
 msgctxt "fh"
 msgid "Showroom opening hours for each day of the week"
-msgstr ""
+msgstr "שעות הפתיחה של אולם התצוגה בכל יום בשבוע"
 
 #. config.theme
 #: schema.json
@@ -385,16 +583,16 @@ msgstr "ערכת נושא"
 #: schema.json
 msgctxt "fh"
 msgid "Accent color used for links and highlighted text"
-msgstr ""
+msgstr "צבע הדגשה המשמש לקישורים ולטקסט מודגש"
 
 #. config.theme.--pico-primary-background
 #: schema.json
 msgctxt "fh"
 msgid "Signal color of primary buttons, badges and highlights"
-msgstr ""
+msgstr "צבעי האיתות של הכפתורים העיקריים, הסמלים והדגשים"
 
 #. config.theme-dark
 #: schema.json
 msgctxt "st"
 msgid "drive::theme-dark"
-msgstr ""
+msgstr "ערכת נושא כהה"

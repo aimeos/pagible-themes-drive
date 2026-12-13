@@ -18,113 +18,87 @@
 	</div>
 @endif
 
-@if(($vehicles = collect((array) ($data->items ?? []))
-	->filter( fn( $item ) => trim( (string) ($item->name ?? '') ) !== '' && is_numeric( $item->price ?? null ) )
-	->map( fn( $item ) => (object) [
-		'item' => $item,
-		'file' => cms( $files, $item->file?->id ?? null ),
-		'url' => cmslink( $item->url ?? null ),
-		'status' => in_array( $item->status ?? null, ['reserved', 'sold'], true ) ? $item->status : 'available',
-	] )
-	->values())->isNotEmpty())
-	<ul class="vehicle-list layout-{{ in_array( $data->layout ?? null, ['feature', 'list'], true ) ? $data->layout : 'grid' }}">
-		@foreach($vehicles as $vehicle)
-			<li class="vehicle-item status-{{ $vehicle->status }}">
-				<div class="vehicle-media">
-					@if($vehicle->file)
-						<x-cms::image :page="$page" :file="$vehicle->file" class="vehicle-image"
-							:sizes="$loop->first && ($data->layout ?? 'grid') === 'feature' ? '(max-width: 767px) 100vw, 66vw' : (($data->layout ?? 'grid') === 'list' ? '(max-width: 767px) 100vw, 40vw' : '(max-width: 576px) 100vw, (max-width: 1024px) 50vw, 33vw')"
-						/>
-					@endif
-					@if($vehicle->status === 'sold')
-						<span class="status">{{ __('Sold') }}</span>
-					@elseif($vehicle->status === 'reserved')
-						<span class="status">{{ __('Reserved') }}</span>
-					@elseif($vehicle->item->badge ?? null)
-						<span class="badge">{{ $vehicle->item->badge }}</span>
-					@endif
-				</div>
+@if(($items = $action->items ?? null) && ($filters = $action->filters ?? null) && ($options = $action->options ?? null))
+	@if($data->filters ?? false)
+		<form class="vehicle-filters" method="get" action="{{ cmsroute($page) }}#{{ cmsattr($id ?? '') }}" aria-label="{{ __('Vehicle filters') }}">
+			<label>
+				<span>{{ __('Brand') }}</span>
+				<select name="make">
+					<option value="">{{ __('All brands') }}</option>
+					@foreach($options->make as $value)
+						<option value="{{ $value }}" @selected($filters->make === $value)>{{ $value }}</option>
+					@endforeach
+				</select>
+			</label>
+			<label>
+				<span>{{ __('Vehicle type') }}</span>
+				<select name="body">
+					<option value="">{{ __('All vehicle types') }}</option>
+					@foreach($options->body as $value)
+						<option value="{{ $value }}" @selected($filters->body === $value)>{{ \Aimeos\Cms\Actions\Vehicles::labels()['body'][$value] ?? $value }}</option>
+					@endforeach
+				</select>
+			</label>
+			<label>
+				<span>{{ __('Fuel') }}</span>
+				<select name="fuel">
+					<option value="">{{ __('All fuel types') }}</option>
+					@foreach($options->fuel as $value)
+						<option value="{{ $value }}" @selected($filters->fuel === $value)>{{ \Aimeos\Cms\Actions\Vehicles::labels()['fuel'][$value] ?? $value }}</option>
+					@endforeach
+				</select>
+			</label>
+			<label>
+				<span>{{ __('Max. price') }}</span>
+				<select name="price">
+					<option value="">{{ __('Any price') }}</option>
+					@foreach([20000, 30000, 50000, 75000, 100000, 150000] as $value)
+						<option value="{{ $value }}" @selected($filters->price === $value)>{{ \Illuminate\Support\Number::currency( $value, in: $action->currency, locale: app()->getLocale(), precision: 0 ) }}</option>
+					@endforeach
+				</select>
+			</label>
+			<label>
+				<span>{{ __('Sort by') }}</span>
+				<select name="sort">
+					<option value="">{{ __('Recommended') }}</option>
+					<option value="-created_at" @selected($filters->sort === '-created_at')>{{ __('Newest') }}</option>
+					<option value="price" @selected($filters->sort === 'price')>{{ __('Lowest price') }}</option>
+					<option value="-price" @selected($filters->sort === '-price')>{{ __('Highest price') }}</option>
+					<option value="mileage" @selected($filters->sort === 'mileage')>{{ __('Lowest mileage') }}</option>
+				</select>
+			</label>
+			<button type="submit">{{ __('Show matching vehicles') }}</button>
+		</form>
 
-				<div class="vehicle-body">
-					<h3 class="name">
-						@if($vehicle->url)
-							<a href="{{ $vehicle->url }}" rel="{{ $vehicle->item->{'url-rel'} ?? '' }}">{{ $vehicle->item->name }}</a>
-						@else
-							{{ $vehicle->item->name }}
-						@endif
-					</h3>
+		<p class="vehicle-count" role="status">
+			<span>{{ __('Vehicles found') }}: <strong>{{ $items->total() }}</strong></span>
+			@if($filters->make !== '' || $filters->body !== '' || $filters->fuel !== '' || $filters->price !== null)
+				<a href="{{ cmsroute($page) }}#{{ cmsattr($id ?? '') }}">{{ __('Clear filters') }}</a>
+			@endif
+		</p>
+	@endif
 
-					@if($vehicle->item->trim ?? null)
-						<p class="trim">{{ $vehicle->item->trim }}</p>
-					@endif
+	@if($items->isNotEmpty())
+		<ul class="vehicle-list layout-{{ in_array( $data->layout ?? null, ['feature', 'list'], true ) ? $data->layout : 'grid' }}">
+			@foreach($items as $vehicle)
+				@include('drive::vehicle-item', ['vehicle' => $vehicle, 'layout' => $data->layout ?? 'grid', 'first' => $loop->first])
+			@endforeach
+		</ul>
 
-					<dl class="specs">
-						@if(is_numeric( $vehicle->item->year ?? null ))
-							<div class="year"><dt>{{ __('Year') }}</dt><dd>{{ (int) $vehicle->item->year }}</dd></div>
-						@endif
-						@if(is_numeric( $vehicle->item->mileage ?? null ))
-							<div class="mileage"><dt>{{ __('Mileage') }}</dt><dd>{{ \Illuminate\Support\Number::format( (float) $vehicle->item->mileage, locale: app()->getLocale() ) }} {{ ($data->distance ?? 'km') === 'mi' ? 'mi' : 'km' }}</dd></div>
-						@endif
-						@if($fuel = ['petrol' => __('Petrol'), 'diesel' => __('Diesel'), 'hybrid' => __('Hybrid'), 'plugin' => __('Plug-in hybrid'), 'electric' => __('Electric')][$vehicle->item->fuel ?? ''] ?? null)
-							<div class="fuel"><dt>{{ __('Fuel') }}</dt><dd>{{ $fuel }}</dd></div>
-						@endif
-						@if($transmission = ['automatic' => __('Automatic'), 'manual' => __('Manual')][$vehicle->item->transmission ?? ''] ?? null)
-							<div class="transmission"><dt>{{ __('Transmission') }}</dt><dd>{{ $transmission }}</dd></div>
-						@endif
-						@if($vehicle->item->power ?? null)
-							<div class="power"><dt>{{ __('Power') }}</dt><dd>{{ $vehicle->item->power }}</dd></div>
-						@endif
-					</dl>
+		{{ $items->links() }}
 
-					<div class="vehicle-foot">
-						<p class="price">
-							<span class="amount">{{ \Illuminate\Support\Number::currency( (float) $vehicle->item->price, in: $data->currency ?? 'EUR', locale: app()->getLocale(), precision: 0 ) }}</span>
-							@if(is_numeric( $vehicle->item->regular ?? null ) && (float) $vehicle->item->regular > (float) $vehicle->item->price)
-								<s class="regular"><span class="label">{{ __('Previous price') }}</span> {{ \Illuminate\Support\Number::currency( (float) $vehicle->item->regular, in: $data->currency ?? 'EUR', locale: app()->getLocale(), precision: 0 ) }}</s>
-							@endif
-							@if(is_numeric( $vehicle->item->rate ?? null ) && (float) $vehicle->item->rate > 0)
-								<span class="rate">{{ __('or :rate per month', ['rate' => \Illuminate\Support\Number::currency( (float) $vehicle->item->rate, in: $data->currency ?? 'EUR', locale: app()->getLocale(), precision: 0 )]) }}</span>
-							@endif
-						</p>
-
-						@if($vehicle->url)
-							<a class="btn" href="{{ $vehicle->url }}" rel="{{ $vehicle->item->{'url-rel'} ?? '' }}" tabindex="-1" aria-hidden="true">{{ ($vehicle->item->button ?? null) ?: __('View vehicle') }}</a>
-						@endif
-					</div>
-				</div>
-			</li>
-		@endforeach
-	</ul>
-
-	<script type="application/ld+json">{!! cmsjson(array_filter([
-		'@context' => 'https://schema.org',
-		'@type' => 'ItemList',
-		'name' => $data->title ?? null,
-		'itemListElement' => $vehicles->map( fn( $vehicle, $idx ) => [
-			'@type' => 'ListItem',
-			'position' => $idx + 1,
-			'item' => array_filter([
-				'@type' => 'Car',
-				'name' => $vehicle->item->name,
-				'description' => $vehicle->item->trim ?? null,
-				'image' => $vehicle->file ? cmsasset( $page, $vehicle->file ) : null,
-				'vehicleModelDate' => is_numeric( $vehicle->item->year ?? null ) ? (string) (int) $vehicle->item->year : null,
-				'mileageFromOdometer' => is_numeric( $vehicle->item->mileage ?? null ) ? [
-					'@type' => 'QuantitativeValue',
-					'value' => (float) $vehicle->item->mileage,
-					'unitCode' => ($data->distance ?? 'km') === 'mi' ? 'SMI' : 'KMT',
-				] : null,
-				'fuelType' => ['petrol' => 'Gasoline', 'diesel' => 'Diesel', 'hybrid' => 'Hybrid', 'plugin' => 'Plug-in hybrid', 'electric' => 'Electric'][$vehicle->item->fuel ?? ''] ?? null,
-				'vehicleTransmission' => ['automatic' => 'Automatic', 'manual' => 'Manual'][$vehicle->item->transmission ?? ''] ?? null,
-				'offers' => array_filter([
-					'@type' => 'Offer',
-					'price' => (float) $vehicle->item->price,
-					'priceCurrency' => $data->currency ?? 'EUR',
-					'itemCondition' => is_numeric( $vehicle->item->mileage ?? null ) && (float) $vehicle->item->mileage > 0 ? 'https://schema.org/UsedCondition' : 'https://schema.org/NewCondition',
-					'availability' => ['available' => 'https://schema.org/InStock', 'reserved' => 'https://schema.org/LimitedAvailability', 'sold' => 'https://schema.org/SoldOut'][$vehicle->status],
-					'url' => $vehicle->url ? url( $vehicle->url ) : null,
-				], fn( $value ) => $value !== null && $value !== '' ),
-			], fn( $value ) => $value !== null && $value !== '' ),
-		] )->all(),
-	], fn( $value ) => $value !== null && $value !== '' )) !!}</script>
+		<script type="application/ld+json">{!! cmsjson(array_filter([
+			'@@context' => 'https://schema.org',
+			'@@type' => 'ItemList',
+			'name' => $data->title ?? null,
+			'itemListElement' => $items->getCollection()->map( fn( $vehicle, $idx ) => [
+				'@@type' => 'ListItem',
+				'position' => $items->firstItem() + $idx,
+				'url' => cmsroute('cms.page', ['path' => $vehicle->page->path], $vehicle->page->domain ?? null),
+				'name' => trim( $vehicle->data->make . ' ' . ($vehicle->data->model ?? '') ),
+			] )->all(),
+		], fn( $value ) => $value !== null && $value !== '' )) !!}</script>
+	@else
+		<p class="vehicle-empty" role="status">{{ __('No vehicles match your search') }}</p>
+	@endif
 @endif

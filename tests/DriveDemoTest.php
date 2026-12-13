@@ -31,7 +31,8 @@ class DriveDemoTest extends ThemeTestAbstract
     public function testDemo() : void
     {
         $this->assertSame( 'drive', PageView::where( 'tag', 'root' )->firstOrFail()->theme );
-        $this->assertCount( 5, PageView::all() );
+        $this->assertCount( 23, PageView::all() );
+        $this->assertCount( 18, PageView::where( 'type', 'vehicle' )->where( 'status', 2 )->get() );
     }
 
 
@@ -51,6 +52,33 @@ class DriveDemoTest extends ThemeTestAbstract
         $response->assertSee( 'class="vehicle-list layout-feature"', false );
         $response->assertSee( '<li>Mercedes-Benz</li>', false );
         $response->assertSee( 'Mercedes-AMG GT R' );
+        $response->assertDontSee( 'class="vehicle-filters"', false );
+    }
+
+
+    public function testVehicle() : void
+    {
+        $response = $this->get( '/inventory/bmw-m5-competition' );
+
+        $response->assertOk();
+        $response->assertSee( 'type-vehicle', false );
+        $response->assertSee( '<p class="make">BMW</p>', false );
+        $response->assertSee( 'M5 Competition</h1>', false );
+        $response->assertSee( '<s class="regular"><span class="label">Previous price</span> €94,500</s>', false );
+        $response->assertSee( 'or €990 per month' );
+        $response->assertSee( '36,400 km' );
+        $response->assertSee( 'Bowers &amp; Wilkins Diamond surround sound', false );
+        $response->assertSeeInOrder( ['Technical data', '4.4 V8 biturbo', 'Consumption', '10.8 l/100 km'] );
+        $response->assertSee( 'href="tel:+49895557240"', false );
+        $response->assertSee( 'Ask about this vehicle' );
+        $response->assertSee( '"@type":"Car"', false );
+        $response->assertSee( '"brand":{"@type":"Brand","name":"BMW"}', false );
+        $response->assertSee( '"mileageFromOdometer":{"@type":"QuantitativeValue","value":36400,"unitCode":"KMT"}', false );
+        $response->assertSee( '"availability":"https://schema.org/InStock"', false );
+
+        $this->get( '/inventory/ford-mustang-gt' )
+            ->assertSee( 'Ask about similar vehicles' )
+            ->assertSee( '"availability":"https://schema.org/SoldOut"', false );
     }
 
 
@@ -59,42 +87,74 @@ class DriveDemoTest extends ThemeTestAbstract
         $response = $this->get( '/inventory' );
 
         $response->assertOk();
-        $response->assertSee( 'drive-vehicles', false );
+        $response->assertSee( 'class="vehicle-filters"', false );
+        $response->assertSee( '<option value="Porsche" >Porsche</option>', false );
+        $response->assertSee( '<option value="suv" >SUV</option>', false );
+        $response->assertSee( 'Vehicles found: <strong>18</strong>', false );
         $response->assertSee( 'class="vehicle-list layout-grid"', false );
-        $response->assertSee( 'class="vehicle-list layout-list"', false );
-        $response->assertSee( '"@type":"Car"', false );
-        $response->assertSee( '"mileageFromOdometer":{"@type":"QuantitativeValue","value":9800,"unitCode":"KMT"}', false );
-        $response->assertSee( '"availability":"https://schema.org/SoldOut"', false );
-        $response->assertSee( '"itemCondition":"https://schema.org/UsedCondition"', false );
+        $response->assertSee( 'href="http://localhost/inventory/porsche-911-gt3"', false );
+        $response->assertSee( '"@type":"ItemList"', false );
         $response->assertSee( '<span class="status">Sold</span>', false );
         $response->assertSee( '<span class="status">Reserved</span>', false );
         $response->assertSee( '<s class="regular"><span class="label">Previous price</span> €94,500</s>', false );
         $response->assertSee( 'or €990 per month' );
-        $response->assertSee( 'Plug-in hybrid' );
         $response->assertSee( '9,800 km' );
+        $response->assertSee( 'p=2', false );
+        $response->assertDontSee( 'Tesla Model 3' );
+
+        $this->get( '/inventory?p=2' )->assertSee( 'Tesla Model 3' )->assertDontSee( 'Porsche 911 GT3' );
+    }
+
+
+    public function testVehiclesFilter() : void
+    {
+        $response = $this->get( '/inventory?fuel=electric&sort=price' );
+
+        $response->assertOk();
+        $response->assertSee( 'Vehicles found: <strong>3</strong>', false );
+        $response->assertSee( 'Clear filters' );
+        $response->assertSeeInOrder( ['Tesla Model 3', 'Tesla Model Y', 'Tesla Model S'] );
+        $response->assertDontSee( 'Porsche 911 GT3' );
+
+        $response = $this->get( '/inventory?body=suv&price=40000' );
+
+        $response->assertSee( 'Vehicles found: <strong>2</strong>', false );
+        $response->assertSee( 'Audi Q5' );
+        $response->assertSee( 'Tesla Model Y' );
+
+        $this->get( '/inventory?make=Unknown&sort=bogus' )
+            ->assertOk()
+            ->assertSee( 'Vehicles found: <strong>18</strong>', false )
+            ->assertDontSee( 'Clear filters' );
+
+        $this->get( '/inventory?make=Ford&fuel=diesel' )->assertSee( 'No vehicles match your search' );
     }
 
 
     public function testVehiclesInvalid() : void
     {
-        $page = PageView::where( 'path', 'inventory' )->firstOrFail();
-        $content = $page->content;
-        $content[1]->data->items[0]->price = 'none';
-        $content[1]->data->items[1]->name = ' ';
-        $content[1]->data->items[2]->regular = 10;
-        $content[1]->data->items[2]->status = 'unknown';
-        $content[1]->data->distance = 'mi';
-        $page->variant->update( ['content' => $content] );
+        foreach( ['porsche-911-gt3' => ['price', 'none'], 'mercedes-amg-gt-r' => ['make', ' '], 'bmw-m5-competition' => ['status', 'unknown']] as $path => [$key, $value] )
+        {
+            $page = PageView::where( 'path', 'inventory/' . $path )->firstOrFail();
+            $content = $page->content;
+            $content[0]->data->{$key} = $value;
+            $content[0]->data->regular = 10;
+            $content[0]->data->distance = 'mi';
+            $page->variant->update( ['content' => $content] );
+        }
 
         $response = $this->get( '/inventory' );
 
         $response->assertOk();
+        $response->assertSee( 'Vehicles found: <strong>16</strong>', false );
         $response->assertDontSee( 'Mercedes-AMG GT R' );
         $response->assertDontSee( 'Porsche 911 GT3' );
         $response->assertSee( 'BMW M5 Competition' );
         $response->assertSee( 'class="vehicle-item status-available"', false );
         $response->assertDontSee( '€10<', false );
-        $response->assertSee( '"unitCode":"SMI"', false );
+        $response->assertSee( '36,400 mi' );
+
+        $this->get( '/inventory/porsche-911-gt3' )->assertOk()->assertDontSee( '"offers"', false );
     }
 
 

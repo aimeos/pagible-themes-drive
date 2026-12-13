@@ -19,7 +19,7 @@ Select *Drive* as **Theme** in the page properties of the root page; new subpage
 - **Palette**: Off-white (`#F4F4F1`), ink (`#0B0D10`), graphite text (`#2A2E35`) and signal orange (`#FF4D1A`); dark mode turns into a night showroom on near black with brighter orange accents
 - **Typography**: Tight, heavy display sans with negative letter spacing for headlines and a neutral sans for the text, system fonts only
 - **Header**: Announcement bar, ink header bar with uppercase menu links, an orange underline on the active page and an orange "Book a test drive" button
-- **Elements**: Full bleed dark hero with zooming background photo or a split hero with the photo bleeding to the screen edge, vehicle inventory cards with specs chips and monthly rates, dark photo tiles for cards, numbered text cards, ink call to action with diagonal stripes, ink pricing highlight with an orange edge, spec sheet tables, square timeline markers and an ink footer with brands and opening hours
+- **Elements**: Full bleed dark hero with zooming background photo or a split hero with the photo bleeding to the screen edge, vehicle inventory cards with specs chips and monthly rates, inventory filters, vehicle detail pages with gallery and key facts, dark photo tiles for cards, numbered text cards, ink call to action with diagonal stripes, ink pricing highlight with an orange edge, spec sheet tables, square timeline markers and an ink footer with brands and opening hours
 - **Mobile**: Stacked hero, single column inventory and a sticky call and test drive bar at the bottom of the screen
 - **Motion**: Card lifts and image zooms only with `prefers-reduced-motion: no-preference`
 - **CSS framework**: Pico CSS with `--pico-*` custom property overrides
@@ -31,14 +31,18 @@ Select *Drive* as **Theme** in the page properties of the root page; new subpage
 | `page` | Home, inventory, financing, service and visit pages |
 | `docs` | Information pages like warranty terms or delivery conditions |
 | `blog` | News, new arrivals and buying guides |
+| `vehicle` | Vehicle detail pages, usually hidden pages below the inventory page |
 
 ## Theme Content Elements
 
 | Type | Description |
 |------|-------------|
-| `drive::vehicles` | Vehicle inventory with photo, specs, price, previous price, monthly rate, badge and availability status |
+| `drive::vehicle` | Vehicle details with photo gallery, price, key facts, equipment, technical data and enquiry form |
+| `drive::vehicles` | Vehicle inventory listing the vehicle detail pages with optional filters |
 
-The `drive::vehicles` element renders a subtitle, title and intro text followed by a list of vehicles. Each vehicle has a photo, name, trim, year, mileage, fuel type, transmission, power, price, optional previous price, monthly rate, badge (e.g. "Just arrived"), status (available, reserved or sold), link and button text. Reserved and sold vehicles show a status label instead of the badge, sold vehicles are greyed out, and vehicles without name or numeric price are skipped. The `grid` layout shows equal cards, the `feature` layout makes the first vehicle a large tile spanning two rows and columns and the `list` layout shows the photo next to the details. Mileage is shown in kilometres or miles. All vehicles are also published as `ItemList` of `Car` structured data including model year, mileage, fuel, transmission, price, condition and availability.
+Each vehicle is a page of type `vehicle` with one `drive::vehicle` element. It stores the photos, brand, model, version, vehicle type, year, mileage, fuel, transmission, power, color, previous owners, description, equipment, technical data, consumption, CO₂ emissions, price, optional previous price and monthly rate, currency, distance unit, badge, status (available, reserved or sold) and vehicle number. The detail page shows a photo slideshow next to a sticky summary with price, key facts, an enquiry button and a call button for the dealer's telephone number, followed by the description, equipment, technical data and an enquiry form. It's published as `Car` structured data with brand, model, mileage, fuel, transmission, condition and availability. Create the vehicle pages as hidden pages below the inventory page, so they don't show up in the navigation but the breadcrumb leads back to the inventory.
+
+The `drive::vehicles` element renders a subtitle, title and intro text followed by the vehicle pages below the selected parent page (or all vehicle pages of the domain), sorted by page tree order, newest, price or mileage and paginated by the configured limit. With `filters` enabled, visitors can filter by brand, vehicle type, fuel and maximum price and change the sort order; brands, vehicle types and fuels are offered only if a listed vehicle uses them, and filters can be linked directly, e.g. `/inventory?fuel=electric#<element id>`. Each card shows the first photo, name, version, spec chips, price, previous price, monthly rate and badge or status; sold vehicles are greyed out and vehicles without brand or numeric price are skipped. The `grid` layout shows equal cards, the `feature` layout makes the first vehicle a large tile spanning two rows and columns and the `list` layout shows the photo next to the details. The listed vehicles are also published as `ItemList` structured data. Editors see the latest drafts of the vehicle pages in the preview.
 
 ## Configuration
 
@@ -84,7 +88,7 @@ Further `--pico-*` variables (hover colors, selection color, dark mode colors, �
 php artisan cms:demo --theme=drive
 ```
 
-The package includes `Database\Seeders\DriveDemo` which builds the site of the fictional Halden Automobile dealership in Munich with a home page featuring new arrivals, an inventory page with sports cars, SUVs and electric cars, a financing page with plans, example rates and a trade-in form, a service page for the workshop and a visit page with a map and test drive booking.
+The package includes `Database\Seeders\DriveDemo` which builds the site of the fictional Halden Automobile dealership in Munich with a home page featuring new arrivals, an inventory page with filters and 18 vehicle detail pages for sports cars, SUVs and electric cars, a financing page with plans, example rates and a trade-in form, a service page for the workshop and a visit page with a map and test drive booking.
 
 Without `--tenant`, the demo is created for the `drive` tenant; use `--tenant=` on single-tenant sites. Seeding replaces all existing content of the tenant, see [cms:demo](../../theme/README.md#cmsdemo).
 
@@ -92,20 +96,24 @@ Without `--tenant`, the demo is created for the `drive` tenant; use `--tenant=` 
 
 ```
 ├── composer.json
-├── schema.json          Theme configuration, dealer config and vehicles element schema
+├── schema.json          Theme configuration, dealer config and vehicle element schemas
 ├── database/seeders/    DriveDemo seeder
 ├── lang/                Frontend translations
 ├── src/
+│   ├── Actions/Vehicles.php Loads, filters and paginates the vehicle pages
 │   └── DriveServiceProvider.php
 ├── public/              CSS and admin translations published to public/vendor/cms/drive/
 │   ├── cms.css          Tokens, header, typography, buttons, footer and action bar
 │   ├── cms-lazy.css     Footer content, search and other below-the-fold styles
-│   ├── vehicles.css     Vehicle inventory
+│   ├── vehicle.css      Vehicle detail page
+│   ├── vehicles.css     Vehicle inventory, filters and pagination
 │   ├── i18n/            Admin translations of the config and element fields
 │   └── *.css            Content element and layout styles
 └── views/
     ├── hero.blade.php     Background and split hero
-    ├── vehicles.blade.php Vehicle inventory
+    ├── vehicle.blade.php  Vehicle detail page
+    ├── vehicle-item.blade.php Vehicle card in the inventory
+    ├── vehicles.blade.php Vehicle inventory with filters
     └── layouts/
         └── main.blade.php
 ```
