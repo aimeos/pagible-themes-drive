@@ -347,12 +347,6 @@ msgstr "Μίλια"
 
 #. content.vehicle.badge
 #: schema.json
-msgctxt "fn"
-msgid "Badge"
-msgstr "Σήμα"
-
-#. content.vehicle.badge
-#: schema.json
 msgctxt "fh"
 msgid "Short label on the photo, e.g. New arrival or Price drop"
 msgstr "Σύντομη περιγραφή στη φωτογραφία, π.χ. «Νέα άφιξη» ή «Μείωση τιμής»"

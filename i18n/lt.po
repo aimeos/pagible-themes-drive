@@ -347,12 +347,6 @@ msgstr "Mylios"
 
 #. content.vehicle.badge
 #: schema.json
-msgctxt "fn"
-msgid "Badge"
-msgstr "Ženkliukas"
-
-#. content.vehicle.badge
-#: schema.json
 msgctxt "fh"
 msgid "Short label on the photo, e.g. New arrival or Price drop"
 msgstr "Trumpas užrašas ant nuotraukos, pvz., „Nauja prekė“ arba „Kaina sumažinta“"

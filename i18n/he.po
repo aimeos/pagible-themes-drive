@@ -347,12 +347,6 @@ msgstr "מיילים"
 
 #. content.vehicle.badge
 #: schema.json
-msgctxt "fn"
-msgid "Badge"
-msgstr "תג"
-
-#. content.vehicle.badge
-#: schema.json
 msgctxt "fh"
 msgid "Short label on the photo, e.g. New arrival or Price drop"
 msgstr "כיתוב קצר על התמונה, למשל: \"הגיע זה עתה\" או \"הורדת מחיר\""

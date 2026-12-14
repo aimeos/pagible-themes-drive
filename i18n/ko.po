@@ -347,12 +347,6 @@ msgstr "마일"
 
 #. content.vehicle.badge
 #: schema.json
-msgctxt "fn"
-msgid "Badge"
-msgstr "배지"
-
-#. content.vehicle.badge
-#: schema.json
 msgctxt "fh"
 msgid "Short label on the photo, e.g. New arrival or Price drop"
 msgstr "사진에 붙이는 짧은 설명문 (예: 신상품, 가격 인하)"

@@ -347,12 +347,6 @@ msgstr "Мили"
 
 #. content.vehicle.badge
 #: schema.json
-msgctxt "fn"
-msgid "Badge"
-msgstr "Значка"
-
-#. content.vehicle.badge
-#: schema.json
 msgctxt "fh"
 msgid "Short label on the photo, e.g. New arrival or Price drop"
 msgstr "Кратко описание към снимката, например „Ново постъпление“ или „Намаление на цената“"

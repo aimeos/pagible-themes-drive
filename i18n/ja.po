@@ -347,12 +347,6 @@ msgstr "マイル"
 
 #. content.vehicle.badge
 #: schema.json
-msgctxt "fn"
-msgid "Badge"
-msgstr "バッジ"
-
-#. content.vehicle.badge
-#: schema.json
 msgctxt "fh"
 msgid "Short label on the photo, e.g. New arrival or Price drop"
 msgstr "写真に添える短いキャプション（例：「新着」や「値下げ」など）"

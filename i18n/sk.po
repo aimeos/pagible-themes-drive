@@ -347,12 +347,6 @@ msgstr "Míle"
 
 #. content.vehicle.badge
 #: schema.json
-msgctxt "fn"
-msgid "Badge"
-msgstr "Odznak"
-
-#. content.vehicle.badge
-#: schema.json
 msgctxt "fh"
 msgid "Short label on the photo, e.g. New arrival or Price drop"
 msgstr "Krátky popis na fotografii, napr. Novinka alebo Znížená cena"
